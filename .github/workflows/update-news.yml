@@ -21,6 +21,8 @@ jobs:
           python-version: "3.12"
 
       - name: Fetch latest headlines
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/fetch_news.py
 
       - name: Commit updated news-data.json
