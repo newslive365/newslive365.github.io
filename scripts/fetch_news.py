@@ -2,15 +2,20 @@
 """
 NewsLive365 — automatic news fetcher.
 
-Pulls Hindi headlines from Google News RSS (a public, free syndication feed —
-no API key, no scraping of any single publisher's website) for each site
-category, and for each headline also grabs the original article's own
-<meta name="description"> / og:description tag — the one- or two-sentence
-summary every publisher already puts on the page for search engines and
-social-media link previews. That gives readers a fuller summary on
-NewsLive365 itself, without copying the article body, and it still links
-back to the original for the full story (standard, copyright-safe
-aggregator practice — no API key, no cost).
+Pulls Hindi headlines from publishers' own public RSS feeds (Amar Ujala for
+most categories, Google News RSS as a fallback for tech) — a free, keyless
+syndication format every news site already publishes. For each headline it
+also grabs the original article's own <meta name="description"> /
+og:description tag — the one- or two-sentence summary every publisher
+already puts on the page for search engines and social-media link previews.
+That gives readers a fuller summary on NewsLive365 itself, without copying
+the article body, and it still links back to the original for the full
+story (standard, copyright-safe aggregator practice — no API key, no cost).
+
+Note: Google News RSS links are encoded redirect URLs that don't resolve to
+a real article page without extra, undocumented steps, so their articles'
+meta descriptions can't be fetched reliably — that's why direct publisher
+feeds (which link straight to the real article) are used wherever available.
 
 Run manually:   python3 scripts/fetch_news.py
 Run on a schedule: see .github/workflows/update-news.yml (every 30 minutes)
@@ -24,15 +29,19 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-# category -> Google News RSS query (Hindi edition, India region)
+# category -> (feed URL, source label to use if the feed doesn't label itself)
+# Amar Ujala's own RSS feeds link straight to amarujala.com articles, so the
+# meta-description fetch below can actually reach them. Google News RSS is
+# kept only for "tech", where it's used as-is (its items already include a
+# " - Source Name" suffix in the title, parsed out below).
 FEEDS = {
-    "home":          "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi",
-    "india":         "https://news.google.com/rss/headlines/section/topic/NATION?hl=hi&gl=IN&ceid=IN:hi",
-    "world":         "https://news.google.com/rss/headlines/section/topic/WORLD?hl=hi&gl=IN&ceid=IN:hi",
-    "sports":        "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=hi&gl=IN&ceid=IN:hi",
-    "entertainment": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=hi&gl=IN&ceid=IN:hi",
-    "business":      "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=hi&gl=IN&ceid=IN:hi",
-    "tech":          "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=hi&gl=IN&ceid=IN:hi",
+    "home":          ("https://www.amarujala.com/rss/breaking-news.xml", "Amar Ujala"),
+    "india":         ("https://www.amarujala.com/rss/india-news.xml", "Amar Ujala"),
+    "world":         ("https://www.amarujala.com/rss/world.xml", "Amar Ujala"),
+    "sports":        ("https://www.amarujala.com/rss/sports.xml", "Amar Ujala"),
+    "entertainment": ("https://www.amarujala.com/rss/entertainment.xml", "Amar Ujala"),
+    "business":      ("https://www.amarujala.com/rss/business.xml", "Amar Ujala"),
+    "tech":          ("https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=hi&gl=IN&ceid=IN:hi", None),
 }
 
 CAT_LABELS = {
@@ -104,13 +113,18 @@ def fetch_feed(url):
     return ET.fromstring(data)
 
 
-def parse_items(root, category):
+def parse_items(root, category, default_source):
     out = []
     for item in root.findall(".//item")[:ITEMS_PER_CATEGORY]:
         raw_title = (item.findtext("title") or "").strip()
         if not raw_title:
             continue
-        title, source = split_title_source(raw_title)
+        if default_source:
+            # A direct publisher feed: the title is already just the headline.
+            title, source = raw_title, default_source
+        else:
+            # Google News format: "Headline - Source Name".
+            title, source = split_title_source(raw_title)
         link = (item.findtext("link") or "#").strip()
         pub = (item.findtext("pubDate") or "").strip()
         desc = strip_html(item.findtext("description") or "")
@@ -159,10 +173,10 @@ def fill_in_summaries(categories):
 def main():
     categories = {}
     errors = []
-    for cat, url in FEEDS.items():
+    for cat, (url, default_source) in FEEDS.items():
         try:
             root = fetch_feed(url)
-            categories[cat] = parse_items(root, cat)
+            categories[cat] = parse_items(root, cat, default_source)
         except Exception as exc:  # keep going even if one feed fails
             errors.append(f"{cat}: {exc}")
             categories[cat] = []
@@ -173,7 +187,7 @@ def main():
         "updated": datetime.datetime.now(datetime.timezone.utc)
             .astimezone(datetime.timezone(datetime.timedelta(hours=5, minutes=30)))
             .isoformat(),
-        "note": "लाइव डेटा — Google News RSS से ऑटो-अपडेट" if not errors else
+        "note": "लाइव डेटा — ऑटो-अपडेट" if not errors else
                 "आंशिक अपडेट (कुछ फ़ीड विफल रहे)",
         "categories": categories,
     }
