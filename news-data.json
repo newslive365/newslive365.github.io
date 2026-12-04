@@ -1,46 +1,54 @@
 {
-  "updated": "2026-12-05T02:45:16.253281+05:30",
+  "updated": "2026-12-05T03:47:44.640260+05:30",
   "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
+        "title": "दिल्ली का मौसम: इस बार सामान्य से कम पड़ सकती है सर्दी, शीतलहर के दिन भी घटेंगे; फरवरी तक चढ़ने लगेगा पारा",
+        "summary": "इस बार दिल्ली में सर्दी का असर सामान्य से कम रहने की उम्मीद है, जिससे शीतलहर के दिनों में कमी आएगी और फरवरी तक ही तापमान में बढ़ोतरी दर्ज होने लगेगी।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/delhi-ncr/delhi-weather-winter-might-be-less-severe-than-usual-this-time-2026-12-05",
+        "time": "2026-12-04T22:17:27.282619+00:00",
+        "category": "होम"
+      },
+      {
         "title": "अमेरिका: पूर्व एनएसए जॉन बोल्टन को छह महीने की जेल, किस लापरवाही पर हुई कार्रवाई? ट्रंप ने बताया घटिया व्यक्ति",
-        "summary": "अमेरिका के पूर्व राष्ट्रीय सुरक्षा सलाहकार जॉन बोल्टन को गोपनीय जानकारी के गलत इस्तेमाल के मामले में छह महीने की जेल की सजा सुनाई गई है। पूर्व राष्ट्रपति ट्रंप ने उन्हें 'घटिया व्यक्ति' कहा है।",
+        "summary": "ट्रंप के पूर्व एनएसए जॉन बोल्टन को गोपनीय जानकारी से जुड़ी लापरवाही के मामले में छह महीने की जेल की सजा सुनाई गई है। इस बीच, ट्रंप ने उन्हें एक घटिया व्यक्ति बताया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/ex-trump-national-security-adviser-john-bolton-sentenced-to-prison-for-mishandling-classified-info-2026-12-05",
-        "time": "2026-12-04T21:14:56.468999+00:00",
+        "time": "2026-12-04T22:17:27.282695+00:00",
         "category": "होम"
       },
       {
         "title": "महिला आरक्षण विधेयक पर राज्यों की मंजूरी जरूरी: राज्यसभा सचिवालय ने भेजा प्रस्ताव; आगे क्या होगा?",
-        "summary": "महिला आरक्षण विधेयक के कानून बनने के लिए अब राज्यों की मंजूरी अनिवार्य कर दी गई है। राज्यसभा सचिवालय ने इस संबंध में सभी राज्य विधानसभाओं को प्रस्ताव भेज दिया है।",
+        "summary": "महिला आरक्षण विधेयक को कानून बनाने के लिए अब राज्य विधानसभाओं की मंजूरी जरूरी कर दी गई है। राज्यसभा सचिवालय ने इस संबंध में राज्यों को प्रस्ताव भेज दिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rajya-sabha-secretariat-asks-state-assemblies-to-ratify-women-s-reservation-bill-rijiju-2026-12-05",
-        "time": "2026-12-04T21:14:56.469060+00:00",
+        "time": "2026-12-04T22:17:27.282719+00:00",
         "category": "होम"
       },
       {
         "title": "लद्दाख: बर्फबारी पर भारी पड़ा लोकतंत्र का उत्साह, 71.85% वोटिंग; मैदान में 100 महिलाएं भी, 6 दिसंबर को मतगणना",
-        "summary": "लद्दाख में भारी बर्फबारी और कड़ाके की ठंड के बीच लोकतंत्र का भारी उत्साह देखने को मिला, जहाँ 71.85% मतदान दर्ज किया गया और 100 महिला उम्मीदवार भी मैदान में हैं। मतों की गिनती 6 दिसंबर को होगी।",
+        "summary": "लद्दाख में भारी बर्फबारी के बावजूद लोकतंत्र का उत्साह कम नहीं हुआ और 71.85% मतदान दर्ज किया गया। इस चुनाव में 100 महिला उम्मीदवार भी मैदान में हैं और मतगणना 6 दिसंबर को होगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/jammu/leh-enthusiasm-for-democracy-outweighs-snowfall-in-ladakh-71-85-voter-turnout-recorded-2026-12-05",
-        "time": "2026-12-04T21:14:56.469079+00:00",
+        "time": "2026-12-04T22:17:27.282736+00:00",
         "category": "होम"
       },
       {
         "title": "अमेरिका में फिर चली गोलियां: टेक्सास में चार पुलिस अधिकारी जख्मी; ह्यूस्टन के पास वारदात में संदिग्ध की मौत",
-        "summary": "अमेरिका के टेक्सास में ह्यूस्टन के पास हुई गोलीबारी में चार पुलिसकर्मी और एक बच्चा घायल हो गए, जबकि जवाबी कार्रवाई में संदिग्ध मारा गया।",
+        "summary": "अमेरिका के टेक्सास में ह्यूस्टन के पास हुई गोलीबारी",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/shooting-in-us-a-houston-area-shooting-has-injured-4-deputies-and-a-child-and-left-a-suspect-dead-2026-12-05",
-        "time": "2026-12-04T21:14:56.469099+00:00",
+        "time": "2026-12-04T22:17:27.282759+00:00",
         "category": "होम"
       },
       {
         "title": "यूपी: 'मोदी-योगी के नेतृत्व में चुनाव लड़ेगा एनडीए', नितिन नवीन ने लगातार तीसरी बार सरकार बनाने का जताया भरोसा",
-        "summary": "भाजपा नेता नितिन नवीन ने घोषणा की है",
+        "summary": "भाजपा नेता नितिन नवीन ने घोषणा की है कि आगामी उत्तर प्रदेश चुनाव एनडीए, पीएम मोदी और सीएम योगी के नेतृत्व में लड़ेगा। उन्होंने राज्य में लगातार तीसरी बार एनडीए सरकार बनने का पूर्ण भरोसा जताया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/nda-to-contest-up-polls-under-leadership-of-pm-modi-cm-yogi-adityanath-bjp-chief-nitin-nabin-2026-12-05",
-        "time": "2026-12-04T21:14:56.469122+00:00",
+        "time": "2026-12-04T22:17:27.282783+00:00",
         "category": "होम"
       },
       {
@@ -48,131 +56,131 @@
         "summary": "अमर उजाला के 'आज का शब्द' कॉलम में 'विप्लव' शब्द पर चर्चा की गई है, जिसके साथ हरिवंशराय बच्चन की प्रसिद्ध कविता 'मिलेंगे खिलते कोमल फूल' को प्रस्तुत किया गया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-viplav-harivansh-rai-bachchan-ki-kavita-milenge-khilte-komal-phool-2026-12-04",
-        "time": "2026-12-04T21:14:56.469133+00:00",
+        "time": "2026-12-04T22:17:27.282796+00:00",
         "category": "होम"
       },
       {
         "title": "कुरुक्षेत्र: अंतरराष्ट्रीय गीता महोत्सव आज से, 14 को मॉरीशस के राष्ट्रपति करेंगे मुख्य कार्यक्रमों का उद्घाटन",
-        "summary": "कुरुक्षेत्र में आज से 11वें अंतरराष्ट्रीय गीता महोत्सव का शुभारंभ शिल्प व सरस मेले के साथ होगा। मुख्य कार्यक्रमों का उद्घाटन 14 दिसंबर को मॉरीशस के राष्ट्रपति करेंगे।",
+        "summary": "कुरुक्षेत्र में आज से 11वें अंतरराष्ट्रीय गीता महोत्सव का भव्य आगाज शिल्प और सरस मेले के साथ हो रहा है, जिसका मुख्य उद्घाटन 14 दिसंबर को मॉरीशस के राष्ट्रपति करेंगे।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/haryana/kurukshetra/kurukshetra-international-gita-mahotsav-begins-today-president-of-mauritius-to-inaugurate-the-main-events-2026-12-05",
-        "time": "2026-12-04T21:14:56.469145+00:00",
+        "time": "2026-12-04T22:17:27.282809+00:00",
         "category": "होम"
       },
       {
         "title": "विपक्षी गठबंधन में बढ़ी दरार: क्या राजद और एनसीपी-एसपी छोड़ेंगे इंडिया ब्लॉक? जल्द हो सकता है बड़ा फैसला",
-        "summary": "परिसीमन विधेयक पर आम सहमति न बनने के कारण 'इंडिया' गठबंधन में दरार बढ़ती दिख रही है, जिससे राजद और एनसीपी (एसपी) के अलग होने की अटकलें तेज हो गई हैं।",
+        "summary": "परिसीमन विधेयक पर असहमतियों के चलते 'इंडिया' गठबंधन में आंतरिक कलह बढ़ गई है। राजद और एनसीपी-एसपी के रुख से गठबंधन की एकजुटता पर सवाल खड़े हो गए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/delimitation-bill-rift-widens-in-india-bloc-as-rjd-ncp-face-possible-exit-decision-2026-12-04",
-        "time": "2026-12-04T21:14:56.469156+00:00",
+        "time": "2026-12-04T22:17:27.282824+00:00",
         "category": "होम"
       },
       {
         "title": "यूपी पीसीएस परीक्षा 2026: 'अफवाह फैलाने वालों पर तत्काल करें कार्रवाई', योगी ने अधिकारियों को दिए सख्त निर्देश",
-        "summary": "मुख्यमंत्री योगी आदित्यनाथ ने अधिकारियों को निर्देश दिए हैं कि यूपी पीसीएस-2026 परीक्षा में अफवाह फैलाकर माहौल बिगाड़ने वालों पर पुलिस तुरंत सख्त कार्रवाई करे।",
+        "summary": "यूपी के सीएम योगी आदित्यनाथ ने अधिकारियों को पीसीएस-2026 परीक्षा में गड़बड़ी और अफवाह फैलाने वालों पर तत्काल सख्त कार्रवाई करने के निर्देश दिए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/lucknow/cm-yogi-says-take-immediate-action-against-those-spreading-rumors-regarding-2026-up-pcs-examination-2026-12-04",
-        "time": "2026-12-04T21:14:56.469168+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "रोहिणी आचार्य का संजय यादव पर आरोप: महिला आरक्षण विधेयक पर क्रॉस वोटिंग कराई; क्या-क्या बोलीं?",
-        "summary": "राजद नेत्री रोहिणी आचार्य ने संजय यादव पर महिला आरक्षण विधेयक पर क्रॉस वोटिंग कराने का गंभीर आरोप लगाया है। उन्होंने कहा कि वह इन धमकियों से चुप नहीं बैठेंगी।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/rohini-acharya-accuses-sanjay-yadav-his-team-of-engineering-rjd-cross-voting-says-she-will-not-be-silenced-2026-12-04",
-        "time": "2026-12-04T21:14:56.469179+00:00",
+        "time": "2026-12-04T22:17:27.282839+00:00",
         "category": "होम"
       }
     ],
     "india": [
       {
+        "title": "अपडेट: गुजरात में ₹50 लाख की रिश्वत लेते डिप्टी चैरिटी कमिश्नर गिरफ्तार; ओडिशा में महिला आरक्षण बिल पर चर्चा",
+        "summary": "गुजरात में ₹50 लाख की रिश्वत लेते डिप्टी चैरिटी कमिश्नर को गिरफ्तार किया गया है। वहीं, ओडिशा विधानसभा में महिला आरक्षण बिल पर चर्चा जारी है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/news-updates-of-05-dec-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-12-05",
+        "time": "2026-12-04T22:17:27.623326+00:00",
+        "category": "देश"
+      },
+      {
         "title": "ओडिशा में जहरीली शराब का कहर: अब तक 32 लोगों की हुई मौत, सीएम माझी ने सीआईडी-क्राइम ब्रांच जांच के दिए आदेश",
-        "summary": "Odisha hooch tragedy: Death Toll rises, CM Mohan Charan Majhi orders CID-Crime Branch probe - ओडिशा में जहरीली शराब का कहर: अब तक 32 लोगों की हुई मौत, सीएम माझी ने सीआईडी-क्राइम ब्रांच जांच के दिए आदेश",
+        "summary": "ओडिशा में जहरीली शराब पीने से 32 लोगों की मौत हो गई है। मुख्यमंत्री मोहन चरण माझी ने इस घटना की सीआईडी-क्राइम ब्रांच जांच के आदेश दिए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/odisha-hooch-tragedy-death-toll-rises-cm-mohan-charan-majhi-orders-cid-crime-branch-probe-2026-12-05",
-        "time": "2026-12-04T21:14:56.805828+00:00",
+        "time": "2026-12-04T22:17:27.623368+00:00",
         "category": "देश"
       },
       {
         "title": "यूपी: 'मोदी-योगी के नेतृत्व में चुनाव लड़ेगा एनडीए', नितिन नवीन ने लगातार तीसरी बार सरकार बनाने का जताया भरोसा",
-        "summary": "यूपी बीजेपी प्रभारी नितिन नवीन ने घोषणा की है कि राज्य में आगामी एनडीए चुनाव प्रधानमंत्री नरेंद्र मोदी और सीएम योगी आदित्यनाथ के नेतृत्व में ही लड़े जाएंगे। उन्होंने प्रदेश में लगातार तीसरी बार भारी बहुमत से एनडीए सरकार बनाने का पूरा भरोसा जताया है।",
+        "summary": "बिहार बीजेपी प्रभारी नितिन नवीन ने कहा है कि उत्तर प्रदेश में आगामी एनडीए चुनाव प्रधानमंत्री नरेंद्र मोदी और सीएम योगी आदित्यनाथ के नेतृत्व में ही लड़ा जाएगा। उन्होंने राज्य में लगातार तीसरी बार एनडीए की पूर्ण बहुमत से सरकार बनने का पूरा भरोसा जताया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/nda-to-contest-up-polls-under-leadership-of-pm-modi-cm-yogi-adityanath-bjp-chief-nitin-nabin-2026-12-05",
-        "time": "2026-12-04T21:14:56.805864+00:00",
+        "time": "2026-12-04T22:17:27.623390+00:00",
         "category": "देश"
       },
       {
         "title": "परिसीमन के बाद अब ‘वन नेशन, वन इलेक्शन’ की बारी, क्या बोले JPC के चेयरमैन!",
-        "summary": "परिसीमन प्रक्रिया पूरी होने के बाद देश में 'वन नेशन, वन इलेक्शन' लागू करने की तैयारी है। जेपीसी चेयरमैन ने इस दिशा में आगे बढ़ने के संकेत दिए हैं।",
+        "summary": "परिसीमन के बाद अब ‘वन नेशन, वन इलेक्शन’ की बारी, क्या बोले JPC के चेयरमैन!",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/video/india-news/after-delimitation-now-it-s-time-for-one-nation-one-election-here-s-what-the-jpc-chairman-had-to-say-2026-12-05",
-        "time": "2026-12-04T21:14:56.805879+00:00",
+        "time": "2026-12-04T22:17:27.623405+00:00",
         "category": "देश"
       },
       {
         "title": "महिला आरक्षण विधेयक पर राज्यों की मंजूरी जरूरी: राज्यसभा सचिवालय ने भेजा प्रस्ताव; आगे क्या होगा?",
-        "summary": "महिला आरक्षण विधेयक को अब राज्यों की विधानसभाओं से मंजूरी मिलनी अनिवार्य है, जिसके लिए राज्यसभा सचिवालय ने प्रस्ताव भेज दिया है। कानून मंत्री किरेन रिजिजू के अनुसार आगे की प्रक्रिया राज्यों के अनुमोदन पर निर्भर करेगी।",
+        "summary": "महिला आरक्षण विधेयक पर राज्यों की मंजूरी जरूरी: राज्यसभा सचिवालय ने भेजा प्रस्ताव; आगे क्या होगा? Rajya Sabha Secretariat asks state assemblies to ratify women's reservation bill: Rijiju",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rajya-sabha-secretariat-asks-state-assemblies-to-ratify-women-s-reservation-bill-rijiju-2026-12-05",
-        "time": "2026-12-04T21:14:56.805892+00:00",
+        "time": "2026-12-04T22:17:27.623418+00:00",
         "category": "देश"
       },
       {
         "title": "पढ़ें 5 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-        "summary": "5 दिसंबर के मुख्य समाचारों में देश, दुनिया, खेल, मनोरंजन और व्यापार जगत की सभी ताजा और ब्रेकिंग खबरें लाइव अपडेट के साथ यहाँ पढ़ें।",
+        "summary": "5 दिसंबर के मुख्य समाचारों में देश, दुनिया, खेल और मनोरंजन जगत की सभी ताजा और महत्वपूर्ण खबरें लाइव अपडेट के साथ यहाँ पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-05",
-        "time": "2026-12-04T21:14:56.805907+00:00",
+        "time": "2026-12-04T22:17:27.623435+00:00",
         "category": "देश"
       },
       {
         "title": "रोहिणी आचार्य का संजय यादव पर आरोप: महिला आरक्षण विधेयक पर क्रॉस वोटिंग कराई; क्या-क्या बोलीं?",
-        "summary": "राजद नेत्री रोहिणी आचार्य ने संजय यादव और उनकी टीम पर महिला आरक्षण विधेयक पर पार्टी में क्रॉस-वोटिंग कराने का गंभीर आरोप लगाया है। उन्होंने स्पष्ट किया कि वह इन दबावों के आगे चुप नहीं बैठेंगी।",
+        "summary": "राजद नेत्री रोहिणी आचार्य ने संजय यादव पर महिला आरक्षण विधेयक पर क्रॉस वोटिंग कराने का गंभीर आरोप लगाया है। उन्होंने कहा कि वह इस दबाव के आगे चुप नहीं बैठेंगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rohini-acharya-accuses-sanjay-yadav-his-team-of-engineering-rjd-cross-voting-says-she-will-not-be-silenced-2026-12-04",
-        "time": "2026-12-04T21:14:56.805918+00:00",
+        "time": "2026-12-04T22:17:27.623448+00:00",
         "category": "देश"
       },
       {
         "title": "केरलम: गुरुवायूर मंदिर के पास फ्लैट में जोरदार धमाका; घटना में तीन की मौत और दो लोग घायल, गैस रिसाव की आशंका",
-        "summary": "केरल के गुरुवायूर मंदिर के पास एक फ्लैट में हुए भीषण धमाके में तीन लोगों की मौत हो गई और दो अन्य घायल हो गए। शुरुआती जांच में इस हादसे की वजह गैस रिसाव आशंका जताई जा रही है।",
+        "summary": "Keralam: Three killed, two injured in blast at flat near Guruvayur temple, gas leak suspected - केरलम: गुरुवायूर मंदिर के पास फ्लैट में जोरदार धमाका, तीन की मौत; दो घायल, गैस रिसाव की आशंका",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/keralam-three-killed-two-injured-in-blast-at-flat-near-guruvayur-temple-gas-leak-suspected-2026-12-04",
-        "time": "2026-12-04T21:14:56.805932+00:00",
+        "time": "2026-12-04T22:17:27.623464+00:00",
         "category": "देश"
       },
       {
         "title": "डीजीपी-आईजीपी कॉन्फ्रेंस: बीट पुलिसिंग को प्रभावी बनाने पर शाह का जोर, 2029 तक देश को नशामुक्त बनाने का संकल्प",
-        "summary": "डीजीपी-आईजीपी कॉन्फ्रेंस में गृह मंत्री अमित शाह ने बीट पुलिसिंग को मजबूत करने और 2029 तक भारत को पूरी तरह नशामुक्त बनाने का संकल्प लिया है।",
+        "summary": "DGP-IGP Conference: HM Amit Shah emphasizes effective beat policing, vows to make country drug-free by 2029 - डीजीपी-आईजीपी कॉन्फ्रेंस: बीट पुलिसिंग को प्रभावी बनाने पर शाह का जोर, 2029 तक देश को नशामुक्त बनाने का संकल्प",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/dgp-igp-conference-hm-amit-shah-emphasizes-effective-beat-policing-vows-to-make-country-drug-free-by-2029-2026-12-04",
-        "time": "2026-12-04T21:14:56.805947+00:00",
+        "time": "2026-12-04T22:17:27.623482+00:00",
         "category": "देश"
       },
       {
         "title": "राहुल के पुराने बयान पर आप ने मांगा जवाब: तब मुफ्त बिजली पर कैप्टन को हटाया, अब कांग्रेस में गले लगाया!",
-        "summary": "कैप्टन अमरिंदर सिंह के कांग्रेस में लौटने पर 'आप' ने राहुल गांधी से सवाल किया है कि क्या पार्टी मुफ्त बिजली योजना जारी रखेगी और पुराने आरोपों पर कायम है।",
+        "summary": "कैप्टन अमरिंदर सिंह के कांग्रेस में लौटने पर 'आप' ने राहुल गांधी से",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/aap-questions-rahul-over-captain-s-return-seeks-congress-clarity-on-punjab-s-free-power-policy-2026-12-04",
-        "time": "2026-12-04T21:14:56.805962+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "महाराष्ट्र: रोहित पवार पर तटकरे का आरोप- पिता ने अजित पवार से मांगा था मंत्री पद, विधायक ने पलटवार कर खोली पोल",
-        "summary": "महाराष्ट्र की राजनीति में जुबानी जंग तेज हो गई है। सुनील तटकरे के दावे पर पलटवार करते हुए रोहित पवार ने उन पर पार्टी पर कब्जे की कोशिश का गंभीर आरोप लगाया है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/maharashtra-rohit-pawar-hits-back-at-sunil-tatkare-over-ajit-pawar-ministerial-post-claim-2026-12-04",
-        "time": "2026-12-04T21:14:56.805975+00:00",
+        "time": "2026-12-04T22:17:27.623500+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
+        "title": "अंतरिक्ष में 42 किलोमीटर दौड़ेंगे नासा के अनिल मेनन: धरती से 420 किलोमीटर ऊपर होगी मैराथन; क्या होगी चुनौती?",
+        "summary": "नासा के भारतीय मूल के अंतरिक्ष यात्री अनिल मेनन अंतरिक्ष स्टेशन पर 42 किलोमीटर लंबी मैराथन दौड़ने के लिए पूरी तरह तैयार हैं। धरती से 420 किलोमीटर ऊपर होने वाली इस अनोखी अंतरिक्ष मैराथन में माइक्रोग्रैविटी जैसी कई बड़ी चुनौतियाँ सामने होंगी।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/nasa-astronaut-gears-up-to-run-a-marathon-on-space-station-2026-12-05",
+        "time": "2026-12-04T22:17:27.968257+00:00",
+        "category": "दुनिया"
+      },
+      {
         "title": "एनवीडिया की साझेदार कंपनी का चीन कनेक्शन: सेना से जुड़े अधिकारी भी निदेशक; कैसे हुआ खुलासा?",
         "summary": "एनवीडिया की साझेदार कंपनी का चीन कनेक्शन: सेना से जुड़े अधिकारी भी निदेशक; कैसे हुआ खुलासा? One of Nvidia's \"core strategic partners\" is part-owned by China, has military links: Report",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/one-of-nvidia-s-core-strategic-partners-is-part-owned-by-china-has-military-links-report-2026-12-05",
-        "time": "2026-12-04T21:14:57.162421+00:00",
+        "time": "2026-12-04T22:17:27.968290+00:00",
         "category": "दुनिया"
       },
       {
@@ -180,15 +188,15 @@
         "summary": "अमेरिका के पूर्व राष्ट्रीय सुरक्षा सलाहकार जॉन बोल्टन को गोपनीय जानकारी के गलत इस्तेमाल के मामले में छह महीने की जेल की सजा सुनाई गई है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/ex-trump-national-security-adviser-john-bolton-sentenced-to-prison-for-mishandling-classified-info-2026-12-05",
-        "time": "2026-12-04T21:14:57.162459+00:00",
+        "time": "2026-12-04T22:17:27.968313+00:00",
         "category": "दुनिया"
       },
       {
         "title": "प्रेमिका का भाई बना मुसीबत की वजह?: भारत में आतंकवाद के आरोप, ब्रिटेन में शरण की मांग; क्या टलेगा निर्वासन?",
-        "summary": "प्रेमिका का भाई बना मुसीबत की वजह?: भारत में आतंकवाद के आरोप, ब्रिटेन में शरण की मांग; क्या टलेगा निर्वासन? Muslim convert facing terror charges in India spared deportation from UK: Report",
+        "summary": "भारत में आतंकवाद के",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/muslim-convert-facing-terror-charges-in-india-spared-deportation-from-uk-report-2026-12-05",
-        "time": "2026-12-04T21:14:57.162475+00:00",
+        "time": "2026-12-04T22:17:27.968327+00:00",
         "category": "दुनिया"
       },
       {
@@ -196,31 +204,31 @@
         "summary": "Shooting In US: A Houston-area shooting has injured 4 deputies and a child and left a suspect dead - अमेरिका: टेक्सास में गोलीबारी, चार पुलिस अधिकारियों को मारी गई गोली; ह्यूस्टन के पास वारदात में संदिग्ध की मौत",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/shooting-in-us-a-houston-area-shooting-has-injured-4-deputies-and-a-child-and-left-a-suspect-dead-2026-12-05",
-        "time": "2026-12-04T21:14:57.162493+00:00",
+        "time": "2026-12-04T22:17:27.968347+00:00",
         "category": "दुनिया"
       },
       {
         "title": "पीएम मोदी का कनाडा दौरा: बदलेगी रिश्तों की तस्वीर, कार्नी बोले- नए दौर की नई साझेदारी बना रहे दोनों देश",
-        "summary": "प्रधानमंत्री नरेंद्र मोदी 11-12 दिसंबर को कनाडा जाएंगे। टोरंटो और ओटावा में होने वाली इस यात्रा के दौरान प्रधानमंत्री मार्क कार्नी के साथ व्यापार समझौते, 2030 तक 70 अरब डॉलर के व्यापार लक्ष्य, ऊर्जा, यूरेनियम, रक्षा और त",
+        "summary": "पीएम मोदी 11-12 दिसंबर को कनाडा का दौरा करेंगे, जहां वे प्रधानमंत्री मार्क कार्नी के साथ व्यापार, ऊर्जा और रक्षा क्षेत्रों में द्विपक्षीय सहयोग को मजबूत करेंगे।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/pm-modi-canada-visit-toronto-ottawa-mark-carney-trade-energy-defence-talks-2026-12-04",
-        "time": "2026-12-04T21:14:57.162506+00:00",
+        "time": "2026-12-04T22:17:27.968361+00:00",
         "category": "दुनिया"
       },
       {
         "title": "फ्लोरिडा में जी-20 शिखर सम्मेलन: पुतिन के आने की उम्मीद नहीं, रूस किसे भेजेगा और क्यों खास है बैठक?",
-        "summary": "Donald Trump putin florida g20 summit russia to send top official december 14 15 फ्लोरिडा में होने वाले जी-20 सम्मेलन में पुतिन की मौजूदगी पर संशय बना हुआ है। ट्रंप को रूसी राष्ट्रपति के आने की उम्मीद नहीं है, लेकिन रूस ",
+        "summary": "फ्लोरिडा में होने वाले आगामी जी-20 शिखर सम्मेलन में रूसी राष्ट्रपति व्लादिमीर पुतिन के शामिल होने की संभावना कम है। हालांकि, रूस इस महत्वपूर्ण बैठक में अपना एक शीर्ष अधिकारी भेजने की तैयारी कर रहा है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/donald-trump-putin-florida-g20-summit-russia-to-send-top-official-december-14-15-2026-12-04",
-        "time": "2026-12-04T21:14:57.162518+00:00",
+        "time": "2026-12-04T22:17:27.968375+00:00",
         "category": "दुनिया"
       },
       {
         "title": "होर्मुज में तीन तेल टैंकरों में विस्फोट: ईरान का दावा- समुद्री बारूदी सुरंगों से टकराए जहाज; फिर बढ़ेगा तनाव?",
-        "summary": "होर्मुज जलडमरूमध्य में तीन तेल टैंकरों में हुए विस्फोट के बाद ईरान ने समुद्री रास्ते पर नियंत्रण का दावा किया है। इस घटना से वैश्विक तेल आपूर्ति का नया संकट गहराने की आशंका बढ़ गई है।",
+        "summary": "होर्मुज जलडमरूमध्य में तीन तेल टैंकरों में विस्फोट के बाद ईरान ने समुद्री रास्ते पर अपना नियंत्रण होने का दावा किया है। दो अन्य जहाजों ने भी रास्ता बदल लिया। क्या इस घटनाक्रम से वैश्विक तेल आपूर्ति पर नया संकट खड़ा होगा?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/iran-claims-three-oil-tankers-exploded-after-hitting-mines-in-strait-of-hormuz-2026-12-04",
-        "time": "2026-12-04T21:14:57.162533+00:00",
+        "time": "2026-12-04T22:17:27.968392+00:00",
         "category": "दुनिया"
       },
       {
@@ -228,23 +236,15 @@
         "summary": "ईरान-इस्राइल संघर्ष के बीच पश्चिम एशिया में ताकत का संतुलन बदलता दिख रहा है। दुबई के रियल एस्टेट और पर्यटन कारोबार पर असर, अमेरिकी निवेशकों की दूरी और यूरोप में बढ़ती अनिश्चितता ने नए सवाल खड़े किए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/iran-israel-war-changing-power-balance-in-west-asia-dubai-economy-under-pressure-us-influence-questioned-2026-12-04",
-        "time": "2026-12-04T21:14:57.162551+00:00",
+        "time": "2026-12-04T22:17:27.968411+00:00",
         "category": "दुनिया"
       },
       {
         "title": "रूस: परमाणु अनुसंधान केंद्र में भीषण आग, हादसे में पांच लोगों की मौत; अधिकारियों ने कहा- रेडिएशन का खतरा नहीं",
-        "summary": "रूस के प्रमुख परमाणु अनुसंधान केंद्र में शुक्रवार को हुए विस्फोट में पांच लोगों की मौत हो गई। अधिकारियों ने इसे एक दुर्घटना बताया है। घटना देश के निजनी नोवगोरोद क्षेत्र के सरोव शहर",
+        "summary": "रूस के सरोव शहर स्थित परमाणु अनुसंधान केंद्र में हुए भीषण विस्फोट और आग में पांच लोगों की मौत हो गई है। अधिकारियों ने स्पष्ट किया है कि इस हादसे से कोई रेडिएशन खतरा नहीं है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/fire-at-russia-main-nuclear-research-centre-kills-several-people-2026-12-04",
-        "time": "2026-12-04T21:14:57.162565+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "संयुक्त राष्ट्र: नए महासचिव पर क्यों नहीं बन पा रही सहमति? 31 दिसंबर की डेडलाइन करीब, आठ उम्मीदवार मैदान में",
-        "summary": "संयुक्त राष्ट्र के नए महासचिव के नाम पर अभी तक सहमति नहीं बन पाई है और नए महासचिव को 1 जनवरी 2027 को पदभार संभालना है। अभी तक ये भी जानकारी नहीं है कि अगर किसी उम्मीदवार पर सहमति नहीं बन पाती है तो फिर क्या व्यवस्था होगी",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/un-still-has-not-agreed-on-next-secretary-general-as-december-31-deadline-nears-2026-12-04",
-        "time": "2026-12-04T21:14:57.162578+00:00",
+        "time": "2026-12-04T22:17:27.968427+00:00",
         "category": "दुनिया"
       }
     ],
@@ -254,15 +254,15 @@
         "summary": "Suruchi Inder Singh, women 10m air pistol, ISSF World Cup Final आईएसएसएफ विश्व कप फाइनल में भारत की सुरुचि इंदर सिंह ने शानदार प्रदर्शन किया। सुरुचि ने महिलाओं की 10 मीटर एयर पिस्टल स्पर्धा में कांस्य पदक जीता। वह फाइनल ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/suruchi-inder-singh-clinched-a-bronze-medal-in-the-women-s-10m-air-pistol-event-at-the-issf-world-cup-final-2026-12-04",
-        "time": "2026-12-04T21:14:57.527811+00:00",
+        "time": "2026-12-04T22:17:28.064422+00:00",
         "category": "खेल"
       },
       {
         "title": "ओलंपिक 2028:  मीराबाई चानू ने क्वालिफायर से नाम लिया वापस, 53 किलो वर्ग में डेब्यू का इंतजार बढ़ा; जानें कारण",
-        "summary": "टोक्यो ओलंपिक की रजत पदक विजेता भारोत्तोलक मीराबाई चानू ने 2028 लॉस एंजिल्स ओलंपिक के क्वालिफायर से अपना नाम वापस ले लिया है, जिससे 53 किलोग्राम भार वर्ग में उनके डेब्यू का इंतजार बढ़ गया है।",
+        "summary": "Mirabai Chanu, LA Olympics 2028, Weightlifting, 53kg Category, IWF Qualifier 1, Doha Qualifier, Indian Weightlifting, Olympic Qualification, Koyel Bar, Gyaneshwari Yadav टोक्यो ओलंपिक की रजत पदक विजेता मीराबाई चानू ने नए",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/star-indian-weightlifter-mirabai-chanu-withdraws-from-la-olympics-qualifier-53kg-debut-delayed-2026-12-04",
-        "time": "2026-12-04T21:14:57.527845+00:00",
+        "time": "2026-12-04T22:17:28.064481+00:00",
         "category": "खेल"
       },
       {
@@ -270,7 +270,7 @@
         "summary": "Gagan Narang, Indian Olympic Association, IOA Elections 2026, Vijender Singh, Virendra Sachdeva, PT Usha, IOA President, IOA Vice President Election, Indian Sports, Olympic Medalist, Neeta Ambani, PV Sindhu, Harmanpreet ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/gagan-narang-to-become-new-ioa-president-vijender-singh-to-contest-vice-president-election-2026-12-04",
-        "time": "2026-12-04T21:14:57.527863+00:00",
+        "time": "2026-12-04T22:17:28.064514+00:00",
         "category": "खेल"
       },
       {
@@ -278,7 +278,7 @@
         "summary": ",d gukesh ,javokhir sindarov ,world chess championship 2026 ,gukesh vs sindarov ,chess world championship ,d gukesh news ,indian chess ,world chess champion ,chess championship final ,14 game match ,fide Tags(max 10) cri",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/d-gukesh-struggles-against-javokhir-sindarov-world-champion-admits-mistakes-after-8th-game-draw-2026-12-04",
-        "time": "2026-12-04T21:14:57.527877+00:00",
+        "time": "2026-12-04T22:17:28.064542+00:00",
         "category": "खेल"
       },
       {
@@ -286,7 +286,7 @@
         "summary": "Sindarov Holds Gukesh to Easy Draw in Game 8, Moves Closer to World Chess Championship Title विश्व चैंपियनशिप: आठवीं बाजी में भी गुकेश को नहीं मिली जीत, सिंदारोव ने आसानी से ड्रॉ कराया मुकाबला",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/sindarov-holds-gukesh-to-easy-draw-in-game-8-moves-closer-to-world-chess-championship-title-2026-12-03",
-        "time": "2026-12-04T21:14:57.527893+00:00",
+        "time": "2026-12-04T22:17:28.064565+00:00",
         "category": "खेल"
       },
       {
@@ -294,7 +294,7 @@
         "summary": "Gagan Narang Aims to Take Olympic Movement to Villages, Promises Clean and Safe Sports आईओए के अध्यक्ष बने गगन नारंग: बोले- गांवों और छोटे शहरों तक ओलंपिक आंदोलन पहुंचाना लक्ष्य; पारदर्शिता पर जोर",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/gagan-narang-aims-to-take-olympic-movement-to-villages-promises-clean-and-safe-sports-2026-12-03",
-        "time": "2026-12-04T21:14:57.527905+00:00",
+        "time": "2026-12-04T22:17:28.064587+00:00",
         "category": "खेल"
       },
       {
@@ -302,7 +302,7 @@
         "summary": "Indian Boxers Win 12 Medals at World Boxing Cup Finals, Including Four Silver वर्ल्ड बॉक्सिंग कप फाइनल्स: भारत को चार रजत और आठ कांस्य पदक, ज्योति-सनेह समेत इन मुक्केबाजों ने मारी बाजी",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/indian-boxers-win-12-medals-at-world-boxing-cup-finals-including-four-silver-2026-12-03",
-        "time": "2026-12-04T21:14:57.527917+00:00",
+        "time": "2026-12-04T22:17:28.064607+00:00",
         "category": "खेल"
       },
       {
@@ -310,23 +310,23 @@
         "summary": "Azerbaijan-to-host-u20-world-athletics-championships-2028-nairobi-to-host-2029-world-championships अंडर-20 विश्व एथलेटिक्स चैंपियनशिप 2028: अजरबैजान को मिली मेजबानी, 2029 विश्व चैंपियनशिप की तारीखों का भी एलान",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/azerbaijan-to-host-u20-world-athletics-championships-2028-nairobi-to-host-2029-world-championships-2026-12-03",
-        "time": "2026-12-04T21:14:57.527928+00:00",
+        "time": "2026-12-04T22:17:28.064628+00:00",
         "category": "खेल"
       },
       {
         "title": "ब्राजील के पूर्व फुटबॉलर पल्हिन्हा का 58 साल की उम्र में निधन, कार हादसे में गंवाई जान",
-        "summary": "Brazil-former-footballer-palhinha-dies-car-accident ब्राजील के पूर्व फुटबॉलर पल्हिन्हा का 58 साल की उम्र में निधन, कार हादसे में गंवाई जान",
+        "summary": "ब्राजील के दिग्गज पूर्व फुटबॉलर पल्हिन्हा का 58 वर्ष की आयु में एक सड़क दुर्घटना में निधन हो गया है। उनके अचानक जाने से खेल जगत में शोक की लहर है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/brazil-former-footballer-palhinha-dies-car-accident-2026-12-03",
-        "time": "2026-12-04T21:14:57.527938+00:00",
+        "time": "2026-12-04T22:17:28.064649+00:00",
         "category": "खेल"
       },
       {
         "title": "भारतीय ओलंपिक संघ: गगन नारंग के IOA अध्यक्ष बनने पर अभिनव बिंद्रा ने क्या कहा? ओलंपिक चैंपियन ने दी खास बधाई",
-        "summary": "Abhinav Bindra, Gagan Narang, Indian Olympic Association, IOA President Election, IOA Elections, Olympic Medalist, Indian Sports, Olympic Movement, Anju Bobby George, Vijender Singh गगन नारंग भारतीय ओलंपिक संघ के नए अध्य",
+        "summary": "ओलंपिक चैंपियन अभिनव बिंद्रा ने गगन नारंग को भारतीय ओलंपिक संघ (IOA) का नया अध्यक्ष बनने पर बधाई दी है। उन्होंने देश में खेल और ओलंपिक आंदोलन को आगे बढ़ाने के लिए नारंग को शुभकामनाएं दीं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/abhinav-bindra-congratulates-gagan-narang-on-his-unopposed-election-as-indian-olympic-association-president-2026-12-03",
-        "time": "2026-12-04T21:14:57.527956+00:00",
+        "time": "2026-12-04T22:17:28.064710+00:00",
         "category": "खेल"
       }
     ],
@@ -336,7 +336,7 @@
         "summary": "यामी गौतम और सनी कौशल एक बार फिर चोरी और सस्पेंस से भरी कहानी लेकर लौट रहे हैं। फिल्म 'चोर निकल के भागा' का अब दूसरा पार्ट 'चोर निकल के भागा 2' आने वाला है। फिल्म का ट्रेलर शुकवार शाम को रिलीज कर दिया गया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/chor-nikal-ke-bhaga-2-trailer-out-yami-gautam-and-sunny-kaushal-return-with-action-thrills-and-suspense-2026-12-04",
-        "time": "2026-12-04T21:14:57.890730+00:00",
+        "time": "2026-12-04T22:17:28.386583+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,7 +344,7 @@
         "summary": "कैटरीना कैफ और विक्की कौशल हाल ही में एयरपोर्ट पर नजर आए। इस दौरान एक्ट्रेस बेटे विहान को गोद में लिए दिखाई दीं। अब कपल की इस आउटिंग के वीडियोज भी सोशल मीडिया पर वायरल हो रहे हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/katrina-kaif-hides-son-vihaan-face-with-umbrella-at-airport-videos-with-vicky-kaushal-go-viral-2026-12-04",
-        "time": "2026-12-04T21:14:57.890766+00:00",
+        "time": "2026-12-04T22:17:28.386621+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -352,7 +352,7 @@
         "summary": "रियलिटी शो 'बिग बॉस 20' में माही विज और आम्रपाली में बहस हो गई। हालांकि, दोनों के बीच इस बहस ने गंभीर रूप नहीं लिया, बल्कि मजेदार अंदाज में चली। काजी तौकीर की वजह से माही विज ने कुछ ऐसा कहा कि आम्रपाली बिना जवाब दिए नहीं",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bigg-boss-20-mahhi-vij-amrapali-dubey-fun-argument-because-of-qazi-touqeer-new-promo-out-2026-12-04",
-        "time": "2026-12-04T21:14:57.890790+00:00",
+        "time": "2026-12-04T22:17:28.386646+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +360,7 @@
         "summary": "हॉलीवुड अभिनेता क्रिस हेम्सवर्थ फिल्म 'अवेंजर्स डूम्सडे' की वजह से चर्चा में हैं। एक्टर इन दिनों फिल्म के प्रमोशन में व्यस्त हैं। अब उनसे जुड़ा एक हैरान करने वाला मामला सामने आया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/hollywood/chris-hemsworth-avoids-man-lunging-at-him-during-avengers-doomsday-event-in-australia-2026-12-04",
-        "time": "2026-12-04T21:14:57.890806+00:00",
+        "time": "2026-12-04T22:17:28.386690+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,7 +368,7 @@
         "summary": "Diljit Dosanjh: पंजाबी सिंगर-एक्टर दिलजीत दोसांझ कल लखनऊ में परफॉर्म करेंगे। कॉन्सर्ट के लिए वे नवाबों के शहर पहुंच चुके हैं। सोशल मीडिया पोस्ट के जरिए दिलजीत ने अपडेट शेयर किया है। दिलजीत दोसांझ कड़ी सुरक्षा के बीच एयरप",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/aura-india-tour-2026-punjabi-singer-actor-diljit-dosanjh-arrives-lucknow-for-tomorrow-concert-shares-post-2026-12-04",
-        "time": "2026-12-04T21:14:57.890822+00:00",
+        "time": "2026-12-04T22:17:28.386710+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -376,7 +376,7 @@
         "summary": "लोकसभा और राज्यसभा से परिसीमन और महिला आरक्षण विधेयक पास हो गए हैं। अब आधे राज्यों से मंजूरी मिलने के बाद राष्ट्रपति के हस्ताक्षर से आयोग गठन आदि की प्रक्रिया शुरू होगी। बिल के पास होने पर अभिनेता सलमान खान ने खुशी जताते",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/maatrubhumi-film-star-salman-khan-welcomes-passage-of-women-reservation-bill-says-more-power-to-our-women-2026-12-04",
-        "time": "2026-12-04T21:14:57.890839+00:00",
+        "time": "2026-12-04T22:17:28.386730+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -384,7 +384,7 @@
         "summary": "सलमान खान की फिल्म 'मातृभूमि' आज शुक्रवार को सिनेमाघरों में लग गई है। फिल्म को लेकर फैंस में काफी क्रेज देखने को मिल रहा है। फिल्म की रिलीज के साथ सलमान ने फैंस को एक और सरप्राइज दिया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/salman-khan-surprises-fans-at-maatrubhumi-theatre-visit-receives-special-portrait-with-mother-salma-khan-2026-12-04",
-        "time": "2026-12-04T21:14:57.890858+00:00",
+        "time": "2026-12-04T22:17:28.386747+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -392,7 +392,7 @@
         "summary": "फिल्म 'ईठा' में श्रद्धा कपूर लीड रोल में हैं। यह फिल्म आज 04 दिसंबर को रिलीज हुई है। भोजपुरी अभिनेत्री अक्षरा सिंह भी इस फिल्म में नजर आई हैं। उन्होंने श्रद्धा कपूर के साथ काम करने का अनुभव साझा किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/akshara-singh-speaks-on-working-with-shraddha-kapoor-in-eetha-film-says-she-gave-me-a-comfortable-space-2026-12-04",
-        "time": "2026-12-04T21:14:57.890873+00:00",
+        "time": "2026-12-04T22:17:28.386765+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -400,7 +400,7 @@
         "summary": "हैरी पॉटर की जादुई दुनिया एक बार फिर दर्शकों के बीच लौटने वाली है। HBO की आगामी सीरीज 'हैरी पॉटर एंड द फिलॉसफर्स स्टोन' को लेकर फैंस काफी एक्साइटेड हैं। इस सीरीज में अभिनेता डोमिनिक मैकलॉफलिन हैरी पॉटर का किरदार निभाते न",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/hollywood/daniel-radcliffe-writes-personal-letter-to-new-harry-potter-dominic-mclaughlin-shares-special-advice-2026-12-04",
-        "time": "2026-12-04T21:14:57.890890+00:00",
+        "time": "2026-12-04T22:17:28.386784+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -408,25 +408,33 @@
         "summary": "श्रद्धा कपूर की फिल्म 'ईठा' आज शुक्रवार को सिनेमाघरों में रिलीज हो गई है। इस फिल्म के साथ अभिनेत्री 9 साल बाद किसी सोलो मूवी में नजर आई हैं। जानिए फिल्म के लिए बॉक्स ऑफिस पर पहला दिन कैसा रहा।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/box-office-collection-shraddha-kapoor-eetha-opens-slow-clashes-with-salman-khan-maatrubhumi-2026-12-04",
-        "time": "2026-12-04T21:14:57.890906+00:00",
+        "time": "2026-12-04T22:17:28.386802+00:00",
         "category": "मनोरंजन"
       }
     ],
     "business": [
       {
+        "title": "RBI ने फिर बढ़ाया अपना रेपो रेट, आम लोगों ने दी तीखी प्रतिक्रिया दागे तीखे सवाल!",
+        "summary": "RBI ने फिर बढ़ाया अपना रेपो रेट, आम लोगों ने दी तीखी प्रतिक्रिया दागे तीखे सवाल!",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/video/business/rbi-raises-repo-rate-again-the-public-reacts-sharply-posing-pointed-questions-2026-12-05",
+        "time": "2026-12-04T22:17:28.846606+00:00",
+        "category": "बिजनेस"
+      },
+      {
         "title": "स्पाइसजेट पर आर्थिक संकट गहराया: 5 से 10 दिसंबर तक सभी नियमित उड़ानें बंद, आखिर क्यों आई ऐसी नौबत?",
         "summary": "Spicejet seeks government nod to suspend scheduled flights december 5 to 10 cash crisis स्पाइसजेट ने 5 से 10 दिसंबर तक सभी नियमित उड़ानें बंद करने का एलान किया है। कंपनी इस दौरान रोजाना चार्टर उड़ानें चलाएगी। 11 दिसंबर स",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/spicejet-seeks-government-nod-to-suspend-scheduled-flights-december-5-to-10-cash-crisis-2026-12-04",
-        "time": "2026-12-04T21:14:58.236185+00:00",
+        "time": "2026-12-04T22:17:28.846642+00:00",
         "category": "बिजनेस"
       },
       {
         "title": "आयकर विभाग: विदेशी निवेशकों को टैक्स छूट का रास्ता आसान, अब बताने होंगे ये पांच सबूत; विभाग ने बदले नियम",
-        "summary": "आयकर विभाग ने विदेशी निवेशकों के लिए टैक्स छूट के नियमों को आसान बनाते हुए नया रूल 75 लागू किया है। अब निवेशकों को टैक्स लाभ पाने के लिए पांच जरूरी दस्तावेज और सबूत देने होंगे।",
+        "summary": "विदेशी निवेशकों के लिए आयकर विभाग ने टैक्स संधि के नियम बदले हैं। जानिए नया रूल 75, पांच जरूरी दस्तावेज, फॉर्म 41A और टाइगर ग्लोबल केस का पूरा असर।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/income-tax-department-simplifies-treaty-benefit-rules-for-foreign-investors-specifies-five-key-proofs-2026-12-04",
-        "time": "2026-12-04T21:14:58.236220+00:00",
+        "time": "2026-12-04T22:17:28.846686+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,7 +442,7 @@
         "summary": "मुंबई क्राइम ब्रांच ने गोरेगांव और मुंब्रा में छापेमारी कर नामी ब्रांड 'अमूल' के नाम पर नकली मक्खन बनाने और सप्लाई करने वाले सिंडिकेट का भंडाफोड़ किया है। जानिए 25 लाख के जब्त सामान, पैकेजिंग सामग्री और एफएसएसएआई कानून क",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/mumbai-crime-branch-busts-fake-amul-butter-racket-5-arrested-2-740-kg-counterfeit-butter-seized-in-goregaon-2026-12-04",
-        "time": "2026-12-04T21:14:58.236237+00:00",
+        "time": "2026-12-04T22:17:28.846708+00:00",
         "category": "बिजनेस"
       },
       {
@@ -442,7 +450,7 @@
         "summary": "दिल्ली में 4 दिसंबर को सोना 2,800 रुपये गिरकर 1,25,500 रुपये प्रति 10 ग्राम पर आया। सोने में 2,800 रुपये की गिरावट दर्ज हुई। इसकी कीमत पिछले बंद भाव से घटकर 1,25,500 रुपये प्रति 10 ग्राम रही।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/bazaar/gold-silver-price-sone-chandi-ka-bhav-aaj-ke-sone-chandi-ka-bhav-god-price-today-sillver-price-today-2026-12-04",
-        "time": "2026-12-04T21:14:58.236255+00:00",
+        "time": "2026-12-04T22:17:28.846728+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +458,7 @@
         "summary": "भारतीय रिजर्व बैंक अगले वित्त वर्ष से देश में पॉलीमर (प्लास्टिक) के नोट उतारने की योजना पर काम कर रहा है और इसका लक्ष्य अप्रैल रखा गया है। जानिए 10 और 20 रुपये के नोटों पर ट्रायल, इनकी मजबूती और पुराने नोटों पर पड़ने वाल",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/plastic-currency-notes-in-india-soon-rbi-targets-april-launch-for-polymer-banknotes-2-billion-notes-in-rs-10-2026-12-04",
-        "time": "2026-12-04T21:14:58.236268+00:00",
+        "time": "2026-12-04T22:17:28.846745+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +466,7 @@
         "summary": "सोने की कीमतों में 30% से ज्यादा गिरावट के बावजूद आरबीआई को गोल्ड लोन से सिस्टम पर खतरा नहीं दिख रहा। जानिए किन एनबीएफसी पर बढ़ सकता है दबाव और गोल्ड लोन ग्राहकों पर क्या होगा असर।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/gold-price-correction-poses-no-systemic-risk-but-some-nbfcs-may-face-stress-rbi-2026-12-04",
-        "time": "2026-12-04T21:14:58.236283+00:00",
+        "time": "2026-12-04T22:17:28.846763+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +474,7 @@
         "summary": "ताजा खरीफ प्याज की बढ़ी आवक से थोक भाव एक महीने में 41 फीसदी घटे। खुदरा कीमतों, प्रमुख शहरों और आगे की आवक से जुड़ी पूरी जानकारी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/onion-wholesale-prices-fall-41-pc-in-a-month-on-higher-kharif-arrivals-govt-2026-12-04",
-        "time": "2026-12-04T21:14:58.236297+00:00",
+        "time": "2026-12-04T22:17:28.846780+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,23 +482,15 @@
         "summary": "सेंसेक्स 429.57 अंक बढ़कर 83,796.94 पर और निफ्टी 25,698.90 पर बंद हुआ। आरबीआई ने रेपो दर बढ़ाकर 6 फीसदी की।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/sensex-closing-bell-share-market-closing-sensex-nifty-share-market-news-and-updates-2026-12-04",
-        "time": "2026-12-04T21:14:58.236309+00:00",
+        "time": "2026-12-04T22:17:28.846794+00:00",
         "category": "बिजनेस"
       },
       {
         "title": "आरबीआई रेपो रेट: दो महीने में 75 आधार अंक दर बढ़ने से आपकी ईएमआई पर क्या असर? एमपीसी के फैसले का मतलब जानिए",
-        "summary": "भारतीय रिजर्व बैंक (RBI) की मौद्रिक नीति समिति (MPC) ने खुदरा महंगाई को 6 प्रतिशत के भीतर रखने के उद्देश्य से नीतिगत ब्याज दर यानी रेपो रेट में 50 बेसिस प्वाइंट्स (0.50%) की अप्रत्याशित",
+        "summary": "RBI द्वारा रेपो रेट में 50 आधार अंक की बढ़ोतरी से आपकी होम और ऑटो लोन की ईएमआई का बोझ और बढ़ना तय है। महंगाई पर लगाम कसने के लिए यह सख्त कदम उठाया गया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/rbi-hikes-repo-rate-by-50-bps-to-6-how-cumulative-75-bps-increase-stretches-home-loan-emis-2026-12-04",
-        "time": "2026-12-04T21:14:58.236327+00:00",
-        "category": "बिजनेस"
-      },
-      {
-        "title": "टाटा संस लिस्टिंग: आरबीआई गवर्नर बोले- नियमों के तहत होगी कार्रवाई; 158 साल पुराने 'टाटा वे' पर क्या असर",
-        "summary": "आरबीआई गवर्नर संजय मल्होत्रा ने स्पष्ट किया है कि टाटा संस की लिस्टिंग से जुड़े नियमों और कानूनी प्रावधानों को सख्ती से लागू किया जाएगा।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/business/business-diary/rbi-stands-firm-on-tata-sons-listing-mandate-governor-sanjay-malhotra-lauds-governance-virtues-2026-12-04",
-        "time": "2026-12-04T21:14:58.236340+00:00",
+        "time": "2026-12-04T22:17:28.846815+00:00",
         "category": "बिजनेस"
       }
     ],
@@ -501,6 +501,14 @@
         "source": "91Mobiles",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDhTaUZvTmJhU1F2bjYzanFSM3pqdjJwVldaMHB2UmdCVFdmMDUwWXFfNmxuQUxUVFp0TGI3OFRqdWt2RGtKMEZOdFBJVTJlU3VmMUhaSEtiMUliZTRnUF8zNEVKX1VlQ1pDdXdoeDR5X1hMdXFLTk55bkEzRTN3RGxzZFTSAYoBQVVfeXFMTnpVaklRUUV3LXNaZS1nNUVYbGhFS2pybXNTVzFLYWxnNjhfaUxSdHQxcHVYN2F6Yk5CNGFvYjlCN3RENGJuRzdlZnRISE4xSF9lcDB1UGJicUgwMzdRRmxRcHNiOENjYXV0RWtkSDQtdlR5QTd6QzVtYW1ZV1N0ZU9pZThpSlZrbFdn?oc=5",
         "time": "2026-12-04T10:57:13+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "Acer Swift Air 14 लैपटॉप भारत में लॉन्च, 1.19kg वजन, 120Hz स्क्रीन और AI फीचर्स से लैस; जानें कीमत",
+        "summary": "Acer Swift Air 14 लैपटॉप भारत में लॉन्च, 1.19kg वजन, 120Hz स्क्रीन और AI फीचर्स से लैस; जानें कीमत Gadgets 360 आ गया 19 घंटे चलने वाला नया लैपटॉप, 14 इंच स्क्रीन और तेज प्रोसेसर भी, इतनी है कीमत Hindustan 32GB RAM और टचस",
+        "source": "Gadgets 360",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNb3RTSWQ3ZWNmQWJMLVRCTk5odVJydU54Szd3YVpKVnI3aUhyY3ZOaVF0STRsMTF2RnhmblBCUjhyYVlUelgxbm5KQzgtaDB0VVdodkZ1T01GSjdDRkF1X3JyUkNPdFBrOVpUS3Ftd2VQR0ZsTWFYMnhET1NkMjJxajdSc0NEVTNmVTdZbDNDNXRlbHo0S1lNQjUzQm9FZGMycXgyU0J5TzJ6TjZrb19oTWVmNnJiREZwUGRuZmxSOVVZSmRlbFVXSS1hRDItZDFwTno1cWZDSHN4UzAySXBva1p1WkI4TEtoNGNTSlh4b29pTlZQQndnUNIBgAJBVV95cUxPN3BqYTlIM0N3YlFtOEZ0dnhIVVZCdHZodFlvUHloXzRlYlRlZ0cwUVMza1RLSE1KYVVwX1hMem8tN3VUTFVwUU44U1h5eWZab3Z6UThRMEpVLXFxR1NBLUhZTGdobTZCb2ZIMi1jQXNCd1R2NXVCUVZkTHM3X2FhRlFyTWxFYllwbzY1WmY5VGIxYk5qZVd0N1p1dHNEcDJVTjBUQ2lYNXVGaGZlTW1QSldHb1VYOE9fVWRDRGtFbXk0SWRhZDJ3cjZUMDZqOWNEaGIxVTBjclhfc3QyS1I4NWxmQzN3RlNRZ2FCZDVzSkNyLThLQUtDMV9iQ2dhaGp2?oc=5",
+        "time": "2026-12-04T10:17:57+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -520,11 +528,27 @@
         "category": "टेक्नोलॉजी"
       },
       {
+        "title": "आईकू 16एस हुआ टीज: सिल्वर-ग्रे लुक, 3डी ग्लास फिनिश और दमदार कैमरा मॉड्यूल से लैस, भारत में कब होगा लॉन्च?",
+        "summary": "आईकू 16एस हुआ टीज: सिल्वर-ग्रे लुक, 3डी ग्लास फिनिश और दमदार कैमरा मॉड्यूल से लैस, भारत में कब होगा लॉन्च? Amar Ujala भारत में आ रहा पावरफुल फोन iQOO 16, कंपनी ने किया कंफर्म, मिलेगा डुअल चिप AajTak iQOO 16s रूस की रिटेल",
+        "source": "Amar Ujala",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnM2eTQ0c0hETWZ3ODZubTgyVkVVcHJCZ28xRFo3SWJNbHhicnRLYVM2TG02RDl3S2ZOajBnNGhKMW03bWh5bjQ2SFRtWlNRUEFTUzVVU1hrb3lFR0JRc1Q1bi1mSGNSYXF2NGZIUlcxaGxoTkJyeldITHBvX0NKWlg4cHdnVHJlRDlaUHdBWVk5b29JdnFjT0g5R01DQmVQZlhnWFFkMWY0eDdoUENCUjd1S2ZQaGFzYnpFUlNkclc?oc=5",
+        "time": "2026-12-04T13:09:26+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
         "title": "Samsung Galaxy S27 Ultra जल्द भारत में होगा लॉन्च, BIS पर हुआ लिस्ट, सामने आए फीचर्स",
         "summary": "Samsung Galaxy S27 Ultra जल्द भारत में होगा लॉन्च, BIS पर हुआ लिस्ट, सामने आए फीचर्स India TV Hindi Samsung Galaxy S27 vs Galaxy S26: फीचर्स, कैमरा और प्रोसेसर में अंतर Prabhat Khabar क्या गैलेक्सी एस27 अल्ट्रा का कैमरा ",
         "source": "India TV Hindi",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYXA3cXo2RGljWjE3aHQ3bHZ5X0RMZFRQSWJPU2tjTUMxTDNYYmtQN1JZUmNCSmVENVd6WDNySlVuU2ZTSGNLZG1JX3FZZjUzZWNKUE9wcTh6NmNSUGJqcUUxZlJJUnFFLWczX0xmeFljd0U0SkRsQnRDbUp6RnNLejlZUHhaeUJXQW5kUjVtTnM4V2VIYTFXUWpnbE5PekctTk1sR0pFS3lwMTEwQ0hRNjNPWkJZLVFCUVN3Z3N1bTl3aVdNdk4yWGhSeHZFLW8?oc=5",
         "time": "2026-12-04T10:43:07+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "vivo V80 FE 5G फोन 50MP Selfie कैमरा और 7000mAh बैटरी के साथ फिलीपींस में ऑफिशियली लॉन्च, देखें प्राइस और स्पेसिफिकेशन्स",
+        "summary": "vivo V80 FE 5G फोन 50MP Selfie कैमरा और 7000mAh बैटरी के साथ फिलीपींस में ऑफिशियली लॉन्च, देखें प्राइस और स्पेसिफिकेशन्स 91Mobiles Vivo X300 FE Review : कॉम्पैक्ट साइज और दमदार कैमरा, क्या पैसा वसूल है ये फोन AajTak ज़ाइ",
+        "source": "91Mobiles",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbGE1dzlSYURIV0xLcG9VRUxrMlg1cW1RWE1kMmktcVV1OVpQeXA2OWFBcjhPNEZ3M0w2bzkwM24ydEFlOUhySzN0UFB3eWh6WVFhSFJyMzJlbXBaTVIyVzRPcVRmbmF1ZnZISmZwS0RoblYyOGs2VjF4MDRIQ280SG5QUXFkYWJ1RnVXT0lMV3NuNUXSAZgBQVVfeXFMTUg4WVhVV2RvMWdkY3R0UXFJSlJsSzNHMHAtZFhfZW9pdFJTLUt1VG82UkpqNDRUT1VkUXNxT3B1OUdFUFRwWkdld2VxSzNwQzJISWltMmFHZTcySWdDQUJZdkNCYl83ZGhOQnRYRkxtVm5SaUFzUlhWRkZ5dlkzaHFKalBTX3JOQnJobFhLTVI1VlUxSllEZmE?oc=5",
+        "time": "2026-12-03T05:38:00+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -536,19 +560,11 @@
         "category": "टेक्नोलॉजी"
       },
       {
-        "title": "Vivo V80 FE Launch: 7,000mAh की महा-बैटरी और 50MP के तीन कैमरों के साथ लॉन्च हुआ नया स्मार्टफोन, जानिए कीमत और फीचर्स",
-        "summary": "Vivo V80 FE Launch: 7,000mAh की महा-बैटरी और 50MP के तीन कैमरों के साथ लॉन्च हुआ नया स्मार्टफोन, जानिए कीमत और फीचर्स Prabhat Khabar Vivo X300 FE Review : कॉम्पैक्ट साइज और दमदार कैमरा, क्या पैसा वसूल है ये फोन AajTak ज़",
-        "source": "Prabhat Khabar",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS213MjhveklBdkluNm9oeEt5OF9qbFE3NVhHQmJ2YThHdGlNUzBRU1VwU0FZWm5KN2ljSGE5SFRBMWVETGpUbE1UMURWbHd6blQ1eFVHaDNpRUMtc3hrT3BpNkVHMUFnTUJJbi1TVlRBWVN2bnhUVGRyb25xaUp6d1VsSDFVY2prTjkwZXNFcEFWVHZQTjNGNm01Nl9sSDBtazgyYUgycmVmbHkwazdiVERmYU1vUQ?oc=5",
-        "time": "2026-12-03T07:56:45+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "vivo S70 Series 14 दिसंबर होगी चीन में लॉन्च, मिल सकता है 64MP Telephoto कैमरा और 7,000mAh बैटरी",
-        "summary": "vivo S70 Series 14 दिसंबर होगी चीन में लॉन्च, मिल सकता है 64MP Telephoto कैमरा और 7,000mAh बैटरी 91Mobiles",
-        "source": "91Mobiles",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWGJFX081LWF2T1ZqVDd6eThyQmtyZm1EcGZFLVhLU3l4Wl9QRmhHTTd4bE9mZW14U1pEanRCZ1dtNEN6RE16dDRCNjV2dmVGQ0o3WHFNSzg2eFVQRjZ3VzNMNXFvSmJMejd0SzFzZ3RTYy1hUGdOaDQ0UTdWMUQtaEs0RDBKSGI0T1NvTHd3TE11ZGVOTHfSAZsBQVVfeXFMTnVQUFMtajIwaERUZmF2azhPODUybXRJZjlTbUlrVTV3OTBKV0xEN3FkMTBPQVh2ZkJCSWdjYkRJbUJtbXZvMzFwcFdNYW0xZUVORHJxZmQxdUZ3elFDYmRSWi1NX0hRa0w2ZWRELWhvckNqcVFEWkRuWVhnVFBjMnQ2anJfTGhTMHQxUFV2eEk1ZFRQOWF5ZHNoX2M?oc=5",
-        "time": "2026-12-04T05:19:12+00:00",
+        "title": "14 दिसंबर को लॉन्च होगी Vivo की नई S सीरीज, कंपनी ने किया कंफर्म",
+        "summary": "14 दिसंबर को लॉन्च होगी Vivo की नई S सीरीज, कंपनी ने किया कंफर्म India TV Hindi 64MP पेरिस्कोप कैमरा वाला Vivo का नया 5G फोन, 14 दिसंबर को लॉन्च होगी S70 सीरीज Jagran vivo S70 vs Nothing Phone 3 vs OPPO K14 Turbo Pro: स्",
+        "source": "India TV Hindi",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVmV6U0h4WEZEenZCRldtbk95T2RHWl80OGM1c2FZS1ZhM1l5SWMyNW1Hc0RGN3VpaE1lUDJnMVg1ZW4tbVQyWV9KREZOU0RpSGVzR0dLdWJJeTNTU2lxMHhoeHlGelJYYkRlR2hTWEE2MkdRRHhJc2pPNTRSSm1heFAwbmhsX3lXN2lpdkdTY0c2U2hULUZRa3BZSjBEY0FWa3RrRHFEVjE4VEs5NFBZRGRTZ9IBuAFBVV95cUxQajNTRVBkMHR5VzFTVEJkcF9ZTDBRRTdMb2N5V2RadzE4dEFLN1VQeTNVbndHQTRCTTl6T3pFcWJSNzJQdG5EcVpfUjVQLWRia1dSdU9TWGNuYjZNX3RjclRxUk1rQ2lpZDhDOVF6aDRSVTIxX2lQOHFPaVlVc1p4SzRWTFJxVW1xNW50M1hRTlVVWEpnSmhPS1E0V19wUDQ0VW02Q1lXUzh3dlpBd3NCOTY1Q1lEWGda?oc=5",
+        "time": "2026-12-04T09:39:10+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -557,22 +573,6 @@
         "source": "AajTak",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNldQMENSYzlUb2hEV3N4cDFmN3lkSlg2ZVVCUlBhNUhmbF9OWTdneU9EX0hfcno2N3JScnZWTW1acHgwRFdXc05VZzNYY0Z0djlnblVNUFJmckk0RkJSTFgweGR2YnkwandDajQ3VkVERzhuRnZndEtlSXpUTl9XOHloSURiUzU5OEJUVXUtRFp3Si1oRWtzUEUwMmo3dDAtbTFjRmRPQ2dBNmxNUXpXV2I4c0tmdlXSAbcBQVVfeXFMTzZXUDBDUmM5VG9oRFdzeHAxZjd5ZEpYNmVVQlJQYTVIZmxfTlk3Z3lPRF9IX3J6NjdyUnJ2Vk1tWnB4MERXV3NOVWczWGNGdHY5Z25VTVBSZnJJNEZCUkxYMHhkdmJ5MGp3Q2o0N1ZFREc4bkZ2Z3RLZUl6VE5fVzh5aElEYlM1OThCVFV1LURad0otaEVrc1BFMDJqN3QwLW0xY0ZkT0NnQTZsTVF6V1diOHNLZnZV?oc=5",
         "time": "2026-12-04T11:49:33+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "हवा के साथ सुरक्षा का भी ध्यान! ऐसे बनते हैं एंटी-सुसाइड फैन",
-        "summary": "हवा के साथ सुरक्षा का भी ध्यान! ऐसे बनते हैं एंटी-सुसाइड फैन AajTak",
-        "source": "AajTak",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenJkeEs4akM5U3dQR3REbnZOcjlKOGVBSWNfR21iZERqc1BTRFVKUTl5QVZzOFNZV21NQlZTR3E4enRxalZfRzZiekxfaGVQczJFbTBldmtZXzZvakxKS3BGSkl5VVdwTEpEUlhxS0pGbEc5QW5HWW90MkNWaDlxNlNTUVZRWjNsMWFfSnh0cE02ZGdEMk5RdW1HYUw3UkhpSC12SjhWM0NsVFVBcVBrVTJPQkF4YlVfb09PVWlLYWhLWFHSAcMBQVVfeXFMUHpyZHhLOGpDOVN3UEd0RG52TnI5SjhlQUljX0dtYmREanNQU0RVSlE5eUFWczhTWVdtTUJWU0dxOHp0cWpWX0c2YnpMX2hlUHMyRW0wZXZrWV82b2pMSktwRkpJeVVXcExKRFJYcUtKRmxHOUFuR1lvdDJDVmg5cTZTU1FWUVozbDFhX0p4dHBNNmRnRDJOUXVtR2FMN1JIaUgtdko4VjNDbFRVQXFQa1UyT0JBeGJVX29PT1VpS2FoS1hR?oc=5",
-        "time": "2026-12-04T10:48:24+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "iQOO 16s की पहली झलक आई सामने, 7,650mAh बैटरी व 3x पेरिस्कोप कैमरे के साथ देगा OnePlus और Realme को सीधी टक्कर",
-        "summary": "iQOO 16s की पहली झलक आई सामने, 7,650mAh बैटरी व 3x पेरिस्कोप कैमरे के साथ देगा OnePlus और Realme को सीधी टक्कर Navbharat Live भारत में आ रहा पावरफुल फोन iQOO 16, कंपनी ने किया कंफर्म, मिलेगा डुअल चिप AajTak iQOO 16s रूस ",
-        "source": "Navbharat Live",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS3p5X2N1M2N4TGlYRzM3dHdPY3dwLVZHRmZuZm9oX2FDcmVVOXF1RWc0eE1lcG9STm9fX0JxeU0zT01sR19GdmFldEFpUFBoOF9YY1F4ZlVwck5fVUlVT0JHTVFwVEVyOFdrOS1zRXRfeHJCZ2VOOUI4VmM3dzkwX1NNMFQ0X0JySngyTmZKVHRBTnpIWmsteEE1aC0zQlVHczRmNlpZZlMxZjNlQXdKSE5GcTR2dWFEUjZoN2FXZkNqS09yeGNpVUZsRTQyZ9IB2wFBVV95cUxOWmFkU3pyZGpoOTdoaXFuR2VRb0F3ZmVfQkwxeHpYU3NYOG15MG1Rc21mV1Nab1ptQU1rWVdJVFc2Y0NPTm1Fd3dnVURHVEcteDdRVEZfNHpnV0laQnJ0c2U4SXdrTDNveFZMRlllZzJBcEk0NU42dlFjbUl6SFc5ZEZwZE9XdF9FRGJxblZsMEl6UHNxeTBnaFZSWDl6ZEV4akVDLUJIN29XR1gtY1k0UDh3NVZFbWpNSEVoZ1lwNy1fOHRnVGpfLXd5MHh2OHV5R1FfXzY4ZzR1WlU?oc=5",
-        "time": "2026-12-03T10:40:09+00:00",
         "category": "टेक्नोलॉजी"
       }
     ]
