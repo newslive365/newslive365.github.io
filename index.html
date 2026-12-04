@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NewsLive365 — ताज़ा हिंदी समाचार</title>
+<meta name="description" content="NewsLive365 — देश, दुनिया, खेल, मनोरंजन और बिजनेस की ताज़ा खबरें, हर पल अपडेट।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span id="liveClock" class="clock">—</span>
+      <span class="topbar-tagline">विश्वसनीय खबर, हर पल अपडेट</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">N365</span>
+        <span class="brand-text">
+          <strong>NewsLive<em>365</em></strong>
+          <small>ताज़ा खबरें, हर पल</small>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="मेन्यू खोलें">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link active" data-cat="home">होम</a>
+        <a href="#india" class="nav-link" data-cat="india">देश</a>
+        <a href="#world" class="nav-link" data-cat="world">दुनिया</a>
+        <a href="#sports" class="nav-link" data-cat="sports">खेल</a>
+        <a href="#entertainment" class="nav-link" data-cat="entertainment">मनोरंजन</a>
+        <a href="#business" class="nav-link" data-cat="business">बिजनेस</a>
+        <a href="#tech" class="nav-link" data-cat="tech">टेक्नोलॉजी</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="ticker-bar">
+    <div class="wrap ticker-inner">
+      <span class="ticker-label">ब्रेकिंग</span>
+      <div class="ticker-track" id="tickerTrack">
+        <span>खबरें लोड हो रही हैं…</span>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap main-content">
+
+    <section class="status-bar">
+      <span id="updateStatus">अपडेट किया जा रहा है…</span>
+      <button id="refreshBtn" class="refresh-btn" title="अभी अपडेट करें">⟳ रिफ्रेश</button>
+    </section>
+
+    <section id="home-section" class="category-block">
+      <div class="section-head">
+        <h2>होम</h2>
+      </div>
+      <div class="hero-grid" id="heroGrid"></div>
+    </section>
+
+    <section id="india-section" class="category-block">
+      <div class="section-head"><h2>देश</h2><a href="#india" class="see-all">सभी देखें »</a></div>
+      <div class="card-grid" id="grid-india"></div>
+    </section>
+
+    <section id="world-section" class="category-block">
+      <div class="section-head"><h2>दुनिया</h2><a href="#world" class="see-all">सभी देखें »</a></div>
+      <div class="card-grid" id="grid-world"></div>
+    </section>
+
+    <section id="sports-section" class="category-block">
+      <div class="section-head"><h2>खेल</h2><a href="#sports" class="see-all">सभी देखें »</a></div>
+      <div class="card-grid" id="grid-sports"></div>
+    </section>
+
+    <section id="entertainment-section" class="category-block">
+      <div class="section-head"><h2>मनोरंजन</h2><a href="#entertainment" class="see-all">सभी देखें »</a></div>
+      <div class="card-grid" id="grid-entertainment"></div>
+    </section>
+
+    <section id="business-section" class="category-block">
+      <div class="section-head"><h2>बिजनेस</h2><a href="#business" class="see-all">सभी देखें »</a></div>
+      <div class="card-grid" id="grid-business"></div>
+    </section>
+
+    <section id="tech-section" class="category-block">
+      <div class="section-head"><h2>टेक्नोलॉजी</h2><a href="#tech" class="see-all">सभी देखें »</a></div>
+      <div class="card-grid" id="grid-tech"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>NewsLive<em>365</em></strong>
+        <p>यह साइट सिर्फ हेडलाइन, संक्षिप्त सार और मूल स्रोत का लिंक दिखाती है। पूरी खबर पढ़ने के लिए स्रोत वेबसाइट पर जाएँ।</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">होम</a>
+        <a href="#india">देश</a>
+        <a href="#world">दुनिया</a>
+        <a href="#sports">खेल</a>
+        <a href="#entertainment">मनोरंजन</a>
+      </div>
+      <div class="footer-meta">© <span id="year"></span> NewsLive365 · अंतिम अपडेट: <span id="footerUpdated">—</span></div>
+    </div>
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
