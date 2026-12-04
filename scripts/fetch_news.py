@@ -17,14 +17,23 @@ a real article page without extra, undocumented steps, so their articles'
 meta descriptions can't be fetched reliably — that's why direct publisher
 feeds (which link straight to the real article) are used wherever available.
 
+If a GEMINI_API_KEY secret is set (see .github/workflows/update-news.yml),
+each headline is also rewritten into a short, original Hindi summary by
+Gemini's free-tier API — so the site shows genuinely original text, not a
+copy of anyone's wording. When no key is set, or a call fails or is rate
+limited, the article's own meta description is used instead (see above),
+so the site keeps working either way.
+
 Run manually:   python3 scripts/fetch_news.py
 Run on a schedule: see .github/workflows/update-news.yml (every 30 minutes)
 """
 import json
 import datetime
 import html
+import os
 import re
 import socket
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -54,6 +63,14 @@ TIMEOUT = 15
 ARTICLE_TIMEOUT = 6          # seconds per article page when fetching its meta description
 ARTICLE_FETCH_WORKERS = 12   # how many article pages to fetch in parallel
 MAX_SUMMARY_CHARS = 220
+
+# Gemini (free tier) — optional. Set the GEMINI_API_KEY repo secret to enable.
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = "gemini-2.5-flash-lite"
+GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+GEMINI_TIMEOUT = 20
+GEMINI_WORKERS = 4  # kept low to stay comfortably inside the free-tier rate limit
+GEMINI_MAX_CHARS = 260
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36 NewsLive365-Bot/1.0"
@@ -93,6 +110,50 @@ def fetch_meta_description(url):
             return ""
         return strip_html(html.unescape(m.group(1)))[:MAX_SUMMARY_CHARS]
     except (urllib.error.URLError, socket.timeout, ValueError, UnicodeDecodeError):
+        return ""
+    except Exception:
+        return ""
+
+
+def generate_ai_summary(title, hint):
+    """Ask Gemini to write a short, original Hindi summary of this headline.
+
+    `hint` is whatever short description we already have (the article's own
+    meta description, or the RSS description) — given to Gemini as context,
+    never asked to be copied verbatim. This keeps the output original rather
+    than a reproduction of the publisher's own wording.
+    """
+    if not GEMINI_API_KEY:
+        return ""
+    prompt = (
+        "आप एक हिंदी समाचार संपादक हैं। नीचे दी गई हेडलाइन (और यदि दी गई हो तो संदर्भ) "
+        "के आधार पर, अपने शब्दों में एक छोटा, मौलिक सारांश (1-2 वाक्य, अधिकतम 230 "
+        "अक्षर) लिखें। केवल सारांश लिखें, कोई अतिरिक्त टिप्पणी नहीं।\n\n"
+        f"हेडलाइन: {title}\n"
+    )
+    if hint:
+        prompt += f"संदर्भ: {hint}\n"
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"maxOutputTokens": 150, "temperature": 0.4},
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        f"{GEMINI_URL}?key={GEMINI_API_KEY}",
+        data=body,
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=GEMINI_TIMEOUT) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="ignore"))
+        text = (
+            data.get("candidates", [{}])[0]
+            .get("content", {})
+            .get("parts", [{}])[0]
+            .get("text", "")
+        )
+        return strip_html(text).strip()[:GEMINI_MAX_CHARS]
+    except (urllib.error.URLError, socket.timeout, ValueError, KeyError, IndexError):
         return ""
     except Exception:
         return ""
@@ -150,12 +211,18 @@ def parse_items(root, category, default_source):
 
 
 def fill_in_summaries(categories):
-    """Fetch each article's own meta description, in parallel, and fill it in.
+    """Fill in each item's on-site summary, best source first:
 
-    Falls back to the RSS description, then to an empty string, if a page
-    can't be reached in time — the headline and source link still work either way.
+    1. A short, original Gemini-written summary (only if GEMINI_API_KEY is set).
+    2. The article's own meta/og description, fetched from its real page.
+    3. The RSS feed's own description, as a last resort.
+
+    Every step is best-effort: a failure at any stage just falls through to
+    the next one, so the headline and source link always work regardless.
     """
     all_items = [it for items in categories.values() for it in items]
+
+    # Step 2 first (it also gives Gemini useful context), in parallel.
     with ThreadPoolExecutor(max_workers=ARTICLE_FETCH_WORKERS) as pool:
         future_to_item = {pool.submit(fetch_meta_description, it["link"]): it for it in all_items}
         for future in as_completed(future_to_item):
@@ -164,10 +231,35 @@ def fill_in_summaries(categories):
                 meta_summary = future.result()
             except Exception:
                 meta_summary = ""
-            item["summary"] = meta_summary or item.pop("fallback_summary", "")
-            item.pop("fallback_summary", None)
+            item["meta_summary"] = meta_summary
+
+    # Step 1: ask Gemini for an original summary, using whatever context we have.
+    ai_count = 0
+    if GEMINI_API_KEY:
+        with ThreadPoolExecutor(max_workers=GEMINI_WORKERS) as pool:
+            future_to_item = {
+                pool.submit(generate_ai_summary, it["title"], it.get("meta_summary") or it.get("fallback_summary", "")): it
+                for it in all_items
+            }
+            for future in as_completed(future_to_item):
+                item = future_to_item[future]
+                try:
+                    ai_summary = future.result()
+                except Exception:
+                    ai_summary = ""
+                if ai_summary:
+                    item["ai_summary"] = ai_summary
+                    ai_count += 1
+
     for it in all_items:
+        it["summary"] = (
+            it.pop("ai_summary", "")
+            or it.pop("meta_summary", "")
+            or it.pop("fallback_summary", "")
+        )
+        it.pop("meta_summary", None)
         it.pop("fallback_summary", None)
+    return ai_count
 
 
 def main():
@@ -181,7 +273,7 @@ def main():
             errors.append(f"{cat}: {exc}")
             categories[cat] = []
 
-    fill_in_summaries(categories)
+    ai_count = fill_in_summaries(categories)
 
     out = {
         "updated": datetime.datetime.now(datetime.timezone.utc)
@@ -199,6 +291,8 @@ def main():
 
     total = sum(len(v) for v in categories.values())
     print(f"Wrote news-data.json with {total} items across {len(categories)} categories.")
+    if GEMINI_API_KEY:
+        print(f"Gemini AI summaries: {ai_count}/{total}")
     if errors:
         print("Warnings:", "; ".join(errors))
 
