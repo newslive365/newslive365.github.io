@@ -1,112 +1,128 @@
 {
-  "updated": "2026-12-12T00:30:27.482357+05:30",
+  "updated": "2026-12-12T01:55:31.328155+05:30",
   "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
+        "title": "कनाडा के दौरे पर पहुंचे प्रधानमंत्री मोदी: रिश्तों में नई शुरुआत की तैयारी, व्यापार समझौते पर लग सकती है मुहर",
+        "summary": "प्रधानमंत्री मोदी द्विपक्षीय रिश्तों को मजबूत करने के लिए कनाडा पहुंच गए हैं। इस दौरे पर दोनों देशों के बीच महत्वपूर्ण व्यापार समझौते पर मुहर लगने की संभावना है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/pm-modi-arrives-in-canada-to-further-strengthen-bilateral-partnership-across-multiple-areas-2026-12-12",
+        "time": "2026-12-11T20:25:10.783314+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "बिहार पहुंचे गृह मंत्री अमित शाह: 20 हजार करोड़ की परियोजनाओं की देंगे सौगात, पुलिसकर्मी भी होंगे सम्मानित",
+        "summary": "केंद्रीय गृह मंत्री अमित शाह दो दिवसीय बिहार दौरे पर पहुंच गए हैं, जहां वे 20 हजार करोड़ रुपये की विकास परियोजनाओं का उद्घाटन करेंगे और पुलिसकर्मियों को सम्मानित करेंगे।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/bihar/amit-shah-reaches-bihar-on-2-day-visit-to-award-police-personnel-launch-projects-worth-rs-20-000-cr-2026-12-12",
+        "time": "2026-12-11T20:25:10.783374+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "सोमालिया में सैन्य हेलीकॉप्टर क्रैश: सभी 13 लोगों की मौत, उड़ान के 10 मिनट बाद टूटा संपर्क; क्या थी वजह?",
+        "summary": "सोमालिया के बैडोआ के पास एक सैन्य हेलीकॉप्टर क्रैश होने से उसमें सवार सभी 13 लोगों की मौत हो गई। उड़ान भरने के मात्र 10 मिनट बाद ही इस विमान का संपर्क टूट गया था।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/somali-military-helicopter-crash-kills-all-13-aboard-near-baidoa-2026-12-12",
+        "time": "2026-12-11T20:25:10.783396+00:00",
+        "category": "होम"
+      },
+      {
         "title": "दिल्ली-एनसीआर में बारिश: दिनभर बादल छाए रहने के बाद बरसे बदरा, अब बढ़ेगी ठंड और कोहरा",
-        "summary": "दिल्ली-एनसीआर में दिनभर बादल छाए रहने के बाद झमाझम बारिश हुई, जिससे मौसम में ठंडक बढ़ गई है। मौसम विभाग के अनुसार, पश्चिमी विक्षोभ के प्रभाव से अब ठंड और कोहरा दोनों में और बढ़ोतरी होगी।",
+        "summary": "दिल्ली-एनसीआर में दिनभर बादल छाنے के बाद हुई बारिश से मौसम सुहाना हो गया है। पश्चिमी विक्षोभ के असर से अब ठंड और कोहरे में और इजाफा होने की संभावना है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/delhi-ncr/rain-in-delhi-ncr-after-a-day-of-overcast-skies-rain-has-arrived-expect-an-increase-in-cold-and-fog-2026-12-11",
-        "time": "2026-12-11T18:59:56.695020+00:00",
+        "time": "2026-12-11T20:25:10.783419+00:00",
         "category": "होम"
       },
       {
         "title": "रूस-यूक्रेन युद्ध पर ट्रंप का बड़ा दावा: पुतिन से बातचीत के बाद संघर्षविराम पर बनी सहमति, कब-कब थमेगी जंग?",
-        "summary": "डोनाल्ड ट्रंप ने दावा किया है कि रूसी राष्ट्रपति पुतिन नए साल पर यूक्रेन के साथ दो दिन के संघर्ष विराम और कैदियों की अदला-बदली पर सहमत हो गए हैं।",
+        "summary": "डोनाल्ड ट्रंप ने दावा किया है कि रूसी राष्ट्रपति पुतिन नए साल पर यूक्रेन के साथ दो दिन के संघर्षविराम और कैदियों की अदला-बदली के लिए राजी हो गए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-finalised-prisoner-exchange-2026-12-11",
-        "time": "2026-12-11T18:59:56.695086+00:00",
+        "time": "2026-12-11T20:25:10.783439+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "दिल्ली: अभिनेत्री नोरा फतेही को फिर समन, राउज एवेन्यू कोर्ट ने कथित उगाही मामले में 23 दिसंबर को तलब किया",
+        "summary": "दिल्ली की राउज एवेन्यू कोर्ट ने कथित उगाही मामले में बॉलीवुड अभिनेत्री नोरा फतेही को नया समन जारी कर 23 दिसंबर को अदालत में तलब किया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/delhi-ncr/rouse-avenue-court-has-issued-fresh-summons-to-bollywood-actor-nora-fatehi-to-depose-as-witnesse-in-mcoca-case-2026-12-12",
+        "time": "2026-12-11T20:25:10.783453+00:00",
         "category": "होम"
       },
       {
         "title": "'उनका वक्त आ गया था': नेतन्याहू के जाते ही बदले ट्रंप के सुर, गादी आइजनकोट को बताया बेहतर, बुलाया व्हाइट हाउस",
-        "summary": "बेंजामिन नेतन्याहू के सत्ता से जाते ही अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के सुर बदल गए हैं। ट्रंप ने गादी आइजनकोट को बेहतर विकल्प बताते हुए उन्हें व्हाइट हाउस आमंत्रित किया है।",
+        "summary": "नेतन्याहू के सत्ता से बाहर होने के बाद डोनाल्ड ट्रंप के तेवर बदल गए हैं। उन्होंने गादी आइजनकोट को बेहतर विकल्प बताते हुए व्हाइट हाउस आमंत्रित किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/trump-major-statement-on-netanyahu-exit-it-was-time-to-go-why-did-he-call-eisenkot-a-better-alternative-2026-12-11",
-        "time": "2026-12-11T18:59:56.695116+00:00",
+        "time": "2026-12-11T20:25:10.783467+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "नए डिजाइन के साथ पेश हुई जेनेसिस G90 फेसलिफ्ट: जानें क्या हैं बड़े बदलाव और भारत में लॉन्च की संभावना?",
+        "summary": "जेनेसिस ने अपनी लग्जरी कार G90 का फेसलिफ्ट वर्जन नए 'विंग-फेस' डिजाइन और शानदार फीचर्स के साथ पेश किया है। हालांकि, इसके भारत में लॉन्च को लेकर अभी आधिकारिक पुष्टि नहीं हुई है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/photo-gallery/automobiles/genesis-g90-facelift-revealed-with-wing-face-design-and-bentley-style-retractable-screen-check-details-2026-12-11",
+        "time": "2026-12-11T20:25:10.783490+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "रजनीकांत: दीवाना हुआ सुपरस्टार का फैन, जन्मदिन से पहले मंदिर में स्थापित की मूर्ति; कब-कब होती है पूजा?",
+        "summary": "सुपरस्टार रजनीकांत के 76वें जन्मदिन से पहले एक फैन ने उन्हें समर्पित मंदिर में उनकी तीन फीट ऊंची मूर्ति स्थापित की है। इस मूर्ति में अभिनेता के प्रसिद्ध 'बाशा' फिल्म के बस कंडक्टर वाले रूप को दर्शाया गया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/south-cinema/fan-install-three-feet-wooden-statue-of-rajinikanth-statue-in-temple-on-hi-birthday-2026-12-11",
+        "time": "2026-12-11T20:25:10.783511+00:00",
         "category": "होम"
       },
       {
         "title": "गोस्वामियों ने राहुल गांधी को सुनाया दर्द: कहा- एक जेल कृष्ण जन्मभूमि तो दूसरी बांकेबिहारी में; मिला यह जवाब",
-        "summary": "मथुरा दौरे पर पहुंचे राहुल गांधी के सामने बांकेबिहारी मंदिर के सेवायतों ने अपना दर्द बयां किया। गोस्वामियों ने ब्रज की समस्याओं पर चर्चा की, जिस पर कांग्रेस नेता ने उन्हें उचित जवाब दिया।",
+        "summary": "बांकेबिहारी मंदिर पहुँचे राहुल गांधी के सामने गोस्वामियों ने दर्द बयां करते हुए कहा कि एक जेल कृष्ण जन्मभूमि तो दूसरी बांकेबिहारी में है। इस पर कांग्रेस नेता ने उन्हें आवश्यक आश्वासन दिया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/uttar-pradesh/mathura/goswamis-of-banke-bihari-temple-shared-their-grievances-with-rahul-gandhi-2026-12-11",
-        "time": "2026-12-11T18:59:56.695141+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "यूपी: चुनाव आयोग का सख्त फैसला, दोबारा वोट डालने में होगी एक साल की जेल; जिलों को भेजे गए निर्देश",
-        "summary": "यूपी में चुनाव आयोग ने चुनावी धांधली रोकने के लिए कड़ा कदम उठाया है। अब दोबारा वोट डालने की कोशिश करने पर एक साल की जेल हो सकती है, जिसके निर्देश सभी जिलों को भेज दिए गए हैं।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/lucknow/up-election-commission-issues-strict-decision-one-year-s-jail-term-for-re-voting-instructions-issued-2026-12-11",
-        "time": "2026-12-11T18:59:56.695168+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "भारत vs श्रीलंका: श्रेयस का कटेगा पत्ता? नेट्स में ईशान किशन ने जमकर बहाया पसीना, अभ्यास सत्र ने बढ़ाई हलचल",
-        "summary": "भारत और श्रीलंका के बीच वनडे सीरीज से पहले ईशान किशन ने नेट्स में कड़ा अभ्यास किया है, जिससे नंबर 4 पर श्रेयस अय्यर की जगह को लेकर चर्चा तेज हो गई है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/photo-gallery/cricket/cricket-news/ishan-kishan-or-shreyas-iyer-india-vs-sri-lanka-1st-odi-number-4-debate-2026-12-11",
-        "time": "2026-12-11T18:59:56.695189+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "सियासत: दिल्ली जाएंगे या महाराष्ट्र में ही रहेंगे फडणवीस? नेतृत्व परिवर्तन की अटकलों पर खुद दिया जवाब",
-        "summary": "महाराष्ट्र के सीएम पद बदलने और खुद के दिल्ली जाने की अटकलों को देवेंद्र फडणवीस ने खारिज कर दिया है। उन्होंने इन चर्चाओं को केवल मनोरंजन करार देते हुए विकास कार्यों पर जोर देने की बात कही।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/fadnavis-dismisses-delhi-move-leadership-change-buzz-says-he-will-stay-in-maharashtra-till-2029-2026-12-11",
-        "time": "2026-12-11T18:59:56.695218+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "उज्जैन: खड़े हनुमान मंदिर की प्रतिमा शिफ्ट करने की तैयारी तेज, हाईकोर्ट ने रोक लगाने से किया इनकार",
-        "summary": "सिंहस्थ-2028 की तैयारियों के तहत उज्जैन के प्राचीन खड़े हनुमान मंदिर की प्रतिमा को शिफ्ट करने की तैयारी तेज हो गई है। हाईकोर्ट ने इस पर रोक लगाने से इनकार कर दिया है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/madhya-pradesh/ujjain/ujjains-ancient-khade-hanuman-idol-relocation-begins-amid-heavy-security-high-court-reserves-verdict-ujjain-news-c-1-1-noi1228-5024062-2026-12-11",
-        "time": "2026-12-11T18:59:56.695240+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "सिंधु जल विवाद: पाकिस्तान ने फिर दी परमाणु युद्ध की गीदड़भभकी, ख्वाजा आसिफ ने कहा- देश नहीं बचा तो सब जाएंगे",
-        "summary": "सिंधु जल समझौता स्थगित होने से बौखलाए पाकिस्तान ने एक बार फिर परमाणु युद्ध की धमकी दी है। पाकिस्तानी रक्षा मंत्री ख्वाजा आसिफ ने गीदड़भभकी देते हुए कहा कि यदि उनका देश नहीं बचा, तो वे भारत को भी नहीं छोड़ेंगे।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/pakistan-defence-minister-khwaja-asif-again-did-nuclear-bluff-over-indus-water-treaty-2026-12-11",
-        "time": "2026-12-11T18:59:56.695260+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "सर्राफा बाजार: रुपये में मजबूती के चलते लगातार दूसरे दिन गिरे सोने के दाम, चांदी में क्या बदलाव?",
-        "summary": "रुपये में मजबूती के चलते राष्ट्रीय राजधानी में लगातार दूसरे दिन सोने और चांदी की कीमतों में गिरावट दर्ज की गई है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/business/business-diary/gold-silver-price-gold-price-today-sone-chandi-ke-bhav-aaj-ke-sone-chandi-ka-bhav-2026-12-11",
-        "time": "2026-12-11T18:59:56.695290+00:00",
+        "time": "2026-12-11T20:25:10.783524+00:00",
         "category": "होम"
       }
     ],
     "india": [
       {
+        "title": "राजेंद्र पाल गौतम के 'जिन्ना जी को नमन' वाले बयान ने बिगाड़ दिया कांग्रेस का पूरा खेल!",
+        "summary": "राजेंद्र पाल गौतम के 'जिन्ना जी को नमन' वाले विवादित बयान से कांग्रेस पार्टी की चुनावी रणनीतियों पर भारी असर पड़ा है। इस बयान ने पार्टी का पूरा खेल बिगाड़ दिया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/video/india-news/rajendra-pal-gautam-s-remark-paying-homage-to-jinnah-has-completely-derailed-the-congress-s-plans-2026-12-12",
+        "time": "2026-12-11T20:25:11.175986+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "'बड़े पदों पर बैठे लोगों का आचरण अहम': एनवीडिया विवाद पर बोले केंद्रीय मंत्री अश्विनी वैष्णव, क्या कहा?",
+        "summary": "एनवीडिया विवाद पर केंद्रीय मंत्री अश्विनी वैष्णव ने कहा कि उच्च पदों पर बैठे लोगों का आचरण बेहद महत्वपूर्ण होता है और इस मामले ने कई गंभीर सवाल खड़े किए हैं।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/nvidia-issue-raises-many-questions-conduct-is-important-vaishnaw-2026-12-12",
+        "time": "2026-12-11T20:25:11.176019+00:00",
+        "category": "देश"
+      },
+      {
         "title": "पढ़ें 12 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-        "summary": "12 दिसंबर के मुख्य समाचारों में देश, दुनिया, खेल और मनोरंजन जगत की सभी ताजा और ब्रेकिंग न्यूज के लाइव अपडेट्स यहाँ पढ़ें।",
+        "summary": "12 दिसंबर के मुख्य समाचारों में देश, दुनिया, खेल और मनोरंजन जगत की सभी ताजा और ब्रेकिंग खबरें लाइव अपडेट के साथ यहाँ पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-12",
-        "time": "2026-12-11T18:59:57.035607+00:00",
+        "time": "2026-12-11T20:25:11.176040+00:00",
         "category": "देश"
       },
       {
         "title": "केरल नाव हादसा: शादी के फोटोशूट के दौरान नदी में पलटी नाव, दूल्हा-दुल्हन बचाए गए, फोटोग्राफर लापता",
-        "summary": "केरल में वेडिंग फोटोशूट के दौरान एक नाव पलटने से खुशियां मातम में बदल गईं। हादसे में दूल्हा-दुल्हन समेत पांच लोगों को बचा लिया गया, जबकि एक फोटोग्राफर अभी भी लापता है जिसकी तलाश जारी है।",
+        "summary": "केरल में वेडिंग फोटोशूट के दौरान एक नाव पलटने से खुशियां मातम में बदल गईं। हादसे में दूल्हा-दुल्हन समेत पांच लोगों को बचा लिया गया, जबकि एक फोटोग्राफर अभी भी लापता है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/kerala-boat-capsizes-during-wedding-photoshoot-photographer-missing-bride-groom-rescued-2026-12-11",
-        "time": "2026-12-11T18:59:57.035646+00:00",
+        "time": "2026-12-11T20:25:11.176054+00:00",
         "category": "देश"
       },
       {
         "title": "साइबर सुरक्षा: केंद्रीय बल सीआरपीएफ महानिदेशक के नाम से फर्जी फेसबुक प्रोफाइल, सभी यूनिटों को किया अलर्ट",
-        "summary": "सीआरपीएफ महानिदेशक के फर्जी फेसबुक अकाउंट से जवानों को ठगने की कोशिश का मामला सामने आया है। मुख्यालय ने सभी यूनिटों को अलर्ट जारी कर किसी भी प्रकार की निजी जानकारी या ओटीपी साझा न करने की चेतावनी दी है।",
+        "summary": "सीआरपीएफ डीजी जीपी सिंह के नाम से बने फर्जी फेसबुक अकाउंट से जवानों को गुमराह करने की कोशिश की गई है। मुख्यालय ने सभी यूनिटों को अलर्ट जारी कर निजी जानकारी, ओटीपी या पैसे साझा न करने की सख्त हिदायत दी है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/fake-facebook-profile-created-in-crpf-chief-gp-singh-s-name-all-units-alerted-to-cyber-fraud-2026-12-11",
-        "time": "2026-12-11T18:59:57.035674+00:00",
+        "time": "2026-12-11T20:25:11.176072+00:00",
         "category": "देश"
       },
       {
@@ -114,65 +130,73 @@
         "summary": "सीबीआई ने रांची स्थित आईटीबीपी केंद्र से जुड़े भर्ती रिश्वतखोरी मामले में अधिकारी संदीप रंजन को पकड़ा है। आरोप है कि उन्होंने निजी लोगों के साथ मिलकर मेडिकल रूप से अयोग्य उम्मीदवारों को फिट कराने के बदले प्रति उम्मीदवार ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/cbi-arrests-itbp-officer-over-alleged-bribe-racket-to-clear-constable-candidates-medical-tests-2026-12-11",
-        "time": "2026-12-11T18:59:57.035702+00:00",
+        "time": "2026-12-11T20:25:11.176092+00:00",
         "category": "देश"
       },
       {
         "title": "महाराष्ट्र: सुप्रिया सुले को सीएम बनाने की मांग के बीच क्या बोल गईं अमृता फडणवीस, इस विधायक ने भी किया समर्थन",
-        "summary": "महाराष्ट्र में सुप्रिया सुले को मुख्यमंत्री बनाने की सुगबुगाहट के बीच अमृता फडणवीस का बयान आया है, जिसे एक विधायक का भी समर्थन मिला है।",
+        "summary": "Maharashtra What Did Amruta Fadnavis Say Amid Demand to Make Supriya Sule CM? MLA Also Backs Her",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/maharashtra-what-did-amruta-fadnavis-say-amid-demand-to-make-supriya-sule-cm-mla-also-backs-her-2026-12-11",
-        "time": "2026-12-11T18:59:57.035717+00:00",
+        "time": "2026-12-11T20:25:11.176106+00:00",
         "category": "देश"
       },
       {
         "title": "वाइब्रेंट गुजरात ग्लोबल समिट 2027 से पहले सरकार ने किए 32 नए समझौते, 16000 रोजगार के अवसर बनने की संभावना",
-        "summary": "गांधीनगर में वाइब्रेंट गुजरात समिट 2027 से पहले सरकार ने 32 नए समझौतों को मंजूरी दी है। इससे टेक्सटाइल, फार्मा और ऑटोमोबाइल सेक्टर में 16,000 नए रोजगार के अवसर बनेंगे।",
+        "summary": "गांधीनगर में गुजरात सरकार ने 32 निवेश समझौतों को मंजूरी दी, जिनमें टेक्सटाइल, सेमीकंडक्टर, फार्मा और ऑटोमोबाइल क्षेत्र शामिल हैं। इनसे 16,000 रोजगार सृजन का अनुमान है और पर्यावरण संरक्षण से जुड़ी योजनाएं भी आगे बढ़ेंगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/gujarat-signs-32-new-mous-ahead-of-vibrant-summit-eyes-16-000-potential-jobs-2026-12-11",
-        "time": "2026-12-11T18:59:57.035733+00:00",
+        "time": "2026-12-11T20:25:11.176125+00:00",
         "category": "देश"
       },
       {
         "title": "अयोध्या में अखिलेश, मथुरा में राहुल गांधी, यूपी चुनाव में सनातन की सियासत तेज",
-        "summary": "यूपी चुनाव 2027 से पहले अखिलेश यादव के अयोध्या दौरे और राहुल गांधी के मथुरा से अभियान ने राज्य में सनातन और हिंदुत्व की राजनीति को गर्मा दिया है।",
+        "summary": "यूपी विधानसभा चुनाव 2027 से पहले अखिलेश यादव के रामलला दर्शन और राहुल गांधी के मथुरा से चुनावी अभियान के आगाज ने सनातन और हिंदुत्व की राजनीति को फिर चर्चा में ला दिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/video/india-news/up-election-2027-rahul-gandhi-visits-mathura-after-akhilesh-yadav-s-ayodhya-visit-religious-politics-takes-c-2026-12-11",
-        "time": "2026-12-11T18:59:57.035747+00:00",
+        "time": "2026-12-11T20:25:11.176141+00:00",
         "category": "देश"
       },
       {
         "title": "शीना बोरा केस: हत्या वाले दिन बेटी से मिलने की बात से इंद्राणी ने किया इनकार, राहुल के रवैये पर उठाए सवाल",
-        "summary": "इंद्राणी मुखर्जी ने कोर्ट में कहा कि वह हत्या वाले दिन शीना से नहीं मिली थीं। उन्होंने राहुल मुखर्जी के बयानों को खारिज करते हुए उनके व्यवहार पर संदेह जताया।",
+        "summary": "शीना बोरा हत्याकांड की सुनवाई में इंद्राणी मुखर्जी ने 24 अप्रैल 2012 को बेटी से मिलने से इनकार किया। उन्होंने राहुल गांधी की गवाही को गलत बताते हुए उनके व्यवहार पर गंभीर सवाल उठाए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/indrani-denies-meeting-sheena-on-murder-day-questions-rahul-s-conduct-in-court-2026-12-11",
-        "time": "2026-12-11T18:59:57.035767+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "सोमनाथ: दरगाह और दूसरे ढांचे गिराने के खिलाफ याचिका हाईकोर्ट ने की खारिज, वक्फ ट्रिब्यूनल जाने का निर्देश",
-        "summary": "सोमनाथ मंदिर के पास स्थित दरगाह और अन्य ढांचे गिराने के खिलाफ याचिका गुजरात हाईकोर्ट ने खारिज कर दी है। हाईकोर्ट ने याचिकाकर्ताओं को वक्फ ट्रिब्यूनल जाने का निर्देश दिया है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/gujarat-high-court-dismisses-somnath-temple-dargah-demolition-pleas-asks-petitioners-to-approach-waqf-tribunal-2026-12-11",
-        "time": "2026-12-11T18:59:57.035778+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "बाबा सिद्दीकी हत्याकांड: बॉम्बे हाई कोर्ट ने मुंबई पुलिस को लगाई फटकार, पूछा- परिवार से पूछताछ क्यों नहीं की?",
-        "summary": "बॉम्बे हाईकोर्ट ने बाबा सिद्दीकी हत्याकांड में मुंबई पुलिस को फटकार लगाई है और पूछा है कि अब तक उनके परिवार के बयान क्यों नहीं दर्ज किए गए।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/baba-siddique-murder-case-bombay-high-court-slams-mumbai-police-over-delay-in-recording-family-statements-2026-12-11",
-        "time": "2026-12-11T18:59:57.035789+00:00",
+        "time": "2026-12-11T20:25:11.176164+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
+        "title": "पीएम मोदी का कनाडा दौरा LIVE: टोरंटो पहुंचे प्रधानमंत्री, कहा- विशेष यात्रा की शुरुआत; आज क्या हैं कार्यक्रम?",
+        "summary": "प्रधानमंत्री नरेंद्र मोदी अपनी विशेष यात्रा पर टोरंटो पहुंच गए हैं, जहां वे द्विपक्षीय संबंधों को मजबूत करने के लिए कई अहम बैठकों में हिस्सा लेंगे।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/live/world/pm-modi-canada-visit-live-india-canada-relations-pm-meeting-with-mark-carney-bilateral-relations-updates-2026-12-12",
+        "time": "2026-12-11T20:25:11.630754+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "कनाडा के दौरे पर पहुंचे प्रधानमंत्री मोदी: रिश्तों में नई शुरुआत की तैयारी, व्यापार समझौते पर लग सकती है मुहर",
+        "summary": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas - कनाडा के दौरे पर पहुंचे प्रधानमंंत्री मोदी: रिश्तों में नई शुरुआत की तैयारी, व्यापार समझौते पर लग सकती है मुहर",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/pm-modi-arrives-in-canada-to-further-strengthen-bilateral-partnership-across-multiple-areas-2026-12-12",
+        "time": "2026-12-11T20:25:11.630791+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "सोमालिया में सैन्य हेलीकॉप्टर क्रैश: सभी 13 लोगों की मौत, उड़ान के 10 मिनट बाद टूटा संपर्क; क्या थी वजह?",
+        "summary": "सोमालिया में सैन्य हेलीकॉप्टर क्रैश: सभी 13 लोगों की मौत, उड़ान के 10 मिनट बाद टूटा संपर्क; क्या थी वजह? Somali military helicopter crash kills all 13 aboard near Baidoa",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/somali-military-helicopter-crash-kills-all-13-aboard-near-baidoa-2026-12-12",
+        "time": "2026-12-11T20:25:11.630807+00:00",
+        "category": "दुनिया"
+      },
+      {
         "title": "पीएम मोदी के स्वागत में जगमगाया टोरंटो: बिलबोर्ड पर लिखा खास संदेश; क्या खत्म होगा भारत-कनाडा का पुराना तनाव?",
-        "summary": "टोरंटो के संकोफा स्क्वायर में प्रधानमंत्री मोदी के स्वागत में खास संदेश वाले बिलबोर्ड लगाए गए हैं, जिससे दोनों देशों के पुराने तनाव के खत्म होने की उम्मीद जगी है।",
+        "summary": "पीएम मोदी के स्वागत में जगमगाया टोरंटो: बिलबोर्ड पर लिखा खास संदेश; क्या खत्म होगा भारत-कनाडा का पुराना तनाव? \"Stronger Together\": Toronto's Sankofa Square dazzles with billboards welcoming PM Modi",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/stronger-together-toronto-s-sankofa-square-dazzles-with-billboards-welcoming-pm-modi-2026-12-11",
-        "time": "2026-12-11T18:59:57.351083+00:00",
+        "time": "2026-12-11T20:25:11.630822+00:00",
         "category": "दुनिया"
       },
       {
@@ -180,15 +204,15 @@
         "summary": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine, finalised prisoner exchange - रूस-यूक्रेन युद्ध: ट्रंप बोले- नए साल पर दो दिन के संघर्ष विराम को पुतिन तैयार, कैदियों की भी होगी अदला-बदली",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-finalised-prisoner-exchange-2026-12-11",
-        "time": "2026-12-11T18:59:57.351118+00:00",
+        "time": "2026-12-11T20:25:11.630846+00:00",
         "category": "दुनिया"
       },
       {
         "title": "सिंधु जल विवाद: पाकिस्तान ने फिर दी परमाणु युद्ध की गीदड़भभकी, ख्वाजा आसिफ ने कहा- देश नहीं बचा तो सब जाएंगे",
-        "summary": "सिंधु जल समझौता स्थगित होने से तिलमिलाए पाकिस्तान के रक्षा मंत्री ख्वाजा आसिफ ने एक बार फिर परमाणु युद्ध की धमकी दी है। भारत के इस सख्त कदम से पाकिस्तान बुरी तरह कुंठा में है।",
+        "summary": "सिधु जल समझौता स्थगित करने के भारत के फैसले से पाकिस्तान बुरी तरह से तिलमिलाया हुआ है। यही वजह है कि वह कुंठा में गाहे-बगाहे परमाणु युद्ध की धमकी देता रहता है। अब एक बार फिर पाकिस्तानी रक्षा मंत्री ने पुराना राग अलापा है",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/pakistan-defence-minister-khwaja-asif-again-did-nuclear-bluff-over-indus-water-treaty-2026-12-11",
-        "time": "2026-12-11T18:59:57.351133+00:00",
+        "time": "2026-12-11T20:25:11.630861+00:00",
         "category": "दुनिया"
       },
       {
@@ -196,7 +220,7 @@
         "summary": "Trump Major Statement on Netanyahu Exit It Was Time to Go Why Did He Call Eisenkot a Better Alternative",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/trump-major-statement-on-netanyahu-exit-it-was-time-to-go-why-did-he-call-eisenkot-a-better-alternative-2026-12-11",
-        "time": "2026-12-11T18:59:57.351145+00:00",
+        "time": "2026-12-11T20:25:11.630876+00:00",
         "category": "दुनिया"
       },
       {
@@ -204,47 +228,23 @@
         "summary": "इस्राइल की राजनीति में करीब दो दशक तक सबसे प्रभावशाली चेहरों में शामिल रहे बेंजामिन नेतन्याहू की सत्ता का अंत हो गया है। उनकी जगह पूर्व सेना प्रमुख गादी आइजेनकोट ने देश के नए प्रधानमंत्री बन गए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/video/world/gadi-eizenkot-becomes-israel-s-new-prime-minister-will-this-increase-difficulties-for-benjamin-netanyahu-2026-12-11",
-        "time": "2026-12-11T18:59:57.351161+00:00",
+        "time": "2026-12-11T20:25:11.630894+00:00",
         "category": "दुनिया"
       },
       {
         "title": "सत्ता पलटते ही इस्राइल पर ईरान सख्त: होर्मुज में देश से जुड़े जहाजों पर लगा दी दो साल की रोक, क्या है मामला?",
-        "summary": "इस्राइल में सत्ता परिवर्तन के तुरंत बाद ईरान ने सख्त रुख अपनाते हुए होर्मुज जलडमरूमध्य से इस्राइल से जुड़े जहाजों के गुजरने पर दो साल की रोक लगा दी है।",
+        "summary": "इस्राइल में सत्ता परिवर्तन के बाद ईरान ने कड़ा रुख अपनाते हुए होर्मुज जलडमरूमध्य से इस्राइल से जुड़े जहाजों के गुजरने पर दो साल की रोक लगा दी है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/iran-restrictions-on-israel-after-power-shift-bans-israel-linked-ships-from-strait-of-hormuz-for-two-years-2026-12-11",
-        "time": "2026-12-11T18:59:57.351173+00:00",
+        "time": "2026-12-11T20:25:11.630907+00:00",
         "category": "दुनिया"
       },
       {
         "title": "यूक्रेन में बस पर रूसी हमला: 20 लोगों की मौत, दक्षिण-पूर्वी इलाके में मची अफरा-तफरी; अभी कैसे हैं हालात?",
-        "summary": "Russian Strike On Bus In Southeastern Ukraine many People Kills यूक्रेन में एक ही दिन दो बड़े हमलों से दहशत फैल गई। जापोरिज्जिया में बस पर रूसी हमले में 20 लोगों की मौत हुई, जबकि कीव में कार बम धमाके ने चार लोगों की जान ",
+        "summary": "यूक्रेन के जापोरिज्जिया में रूसी सेना के बस पर किए गए भीषण हमले में 20 लोगों की मौत हो गई। वहीं, कीव में हुए कार बम धमाके में चार अन्य लोगों की जान चली गई।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/russian-strike-on-bus-in-southeastern-ukraine-many-people-kills-2026-12-11",
-        "time": "2026-12-11T18:59:57.351188+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "यूक्रेन पर रूसी हमला: कीव पर 16 मिसाइलें दागी, अमेरिकी दूतावास हुआ बंद; क्या बड़े हमले की तैयारी कर रहे पुतिन?",
-        "summary": "रूस ने ताजा हमले में यूक्रेनी राजधानी कीव को निशाना बनाया है। इस हमले में कई नागरिक ठिकानों को निशाना बनाया गया है, जिसमें दो लोगों की मौत हो गई है और सात अन्य घायल हुए हैं।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/russia-deadly-attack-on-ukraine-hits-kyiv-region-after-16-missile-barrage-many-dead-2026-12-11",
-        "time": "2026-12-11T18:59:57.351200+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "भारत-चेक रणनीतिक साझेदारी: पांच साल में व्यापार तीन गुना करने का लक्ष्य, पीएम मोदी के दौरे से क्या-क्या बदला?",
-        "summary": "India czech republic strategic partnership pm modi visit trade defence ai cooperation यूरोप में भारत ने बढ़ाया दोस्ती का दायरा! चेक गणराज्य के साथ अब सिर्फ कारोबार नहीं, रक्षा से लेकर एआई तक साझेदारी होगी। पांच साल में व",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/india-czech-republic-strategic-partnership-pm-modi-visit-trade-defence-ai-cooperation-2026-12-11",
-        "time": "2026-12-11T18:59:57.351212+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "अमेरिका-चीन: राष्ट्रपति शी जिनपिंग अगले हफ्ते मियामी जाएंगे, ट्रंप के साथ जी-20 बैठक पर रहेंगी नजरें",
-        "summary": "China-US: President Xi Jinping to Visit US Next Week, Trump Meeting at G20 Summit in Focus",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/china-us-president-xi-jinping-to-visit-us-next-week-trump-meeting-at-g20-summit-in-focus-2026-12-11",
-        "time": "2026-12-11T18:59:57.351223+00:00",
+        "time": "2026-12-11T20:25:11.630923+00:00",
         "category": "दुनिया"
       }
     ],
@@ -254,15 +254,15 @@
         "summary": "Khelo India Youth Games 2026 Begins in Hyderabad, PM Modi Encourages Young Athletes खेलो इंडिया यूथ गेम्स 2026 का आगाज: पीएम मोदी ने खिलाड़ियों से कहा- साहस और खेल भावना के साथ करें प्रतिस्पर्धा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/khelo-india-youth-games-2026-begins-in-hyderabad-pm-modi-encourages-young-athletes-2026-12-11",
-        "time": "2026-12-11T18:59:57.396275+00:00",
+        "time": "2026-12-11T20:25:11.735313+00:00",
         "category": "खेल"
       },
       {
         "title": "विनेश फोगाट का दावा: बोलीं- सभी कारण बताओ नोटिस का दिया था जवाब; छह महीने के लिए डब्ल्यूएफाई ने किया निलंबित",
-        "summary": "विख्यात पहलवान विनेश फोगाट ने डब्ल्यूएफआई द्वारा छह महीने के निलंबन पर सवाल उठाया है। उन्होंने दावा किया है कि उन्होंने कुश्ती संघ के सभी 'कारण बताओ नोटिस' का समय पर जवाब दिया था।",
+        "summary": "Vinesh Phogat Questions WFI's Six-Month Suspension, Says She Replied to All Show-Cause Notices विनेश फोगाट का दावा: बोलीं- सभी कारण बताओ नोटिस का दिया था जवाब; छह महीने के लिए डब्ल्यूएफाई ने किया निलंबित",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/vinesh-phogat-questions-wfi-s-six-month-suspension-says-she-replied-to-all-show-cause-notices-2026-12-11",
-        "time": "2026-12-11T18:59:57.396301+00:00",
+        "time": "2026-12-11T20:25:11.735348+00:00",
         "category": "खेल"
       },
       {
@@ -270,7 +270,7 @@
         "summary": "Vinesh phogat questions brij bhushan presence at wfi agm suspension row डब्ल्यूएफआई की एजीएम में बृजभूषण क्यों मौजूद?: विनेश फोगाट ने उठाया सवाल, कुश्ती महासंघ ने दिया जवाब",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/vinesh-phogat-questions-brij-bhushan-presence-at-wfi-agm-suspension-row-2026-12-11",
-        "time": "2026-12-11T18:59:57.396316+00:00",
+        "time": "2026-12-11T20:25:11.735364+00:00",
         "category": "खेल"
       },
       {
@@ -278,23 +278,23 @@
         "summary": "Vinesh Phogat Moves Delhi High Court Against WFI’s 6-Month Suspension, Seeks Stay डब्ल्यूएफआई और विनेश में छिड़ी जंग: छह महीने के निलंबन के फैसले पर हाईकोर्ट पहुंची पहलवान, रोक लगाने की मांग",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/vinesh-phogat-moves-delhi-high-court-against-wfi-s-6-month-suspension-seeks-stay-2026-12-11",
-        "time": "2026-12-11T18:59:57.396329+00:00",
+        "time": "2026-12-11T20:25:11.735378+00:00",
         "category": "खेल"
       },
       {
         "title": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
-        "summary": "शीर्ष टेनिस खिलाड़ी अलेक्जेंडर ज्वेरेव और एलेना रयबाकिना ने साल का बड़ा सम्मान हासिल करते हुए पहली बार 'वर्ल्ड चैंपियन' का खिताब अपने नाम किया है।",
+        "summary": "Zverev and rybakina named world tennis champions of the year टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/zverev-and-rybakina-named-world-tennis-champions-of-the-year-2026-12-11",
-        "time": "2026-12-11T18:59:57.396340+00:00",
+        "time": "2026-12-11T20:25:11.735391+00:00",
         "category": "खेल"
       },
       {
         "title": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
-        "summary": "भारतीय शटलर लक्ष्य सेन ने बीडब्ल्यूएफ वर्ल्ड टूर फाइनल्स के सेमीफाइनल में प्रवेश कर लिया है। उन्होंने मौजूदा विश्व चैंपियन एलेक्स लैनियर को सीधे गेमों में हराकर यह शानदार सफलता हासिल की है।",
+        "summary": "Lakshya Sen Storms Into BWF World Tour Finals Semifinals, Defeats World Champion Alex Lanier वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/lakshya-sen-storms-into-bwf-world-tour-finals-semifinals-defeats-world-champion-alex-lanier-2026-12-11",
-        "time": "2026-12-11T18:59:57.396351+00:00",
+        "time": "2026-12-11T20:25:11.735404+00:00",
         "category": "खेल"
       },
       {
@@ -302,7 +302,7 @@
         "summary": "Indian javelin thrower, Neeraj Chopra, AFI, Athletics Federation of India भारतीय भाला फेंक सुपरस्टार नीरज चोपड़ा अब पूरी तरह फिट हैं और उन्होंने दक्षिण अफ्रीका में अभ्यास शुरू कर दिया है। भारतीय एथलेटिक्स महासंघ (एएफआई) ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/indian-javelin-thrower-neeraj-chopra-now-fit-and-has-started-training-in-south-africa-afi-confirmed-2026-12-11",
-        "time": "2026-12-11T18:59:57.396365+00:00",
+        "time": "2026-12-11T20:25:11.735420+00:00",
         "category": "खेल"
       },
       {
@@ -310,7 +310,7 @@
         "summary": "Vinesh Phogat, Haryana state selection trials, WFI भारतीय महिला पहलवान विनेश फोगाट ने हरियाणा राज्य चयन ट्रायल में देरी पर सवाल खड़े किए हैं। राष्ट्रीय कुश्ती प्रतियोगिता के लिए अब तक हरियाणा राज्य कुश्ती संघ द्वारा चयन ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/vinesh-phogat-has-raised-concerns-over-the-delay-in-announcing-haryana-s-state-selection-trials-2026-12-11",
-        "time": "2026-12-11T18:59:57.396379+00:00",
+        "time": "2026-12-11T20:25:11.735437+00:00",
         "category": "खेल"
       },
       {
@@ -318,7 +318,7 @@
         "summary": "Indian Grandmaster, D Gukesh, Javokhir Sindarov भारतीय ग्रैंडमास्टर डी गुकेश फिडे सर्किट से कुछ वक्त के लिए ब्रेक ले सकते हैं। गुकेश ने विश्व चैंपियनशिप में मिली हार के बाद संकेत दिए हैं और वह कुछ समय के लिए ब्रेक ले सकत",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/indian-grandmaster-d-gukesh-hints-at-break-after-losing-the-world-title-to-javokhir-sindarov-2026-12-11",
-        "time": "2026-12-11T18:59:57.396423+00:00",
+        "time": "2026-12-11T20:25:11.735454+00:00",
         "category": "खेल"
       },
       {
@@ -326,7 +326,7 @@
         "summary": "D Gukesh, Indian cricketer, Virat Kohli भारतीय ग्रैंडमास्टर डी गुकेश ने खुलासा करते हुए बताया है कि किस तरह खराब फॉर्म से उबरने में विराट कोहली ने उनकी मदद की थी। विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद गुकेश ने बत",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/d-gukesh-revealed-that-a-conversation-with-indian-cricketer-virat-kohli-helped-him-navigate-a-difficult-phase-2026-12-11",
-        "time": "2026-12-11T18:59:57.396447+00:00",
+        "time": "2026-12-11T20:25:11.735476+00:00",
         "category": "खेल"
       }
     ],
@@ -336,7 +336,7 @@
         "summary": "12 दिसंबर को सुपरस्टार रजनीकांत के 76वें जन्मदिन से एक दिन पहले, एक फैन ने सुपरस्टार को समर्पित एक मंदिर में उनकी तीन फुट ऊंची मूर्ति स्थापित की है। इस मूर्ति में रजनीकांत को फिल्म 'बाशा' के उनके मशहूर 'बस कंडक्टर' वाले ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/south-cinema/fan-install-three-feet-wooden-statue-of-rajinikanth-statue-in-temple-on-hi-birthday-2026-12-11",
-        "time": "2026-12-11T18:59:57.783812+00:00",
+        "time": "2026-12-11T20:25:11.824178+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,7 +344,7 @@
         "summary": "'बिग बॉस 20' से बाहर होने के बाद एक बार फिर लव ने अपने सफर पर बात की है। वह फराह खान के सामने भावुक हो गईं, तो उन्होंने उन्हें सांत्वना दी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/television/farah-khan-comforts-love-gill-as-she-reveals-anxiety-after-bigg-boss-20-eviction-2026-12-11",
-        "time": "2026-12-11T18:59:57.783845+00:00",
+        "time": "2026-12-11T20:25:11.824232+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -352,7 +352,7 @@
         "summary": "श्रद्धा कपूर ने पहली बार बताया है कि सलमान खान ने उन्हें फोन किया था। श्रद्धा के मुताबिक उनकी फिल्म 'तमाशा' कलाकारों के जीवन और उनके संघर्षों को दर्शाती है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/salman-khan-called-shraddha-kapoor-after-knowing-eetha-and-maatrubhumi-clash-on-box-office-2026-12-11",
-        "time": "2026-12-11T18:59:57.783862+00:00",
+        "time": "2026-12-11T20:25:11.824276+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +360,7 @@
         "summary": "आज सिनेमाघरों में 'प्यादे', 'गणेश' और 'मिस्टर एंड मिसेज ग्रे' रिलीज हुईं। हालांकि इन फिल्मों का असर 'मातृभूमि', 'ईठा' और 'रामायण' पर नहीं पड़ा है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/eetha-box-office-collection-day-6-know-total-earning-of-maatrubhumi-and-ramayana-2026-12-11",
-        "time": "2026-12-11T18:59:57.783876+00:00",
+        "time": "2026-12-11T20:25:11.824293+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,23 +368,23 @@
         "summary": "शो 'बिग बॉस 20' बढ़ते दिन के साथ दिलचस्प होता जा रहा है। शो के एक प्रतिभागी ने 'टिकट टू फिनाले' टास्क जीत लिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/television/qazi-tauqeer-become-first-finalist-to-win-bigg-boss-20-ticket-to-finale-task-2026-12-11",
-        "time": "2026-12-11T18:59:57.783889+00:00",
+        "time": "2026-12-11T20:25:11.824308+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "बॉक्स ऑफिस: 'मिस्टर एंड मिसेज ग्रे' की कैसी रही शुरुआत? 'प्यादे' नहीं दिखा पाई दम, जानें 'गणेश' की कमाई",
-        "summary": "आज रिलीज हुई नई फिल्मों 'मिस्टर एंड मिसेज ग्रे', 'प्यादे' और 'गणेश' की बॉक्स ऑफिस पर शुरुआत",
+        "summary": "आज सिनेमाघरों में 'मिस्टर एंड मिसेज ग्रे', 'प्यादे' और 'गणेश डस्ट टू स्टारडस्ट' ने दस्तक दी। 'ईठा', 'मातृभूमि' और 'रामायण' के आगे इन फिल्मों की कमाई काफी कमजोर रही है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/mr-and-mrs-grey-box-office-collection-know-total-earning-of-ganesh-and-pyaade-2026-12-11",
-        "time": "2026-12-11T18:59:57.783903+00:00",
+        "time": "2026-12-11T20:25:11.824325+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "कभी खुशी कभी गम: मेकर्स ने शेयर की BTS तस्वीरें, कलाकारों को समझाते हुए नजर आए निर्देशक; क्या बोले यूजर्स?",
-        "summary": "करण जौहर के प्रोडक्शन हाउस ने फिल्म 'कभी खुशी कभी गम' की अनदेखी बीटीएस तस्वीरें साझा की हैं। इन तस्वीरों में निर्देशक कलाकारों को सीन समझाते नजर आ रहे हैं, जिन्हें फैंस काफी पसंद कर रहे हैं।",
+        "summary": "करण जौहर के प्रोडक्शन हाउस ने 'कभी खुशी कभी गम' की बीटीएस तस्वीरें शेयर की हैं। इसमें निर्देशक कलाकारों को समझाते हुए और कई अनदेखे पल नजर आ रहे हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/makars-shares-kabhi-khushi-kabhie-gham-bts-photos-on-instagram-users-comment-on-it-2026-12-11",
-        "time": "2026-12-11T18:59:57.783919+00:00",
+        "time": "2026-12-11T20:25:11.824354+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -392,15 +392,15 @@
         "summary": "अभिनेत्री-सिंगर श्रुति हासन हाल ही में हॉर्नबिल फेस्टिवल में परफॉर्म करने पहुंचीं। इस दौरान उन्होंने नागालैंड को 'खूबसूरत देश' कह दिया। अभिनेत्री का वीडियो सोशल मीडिया पर वायरल है। नेटिजंस उन्हें ट्रोल कर रहे हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/singer-actor-shruti-haasan-getting-trolled-for-calling-nagaland-a-beautiful-country-at-hornbill-festival-2026-2026-12-11",
-        "time": "2026-12-11T18:59:57.783937+00:00",
+        "time": "2026-12-11T20:25:11.824375+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "एवेंजर्स डूम्सडे: भारतीय दर्शकों को मिला तोहफा, जैस्मीन सैंडलस की आवाज में रिलीज हुआ एंथम, कौन है संगीतकार?",
-        "summary": "बहुप्रतीक्षित फिल्म 'एवेंजर्स डूम्सडे' के मेकर्स ने भारतीय फैंस को तोहफा देते हुए फिल्म का खास एंथम रिलीज कर दिया है, जिसे मशहूर गायिका जैस्मीन सैंडलस ने अपनी आवाज दी है।",
+        "summary": "अपकमिंग फिल्म 'एवेंजर्स डूम्सडे' के मेकर्स ने भारत के दर्शकों को तोहफा दिया है। मेकर्स ने फिल्म का खास एंथम रिलीज किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-makers-gives-gift-to-indian-fan-release-anthem-in-jasmine-sandlas-2026-12-11",
-        "time": "2026-12-11T18:59:57.783948+00:00",
+        "time": "2026-12-11T20:25:11.824389+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -408,7 +408,7 @@
         "summary": "रियलिटी शो 'बिग बॉस 20' अब फिनाले की तरफ बढ़ रहा है। दर्शक यह जानने के लिए उत्साहित हैं कि 'टिकट टू फिनाले' किसे मिलेगा? इस बीच एक प्रोमो सामने आया है। इसमें अरिश्फा खान मजेदार अंदाज में काजी की पोल खोलती दिखी हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bigg-boss-20-arishfa-khan-qazi-touqeer-scout-fun-conversation-who-will-be-out-from-ticket-to-finale-race-2026-12-11",
-        "time": "2026-12-11T18:59:57.783964+00:00",
+        "time": "2026-12-11T20:25:11.824416+00:00",
         "category": "मनोरंजन"
       }
     ],
@@ -418,7 +418,7 @@
         "summary": "रुपये में मजबूती के कारण राष्ट्रीय राजधानी में सोने और चांदी की कीमतों में लगातार गिरावट दर्ज की गई है। ऑल इंडिया सरफ एसोसिएशन के आंकड़े देखें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/gold-silver-price-gold-price-today-sone-chandi-ke-bhav-aaj-ke-sone-chandi-ka-bhav-2026-12-11",
-        "time": "2026-12-11T18:59:58.139738+00:00",
+        "time": "2026-12-11T20:25:11.985056+00:00",
         "category": "बिजनेस"
       },
       {
@@ -426,7 +426,7 @@
         "summary": "भारतीय रिजर्व बैंक ने नियमों का उल्लंघन करने वाली 36 गैर-बैंकिंग वित्तीय कंपनियों का पंजीकरण रद कर दिया है। इस बड़े फैसले के बाद ये कंपनियां अब किसी भी तरह का वित्तीय कारोबार नहीं कर पाएंगी। वे न तो जनता से पैसा जमा कर स",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/rbi-takes-major-action-cancels-registration-of-36-non-banking-financial-companies-2026-12-11",
-        "time": "2026-12-11T18:59:58.139771+00:00",
+        "time": "2026-12-11T20:25:11.985090+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,7 +434,7 @@
         "summary": "सोने की कीमतों में 15% गिरावट से 23.3 लाख करोड़ रुपये का गोल्ड लोन बाजार प्रभावित हो सकता है। छोटे शहरों, सूखे से प्रभावित राज्यों और एनबीएफसी कंपनियों पर इसके असर से जुड़ी पूरी रिपोर्ट अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/falling-gold-prices-may-slow-down-rs-23-3-lakh-crore-gold-loan-boom-pressure-on-nbfcs-axis-capital-report-2026-12-11",
-        "time": "2026-12-11T18:59:58.139791+00:00",
+        "time": "2026-12-11T20:25:11.985110+00:00",
         "category": "बिजनेस"
       },
       {
@@ -442,7 +442,7 @@
         "summary": "भारत का विदेशी मुद्रा भंडार 80.2 करोड़ डॉलर घटकर 698.59 अरब डॉलर पर आ गया है। फॉरेन करेंसी एसेट्स, गोल्ड रिजर्व में उछाल और आरबीआई के ताजा आंकड़ों से जुड़ी पूरी खबर अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/india-forex-reserve-kitty-drops-by-usd-802-mn-to-usd-698-59-bn-2026-12-11",
-        "time": "2026-12-11T18:59:58.139807+00:00",
+        "time": "2026-12-11T20:25:11.985129+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +450,7 @@
         "summary": "ग्लोबल बाजारों की गिरावट के बीच सेंसेक्स 765 अंक उछला और निफ्टी 25,900 के पार बंद हुआ। जानें ऑटो, एफएमसीजी, आईटी, बैंकिंग सेक्टर्स और वैश्विक बाजारों के ताजा हाल पर पूरी रिपोर्ट अभी पढ़ें!",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/sensex-closing-bell1-share-market-closing-sensex-nifty-share-market-news-and-updates-2026-12-11",
-        "time": "2026-12-11T18:59:58.139822+00:00",
+        "time": "2026-12-11T20:25:11.985146+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +458,7 @@
         "summary": "देश के सबसे भरोसेमंद कारोबारी समूहों में से एक टाटा ग्रुप के भीतर चल रही खींचतान पर अब केंद्र सरकार की ओर से बड़ा बयान सामने आया है। केंद्रीय वित्त मंत्री निर्मला सीतारमण ने 11",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/resolve-tata-dispute-internally-prolonged-row-may-hurt-brand-value-says-sitharaman-2026-12-11",
-        "time": "2026-12-11T18:59:58.139836+00:00",
+        "time": "2026-12-11T20:25:11.985163+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +466,7 @@
         "summary": "प्रवर्तन निदेशालय ने पीएसीएल इंडिया लिमिटेड से जुड़े 48 हजार करोड़ रुपये के निवेश घोटाले में निर्मल सिंह भंगू की बेटी वरिंदर कौर को गिरफ्तार किया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/enforcement-directorate-arrests-barinder-kaur-in-48000-crore-pacl-india-limited-scam-2026-12-11",
-        "time": "2026-12-11T18:59:58.139849+00:00",
+        "time": "2026-12-11T20:25:11.985178+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,7 +474,7 @@
         "summary": "भारतीय रिजर्व बैंक ने टाटा समूह विवाद के बीच ट्रस्ट द्वारा संचालित एनबीएफसी के नियमों में बदलाव का प्रस्ताव दिया है, जिसके तहत नए ट्रस्टियों को पूर्व मंजूरी लेनी होगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/amid-tata-row-rbi-proposes-tweaks-to-rules-for-trust-run-nbfcs-new-trustees-to-need-prior-nod-2026-12-11",
-        "time": "2026-12-11T18:59:58.139863+00:00",
+        "time": "2026-12-11T20:25:11.985195+00:00",
         "category": "बिजनेस"
       },
       {
@@ -482,7 +482,7 @@
         "summary": "रिलायंस इंडस्ट्रीज केजी-डी6 गैस माइग्रेशन विवाद को सुलझाने के लिए सरकार को 16,371 करोड़ रुपये देगी। जानें सुप्रीम कोर्ट के फैसले, मध्यस्थता और बीपी (BP) की स्थिति से जुड़ी पूरी खबर अभी पढ़ें!",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/reliance-to-pay-rs-16-371-crore-to-settle-kg-d6-gas-migration-dispute-with-centre-2026-12-11",
-        "time": "2026-12-11T18:59:58.139877+00:00",
+        "time": "2026-12-11T20:25:11.985211+00:00",
         "category": "बिजनेस"
       },
       {
@@ -490,7 +490,7 @@
         "summary": "सोने के दाम 25% गिरने से गोल्ड लोन देने वाली NBFCs पर डिफॉल्ट और कम वसूली का खतरा बढ़ गया है। जानें मूडीज की रिपोर्ट, 90% LTV जोखिम और आरबीआई की सलाह से जुड़ी पूरी खबर अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/further-gold-price-fall-could-hit-nbfcs-with-rising-defaults-and-lower-recoveries-warns-moody-s-2026-12-11",
-        "time": "2026-12-11T18:59:58.139892+00:00",
+        "time": "2026-12-11T20:25:11.985229+00:00",
         "category": "बिजनेस"
       }
     ],
@@ -512,19 +512,19 @@
         "category": "टेक्नोलॉजी"
       },
       {
-        "title": "Vivo ला रहा दमदार बैटरी वाला सस्ता 5G फोन, भारत में जल्द होगा लॉन्च",
-        "summary": "Vivo ला रहा दमदार बैटरी वाला सस्ता 5G फोन, भारत में जल्द होगा लॉन्च India TV Hindi",
-        "source": "India TV Hindi",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWEh2ZENVdWRSTkdzV2xhZ18yLXE1c1piaGJRTGs3YVZ5VVJrZTlhYVVDZGJwVE80NmQ2WndoT2l6Z05PLXFxMTJaaXR6Z1J3MENVOFBMQjZiOU5oWURramVoN1VDWmVTU0hLVVdnaFFGNnNJYnJvcjhjVnkzV1lwdWxqUHp1dklFeHpXSW1SZEdBSkp1RmlWTjNRRk1RN1ZlUmZTYXlFSXNwZ2tGR3ZWY0g2Z0xZZDBaQllEWXV6WGRSY21ycGVz0gHMAUFVX3lxTE92clFlNFRwN1NjamhBUlI0c3VqUnBFQ3Zfa0doVXlWbEtCMGdrOTVQQTRTVnB3eVFhNjdPenhnejNUYnlPdXFOT29NYXNUb0hUdGM3TnNvUUV0SGtBWklNS2R6YnNxZTQ2bFp1LThnbmllQzVOVUM2TEttWlRIT1RWRUVHal9pdTE4Qk9CYnY4clVOQ2RrM0I4U2p0RDdXc2tZaWswV25rODhCdGc2YTBiX1BRMTRLUWdNeXltb2trWmlTZDlZTzEwdFpTZA?oc=5",
-        "time": "2026-12-11T12:51:51+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
         "title": "इस स्लिम वॉच की बैटरी लाइफ 5 दिन की है और यह 30 सेकंड में 12 इंडिकेटर माप सकती है।",
         "summary": "इस स्लिम वॉच की बैटरी लाइफ 5 दिन की है और यह 30 सेकंड में 12 इंडिकेटर माप सकती है। Vietnam.vn Huawei Watch Air Launched: पेंसिल जितनी पतली स्मार्टवॉच, यूरिक एसिड और डायबिटीज रिस्क भी बताएगी! Gadgets 360 Hindi सबसे पतली S",
         "source": "Vietnam.vn",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcGlYdFpRMS1lOGdXdXRJeHZXeGgwTWFxajMtQ29icmVpUWxIeXVaQ3ZibmhadGktbXJRdzJ0Q2M1ZWxzNVZJYlhTUTVic21TOUNzc0s1cl9YM2hua2M5dE9pSnl0ZkY4dF9ISjhsZF9rd0JYWGxqS2ZkeFhBSW5iUmJPcHpwdw?oc=5",
         "time": "2026-12-11T13:02:27+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "Vivo ला रहा दमदार बैटरी वाला सस्ता 5G फोन, भारत में जल्द होगा लॉन्च",
+        "summary": "Vivo ला रहा दमदार बैटरी वाला सस्ता 5G फोन, भारत में जल्द होगा लॉन्च India TV Hindi",
+        "source": "India TV Hindi",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWEh2ZENVdWRSTkdzV2xhZ18yLXE1c1piaGJRTGs3YVZ5VVJrZTlhYVVDZGJwVE80NmQ2WndoT2l6Z05PLXFxMTJaaXR6Z1J3MENVOFBMQjZiOU5oWURramVoN1VDWmVTU0hLVVdnaFFGNnNJYnJvcjhjVnkzV1lwdWxqUHp1dklFeHpXSW1SZEdBSkp1RmlWTjNRRk1RN1ZlUmZTYXlFSXNwZ2tGR3ZWY0g2Z0xZZDBaQllEWXV6WGRSY21ycGVz0gHMAUFVX3lxTE92clFlNFRwN1NjamhBUlI0c3VqUnBFQ3Zfa0doVXlWbEtCMGdrOTVQQTRTVnB3eVFhNjdPenhnejNUYnlPdXFOT29NYXNUb0hUdGM3TnNvUUV0SGtBWklNS2R6YnNxZTQ2bFp1LThnbmllQzVOVUM2TEttWlRIT1RWRUVHal9pdTE4Qk9CYnY4clVOQ2RrM0I4U2p0RDdXc2tZaWswV25rODhCdGc2YTBiX1BRMTRLUWdNeXltb2trWmlTZDlZTzEwdFpTZA?oc=5",
+        "time": "2026-12-11T12:51:51+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -544,11 +544,19 @@
         "category": "टेक्नोलॉजी"
       },
       {
-        "title": "आईफोन 20 प्रो के लॉन्च होने से पहले ही, एप्पल एक अधिक बोल्ड डिजाइन की योजना बना रहा था।",
-        "summary": "आईफोन 20 प्रो के लॉन्च होने से पहले ही, एप्पल एक अधिक बोल्ड डिजाइन की योजना बना रहा था। Vietnam.vn iPhone 20 Pro में मिलेगा टाइटेनियम फ्रेम? Prabhat Khabar आईफोन 20 प्रो लीक्स: 3डी प्रिंटेड बॉडी और नई बैटरी समेत हो सकते ",
-        "source": "Vietnam.vn",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQUZTRGd5TWVTdTRUb2lBN19qdEpMWVlqU1JYd0gzdTdQTEMxUHJwa1lxTW03MURSTXZuWGJTbmVUWkxtVm9uTEhvalJRYndDY2pvWWYzRkN2VDhtcEl3am1Ta1RHMS1iZFczSG1ZZFBkLVNLaDhndk5IaXZYbU9LQUR6QnhsdDhneHd5ejNZSQ?oc=5",
-        "time": "2026-12-11T10:53:40+00:00",
+        "title": "Apple 2027 में iPhone Pro और Pro Max के चार मॉडल लॉन्च करेगी",
+        "summary": "Apple 2027 में iPhone Pro और Pro Max के चार मॉडल लॉन्च करेगी mobidevices.com iPhone 20 Pro में मिलेगा टाइटेनियम फ्रेम? Prabhat Khabar आईफोन 20 प्रो लीक्स: 3डी प्रिंटेड बॉडी और नई बैटरी समेत हो सकते हैं कई बड़े बदलाव, जान",
+        "source": "mobidevices.com",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmxyTG5zZUFSaHBCdXk1enA2RGNEY3A1LWtKcmF2QnJoSEF3c1hLbHZ0Z2xzaWVsRXNoaUlmUTZDNnpNNXoxUm10VHFvNFMxNHZMUWxUZF93a0RGMTV5Zm9FRHZ1QkZoSy1ZZEtTQlNTME9WVk9DVF8yUm0wSE1tSEstUkcwbkk?oc=5",
+        "time": "2026-12-11T13:49:11+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "कैवियार 1.49 बिलियन रुपये के लिए 18 कैरेट गोल्ड गैलेक्सी S26 अल्ट्रा जारी करता है",
+        "summary": "कैवियार 1.49 बिलियन रुपये के लिए 18 कैरेट गोल्ड गैलेक्सी S26 अल्ट्रा जारी करता है VOI.ID",
+        "source": "VOI.ID",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zZXJjd29yYnJCZER3Z3BWVl8xU19UUUttdGdXSWk2cUZMd1ljakVCX3RLaHNsTFIwc0h5cFg1NmlpUkw5SnVoQWd6bw?oc=5",
+        "time": "2026-12-11T15:16:25+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -565,14 +573,6 @@
         "source": "India TV Hindi",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObGVqaVdrOFVNX21kLVlwYnAwUzhNaW5scXEtTS1Hd2VkWkVQcE9iSTJuWjIyYXN1S1VkZGloNjJHMUtYVGhEQXRDZ0NLQ0xjbXJfNXJ3Vjc4OG9jaHdqZlV3dDR1MnkzVTNOcVg5dTFHTC1UdUIwWnByYTN5a0RZR3llOWNrVWliOTNEZExMSV92UE42T2FpckJYS0NBMjF5bTNnRHVYV3R1OUJPNlNkT3U5YS1ZSmpYNEwzT2Zn?oc=5",
         "time": "2026-12-10T13:39:21+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "7000mAh बैटरी वाला फोन ला रहा Infinix, डिजाइन लीक होते ही मची हलचल",
-        "summary": "7000mAh बैटरी वाला फोन ला रहा Infinix, डिजाइन लीक होते ही मची हलचल AajTak Infinix Note 70 Pro अपग्रेडेड कैमरा और मेटल फ्रेम के साथ होगा लॉन्च, Snapdragon प्रोसेसर से होगा लॉन्च Jagran Infinix Note 70 Pro: नया डिजाइन, कैम",
-        "source": "AajTak",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRnBMWVBIZHZrTjRrYk0yOEVqSTFwcGRsWW9BQ2F0ZUZzZ3JQbVRia3NyeVdTemRla3JWNThYWDRray1jZTZlV093bXRHQ0Q0SUllNHZqancxLUJKcjBHWUM3bGxuUmxSQUt0UlBPQ3RmaWplVktoRnZkZWwzZ3VVdWtzc1BkTnBKdGt0WWpGTmh6SmdLcDlleXF3MFZvVFNvWWpOdlVTTTJndjlLZDRWRmVlLWJ1a0VBb0xDVlRubE9SbHZtTmVaUTQxUzNfV2RD0gHWAUFVX3lxTE4yQmhnOG85ZURPaFYxREVDQi02MUliZnhnYXZJa0lyVlFENWtlX2ptREpURWh0NE1IMk9hU1FCR1k0QWViLW9ETTlvSThFZEU5WHJ3N09BMXFQdVY3czlhRTg1WFZFcWduRlJYeWpWRm1pMDd1aTJCSk5NRS02bm5OU04wLUd0VDB2Q043aFlENFJoM0FLR20tTTZ6dUt6MFZaZHBzTjJlSVR0dm4tX2hyMTFHZjFxeUptSnhJMG5iNUhQbVBMWlVSV0dkWmV5OGNRSEwzeFE?oc=5",
-        "time": "2026-12-11T07:28:56+00:00",
         "category": "टेक्नोलॉजी"
       }
     ]
