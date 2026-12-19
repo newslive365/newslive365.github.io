@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-19T07:42:14.343907+05:30",
+  "updated": "2026-12-19T08:35:18.237154+05:30",
   "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
-        "title": "बरेली मंडल: 2012 में सपा का दबदबा, 2017 में भाजपा की आंधी और 2022 में भी भगवा लहर; जानें 25 सीटों का पूरा गणित",
-        "summary": "बरेली मंडल: 2012 में सपा का दबदबा, 2017 में भाजपा की आंधी और 2022 में भी भगवा लहर; जानें 25 सीटों का पूरा गणित",
+        "title": "एक्सप्लेनर: सूट-जैकेट से टी-शर्ट तक; नेताओं के कपड़े पर कब-क्यों मचा घमासान, जिस जूते पर बवाल उसमें क्या खास?",
+        "summary": "भारतीय राजनीति में नेताओं के कपड़ों और जूतों को लेकर अक्सर विवाद होता रहा है। राहुल गांधी द्वारा पीएम मोदी के जूतों पर उठाए गए सवाल इसी राजनीतिक फैशन की लंबी कड़ी का हिस्सा हैं।",
         "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/election/uttar-pradesh-assembly-election-bareilly-division-history-political-equation-bjp-sp-bsp-congress-rld-2026-12-18",
-        "time": "2026-12-19T02:12:06.889184+00:00",
+        "link": "https://www.amarujala.com/india-news/rahul-gandhi-oppose-pm-modi-shoes-price-a-look-at-india-political-outfit-controversy-explainer-2026-12-18",
+        "time": "2026-12-19T03:05:11.839809+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा",
+        "summary": "ट्रंप प्रशासन से चर्चा के बाद जेन्सेन हुआंग मात्र 11 दिनों में एनवीडिया के दोबारा सीईओ बन गए हैं। इस यू-टर्न के पीछे की दिलचस्प वजहों का अब खुलासा हुआ है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/how-nvidia-decision-flip-in-11-days-jensen-huang-returns-as-ceo-following-talks-with-trump-administration-2026-12-19",
+        "time": "2026-12-19T03:05:11.839856+00:00",
         "category": "होम"
       },
       {
         "title": "'प्रतिस्पर्धी देशों से हमेशा कम रहेगा अमेरिकी टैरिफ': गोयल बोले- अभी यह 17%, भविष्य में और कमी आने की उम्मीद",
-        "summary": "'US tariffs will always remain lower than those of competing nations': Piyush Goyal says current rate is 17% - 'प्रतिस्पर्धी देशों से हमेशा कम रहेगा अमेरिकी टैरिफ': गोयल बोले- अभी यह 17%, भविष्य में और कमी आने की उम्मीद",
+        "summary": "केंद्रीय मंत्री पीयूष गोयल ने कहा है कि अमेरिका का टैरिफ प्रतिस्पर्धी देशों से हमेशा कम रहेगा। वर्तमान में यह 17% है और भविष्य में इसमें और कमी आने की उम्मीद है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/us-tariffs-will-always-remain-lower-than-those-of-competing-nations-piyush-goyal-says-current-rate-is-17-2026-12-19",
-        "time": "2026-12-19T02:12:06.889253+00:00",
+        "time": "2026-12-19T03:05:11.839877+00:00",
         "category": "होम"
       },
       {
         "title": "धरना-प्रदर्शन के लिए नई एसओपी: दिल्ली पुलिस ने कठोर किए अनुमति के नियम, 10 दिन पहले आवेदन के अलावा कई बंदिशें",
-        "summary": "दिल्ली में अब धरना, प्रदर्शन और रैली करना आसान नहीं होगा। दिल्ली पुलिस ने इसके लिए नई एसओपी जारी करते हुए अनुमति के नियम",
+        "summary": "दिल्ली पुलिस ने धरना-प्रदर्शन के नियमों को सख्त करते हुए नई एसओपी जारी की है। अब रैली या प्रदर्शन के लिए 10 दिन पहले आवेदन करना अनिवार्य होगा।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/delhi-ncr/new-sop-for-protests-and-demonstrations-delhi-police-tightens-permission-rules-2026-12-19",
-        "time": "2026-12-19T02:12:06.889309+00:00",
+        "time": "2026-12-19T03:05:11.839891+00:00",
         "category": "होम"
       },
       {
@@ -32,7 +40,7 @@
         "summary": "19 December 2026 Aaj Ka Rashifal: आज का दैनिक राशिफल आपके लिए दिन की दिशा और संभावित अवसरों के संकेत लेकर आया है। जानिए मेष से लेकर मीन राशि वालों तक करियर, धन, प्रेम और पारिवारिक मामलों में कैसा रहेगा। Read latest hindi",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/astrology/predictions/aaj-ka-rashifal-19-december-2026-daily-horoscope-predictions-for-all-12-zodiac-signs-2026-12-18",
-        "time": "2026-12-19T02:12:06.889343+00:00",
+        "time": "2026-12-19T03:05:11.839906+00:00",
         "category": "होम"
       },
       {
@@ -40,23 +48,23 @@
         "summary": "भारत-कनाडा व्यापार समझौता: पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया? \"More opportunity for workers, more customers for businesses\": Canadian PM Mark Carney on CEPA",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/more-opportunity-for-workers-more-customers-for-businesses-canadian-pm-mark-carney-on-cepa-2026-12-19",
-        "time": "2026-12-19T02:12:06.889367+00:00",
+        "time": "2026-12-19T03:05:11.839917+00:00",
         "category": "होम"
       },
       {
         "title": "समाधान: दिल्ली-एनसीआर की हवा बदलने के लिए 10 साल की योजना जरूरी, मौसमी पाबंदियां नाकाफी; क्षेत्रीय नीति जरूरी",
-        "summary": "दिल्ली-एनसीआर में वायु प्रदूषण की समस्या का स्थायी समाधान सर्दियों में प्रतिबंध लगाने या वायु गुणवत्ता सूचकांक (एक्यूआई)",
+        "summary": "दिल्ली-एनसीआर के प्रदूषण का स्थायी समाधान पाने के लिए मौसमी पाबंदियां नाकाफी हैं। इसके लिए सर्दियों के प्रतिबंधों से हटकर 10 साल की एक प्रभावी क्षेत्रीय नीति और दीर्घकालिक योजना बेहद जरूरी है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/delhi-ncr/solution-a-10-year-plan-is-essential-to-transform-the-air-quality-in-delhi-ncr-2026-12-19",
-        "time": "2026-12-19T02:12:06.889393+00:00",
+        "time": "2026-12-19T03:05:11.839929+00:00",
         "category": "होम"
       },
       {
         "title": "एक्सप्लेनर: क्या अब सार्वजनिक होगी एपस्टीन फाइल्स? 25 लाख पन्ने रोके गए या उनमें भारी काट-छांट हुई; आगे क्या?",
-        "summary": "जेफ्री एपस्टीन से जुड़ी 25 लाख पन्नों की फाइलों को सार्वजनिक करने की मांग तेज हो गई है। इन दस्तावेजों में भारी काट-छांट की गई है या इन्हें रोका गया है, जिस पर जल्द बड़े खुलासे संभव हैं।",
+        "summary": "Explainer: Will the Epstein files now be made public? 2.5 million pages were withheld or heavily redacted - एक्सप्लेनर: क्या अब सार्वजनिक होगी एपस्टीन फाइल्स? 25 लाख पन्ने रोके गए या उनमें भारी काट-छांट हुई; आगे क्या?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/explainer-will-the-epstein-files-now-be-made-public-2-5-million-pages-were-withheld-or-heavily-redacted-2026-12-19",
-        "time": "2026-12-19T02:12:06.889422+00:00",
+        "time": "2026-12-19T03:05:11.839947+00:00",
         "category": "होम"
       },
       {
@@ -64,23 +72,15 @@
         "summary": "नमस्कार! आज है शनिवार, 19 दिसंबर इस खबर के जरिए हम आपको बताएंगे कि आज देश-दुनिया में क्या कुछ होने वाला है? आइए जानते हैं...",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/19-december-2026-major-event-2026-12-18",
-        "time": "2026-12-19T02:12:06.889446+00:00",
+        "time": "2026-12-19T03:05:11.839958+00:00",
         "category": "होम"
       },
       {
         "title": "भारत-अमेरिका की नौसेनाओं में समझौता: पनडुब्बी संकट में मिलेगी मदद, हर साल होगा संयुक्त अभ्यास; क्या है तैयारी?",
-        "summary": "भारत और अमेरिका की नौसेनाओं के बीच पनडुब्बी संकट में आपसी मदद और हर साल संयुक्त अभ्यास करने को लेकर एक नया समझौता हुआ है। इससे दोनों देशों के बीच सामरिक सहयोग और मजबूत होगा।",
+        "summary": "भारत-अमेरिका की नौसेनाओं में समझौता: पनडुब्बी संकट में मिलेगी मदद, हर साल होगा संयुक्त अभ्यास; क्या है तैयारी? Indian, US navies sign MoA on mutual submarine rescue support",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/indian-us-navies-sign-moa-on-mutual-submarine-rescue-support-2026-12-19",
-        "time": "2026-12-19T02:12:06.889467+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "जम्मू: रेलवे में अब बदलेगी वर्दी, टीटीई से लोको पायलट तक दिखेंगे नए लुक में; निफ्ट ने तैयार किए डिजाइन",
-        "summary": "आने वाले दिनों में रेलकर्मी नए और आधुनिक अंदाज में नजर आएंगे।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/jammu/jammu-railway-uniforms-to-change-personnel-from-ttes-to-loco-pilots-will-sport-a-new-look-2026-12-19",
-        "time": "2026-12-19T02:12:06.889487+00:00",
+        "time": "2026-12-19T03:05:11.839969+00:00",
         "category": "होम"
       }
     ],
@@ -90,7 +90,7 @@
         "summary": "सुर्खियां: उत्तर भारत में बढ़ी ठिठुरन; आज से चुनावी मोड में भाजपा; सीएम कमल योजना को हाईकोर्ट में चुनौती top headline today important and big news stories of 19 december 2026 updates on amar ujala news in hindi Read late",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/india-news/top-headline-today-important-and-big-news-stories-of-19-december-2026-updates-on-amar-ujala-news-in-hindi-2026-12-19",
-        "time": "2026-12-19T02:12:07.311890+00:00",
+        "time": "2026-12-19T03:05:11.871687+00:00",
         "category": "देश"
       },
       {
@@ -98,7 +98,7 @@
         "summary": "Punjab Elections 2027: 45-72 seat-sharing formula finalized between BJP-SAD; announcement likely next week - पंजाब विधानसभा चुनाव 2027: भाजपा और शिरोमणि अकाली दल के बीच तय हुआ 45-72 का फार्मूला, अगले हफ्ते घोषणा संभव",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/punjab-elections-2027-45-72-seat-sharing-formula-finalized-between-bjp-sad-announcement-likely-next-week-2026-12-19",
-        "time": "2026-12-19T02:12:07.311937+00:00",
+        "time": "2026-12-19T03:05:11.871717+00:00",
         "category": "देश"
       },
       {
@@ -106,7 +106,7 @@
         "summary": "Maharashtra Updates Of 19 Dec: Maharashtra News, Politics, Crime, Mumbai, Thane; Maharashtra News In Hindi - महाराष्ट्र: कांग्रेस बोली- किसानों को राहत देने में नाकाम सरकार; नासिक में ठेकेदार से कमीशन मांगने का आरोप",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/maharashtra-updates-of-19-dec-maharashtra-news-politics-crime-mumbai-thane-maharashtra-news-in-hindi-2026-12-19",
-        "time": "2026-12-19T02:12:07.311957+00:00",
+        "time": "2026-12-19T03:05:11.871733+00:00",
         "category": "देश"
       },
       {
@@ -114,7 +114,7 @@
         "summary": "News Updates Of 19 Dec: India News, Politics, Crime, Central Govt; News In Hindi, Hindi News; News Updates - अपडेट: गडकरी बोले- हाईवे निर्माण में प्लास्टिक-कचरे का इस्तेमाल बढ़ा रहे; ओडिशा में प्रतिबंधित कफ सिरप बरामद",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/news-updates-of-19-dec-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-12-19",
-        "time": "2026-12-19T02:12:07.311973+00:00",
+        "time": "2026-12-19T03:05:11.871746+00:00",
         "category": "देश"
       },
       {
@@ -122,7 +122,7 @@
         "summary": "'US tariffs will always remain lower than those of competing nations': Piyush Goyal says current rate is 17% - 'प्रतिस्पर्धी देशों से हमेशा कम रहेगा अमेरिकी टैरिफ': गोयल बोले- अभी यह 17%, भविष्य में और कमी आने की उम्मीद",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/us-tariffs-will-always-remain-lower-than-those-of-competing-nations-piyush-goyal-says-current-rate-is-17-2026-12-19",
-        "time": "2026-12-19T02:12:07.311990+00:00",
+        "time": "2026-12-19T03:05:11.871761+00:00",
         "category": "देश"
       },
       {
@@ -130,7 +130,7 @@
         "summary": "BJP to hold first National Executive Meeting under Nitin Nabin on December 19-20, News In Hindi - आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर होगी चर्चा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/bjp-to-hold-first-national-executive-meeting-under-nitin-nabin-on-december-19-20-news-in-hindi-2026-12-19",
-        "time": "2026-12-19T02:12:07.312005+00:00",
+        "time": "2026-12-19T03:05:11.871774+00:00",
         "category": "देश"
       },
       {
@@ -138,7 +138,7 @@
         "summary": "भारत-अमेरिका की नौसेनाओं में समझौता: पनडुब्बी संकट में मिलेगी मदद, हर साल होगा संयुक्त अभ्यास; क्या है तैयारी? Indian, US navies sign MoA on mutual submarine rescue support",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/indian-us-navies-sign-moa-on-mutual-submarine-rescue-support-2026-12-19",
-        "time": "2026-12-19T02:12:07.312017+00:00",
+        "time": "2026-12-19T03:05:11.871784+00:00",
         "category": "देश"
       },
       {
@@ -146,7 +146,7 @@
         "summary": "'पत्रकारिता जगत के लिए अपूरणीय क्षति': वरिष्ठ पत्रकार प्रशांत मिश्रा के निधन पर पीएम ने जताया दुख; क्या कहा?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/pm-modi-expresses-grief-over-death-of-senior-journalist-prashant-mishra-2026-12-19",
-        "time": "2026-12-19T02:12:07.312029+00:00",
+        "time": "2026-12-19T03:05:11.871794+00:00",
         "category": "देश"
       },
       {
@@ -154,7 +154,7 @@
         "summary": "शहीदी सप्ताह में बच्चों पर क्रिसमस मनाने का दबाव?: मानवाधिकार आयोग ने राज्यों से मांगा जवाब; क्या है मामला? NHRC notice to all states, UTs over 'concerns' regarding Shaheedi Saptah during Christmas",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/nhrc-notice-to-all-states-uts-over-concerns-regarding-shaheedi-saptah-during-christmas-2026-12-19",
-        "time": "2026-12-19T02:12:07.312040+00:00",
+        "time": "2026-12-19T03:05:11.871804+00:00",
         "category": "देश"
       },
       {
@@ -162,17 +162,57 @@
         "summary": "3 years after raising daughters, mothers of different faiths learn they were swapped at birth - बंगाल: अस्पताल में बच्चियों की अदला-बदली, तीन साल तक दूसरे की बेटी को पालती रहीं दो मांएं; जानें कैसे खुला राज",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/3-years-after-raising-daughters-mothers-of-different-faiths-learn-they-were-swapped-at-birth-2026-12-19",
-        "time": "2026-12-19T02:12:07.312055+00:00",
+        "time": "2026-12-19T03:05:11.871821+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
+        "title": "इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
+        "summary": "'War objective to dismantle Hamas, Islamic Jihad not yet achieved': Israeli PM Eisenkot; IDF struck suspects - इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/war-objective-to-dismantle-hamas-islamic-jihad-not-yet-achieved-israeli-pm-eisenkot-idf-struck-suspects-2026-12-19",
+        "time": "2026-12-19T03:05:11.899152+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "कौन संभालेगा यूएन की कमान?: गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?",
+        "summary": "UN Security Council agrees to senior UN official as caretaker after failing to pick new leader",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/un-security-council-agrees-to-senior-un-official-as-caretaker-after-failing-to-pick-new-leader-2026-12-19",
+        "time": "2026-12-19T03:05:11.899179+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "ट्रेड डील: 'व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?",
+        "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने दक्षिण कोरिया को धमकी दी है कि अगर सियोल ने अमेरिका के साथ व्यापार समझौता नहीं किया तो वे दक्षिण कोरिया में तैनात अमेरिकी सैनिकों को वापस बुला लेंगे। ट्रंप ने यह धमकी ऐसे समय दी है, जब",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/donald-trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-on-trade-deal-2026-12-19",
+        "time": "2026-12-19T03:05:11.899191+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+        "summary": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे? Fired College Football Coaches to Earn 433 Crore Rupees Without Working After Getting Buyout Payouts",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/fired-college-football-coaches-to-earn-433-crore-rupees-without-working-after-getting-buyout-payouts-2026-12-19",
+        "time": "2026-12-19T03:05:11.899201+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा",
+        "summary": "ट्रंप प्रशासन से महत्वपूर्ण चर्चा के बाद, जेनसेन हुआंग मात्र 11 दिनों के भीतर फिर से एनवीडिया के सीईओ के रूप में लौट आए हैं।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/how-nvidia-decision-flip-in-11-days-jensen-huang-returns-as-ceo-following-talks-with-trump-administration-2026-12-19",
+        "time": "2026-12-19T03:05:11.899216+00:00",
+        "category": "दुनिया"
+      },
+      {
         "title": "अमेरिका: बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार",
         "summary": "US News: UnitedHealthcare CEO Brian Thompson Murder Luigi Mangione gets 35 years in prison - अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने ज",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/us-news-unitedhealthcare-ceo-brian-thompson-murder-luigi-mangione-gets-35-years-in-prison-2026-12-19",
-        "time": "2026-12-19T02:12:07.737402+00:00",
+        "time": "2026-12-19T03:05:11.899229+00:00",
         "category": "दुनिया"
       },
       {
@@ -180,15 +220,15 @@
         "summary": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये US: School Kept Childs Gender Identity Secret From Mother After Long Legal Battle She Wins 1.80 Crore",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/us-school-kept-childs-gender-identity-secret-from-mother-after-long-legal-battle-she-wins-1-80-crore-2026-12-19",
-        "time": "2026-12-19T02:12:07.737433+00:00",
+        "time": "2026-12-19T03:05:11.899240+00:00",
         "category": "दुनिया"
       },
       {
         "title": "अमेरिका: एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा?",
-        "summary": "ट्रंप प्रशासन जेफ्री एपस्टीन फाइलों से जुड़े नए कानून को अदालत में चुनौती देने की तैयारी कर रहा है। इसे लेकर एक बड़ी कानूनी लड़ाई छिड़ने के आसार हैं।",
+        "summary": "अमेरिका: एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा? Trump administration gears up for legal fight over new Epstein files law",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/trump-administration-gears-up-for-legal-fight-over-new-epstein-files-law-2026-12-19",
-        "time": "2026-12-19T02:12:07.737449+00:00",
+        "time": "2026-12-19T03:05:11.899250+00:00",
         "category": "दुनिया"
       },
       {
@@ -196,7 +236,7 @@
         "summary": "Concerning: Rise in social isolation among adolescents; study across 87 countries reveals a shifting landscape - चिंताजनक: किशोरों का अलग-थगल पड़ना बढ़ा, 87 देशों में अध्ययन से सामने आई बदली तस्वीर; लड़कियां ज्यादा शिकार",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/concerning-rise-in-social-isolation-among-adolescents-study-across-87-countries-reveals-a-shifting-landscape-2026-12-19",
-        "time": "2026-12-19T02:12:07.737467+00:00",
+        "time": "2026-12-19T03:05:11.899264+00:00",
         "category": "दुनिया"
       },
       {
@@ -204,47 +244,7 @@
         "summary": "डोनाल्ड ट्रंप के शिकंजे की काट: ईरान ने सोने का सहारा लेकर बचाई अर्थव्यवस्था; कैसे हुआ यह मुमकिन? Trump sanctions iran used gold to save economy importers central bank",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/trump-sanctions-iran-used-gold-to-save-economy-importers-central-bank-2026-12-19",
-        "time": "2026-12-19T02:12:07.737479+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "एक्सप्लेनर: क्या अब सार्वजनिक होगी एपस्टीन फाइल्स? 25 लाख पन्ने रोके गए या उनमें भारी काट-छांट हुई; आगे क्या?",
-        "summary": "Explainer: Will the Epstein files now be made public? 2.5 million pages were withheld or heavily redacted - एक्सप्लेनर: क्या अब सार्वजनिक होगी एपस्टीन फाइल्स? 25 लाख पन्ने रोके गए या उनमें भारी काट-छांट हुई; आगे क्या?",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/explainer-will-the-epstein-files-now-be-made-public-2-5-million-pages-were-withheld-or-heavily-redacted-2026-12-19",
-        "time": "2026-12-19T02:12:07.737496+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "'दोहरे मानदंड नहीं चल सकते': ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया",
-        "summary": "'दोहरे मानदंड नहीं चल सकते': ईरान ने अमेरिका से की मिनाब हमले की जांच की मांग; एपस्टीन मामले को भी उठाया Justice cannot have a double standard: Iran links Epstein transparency push to demand probe into Minab strike",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/justice-cannot-have-a-double-standard-iran-links-epstein-transparency-push-to-demand-probe-into-minab-strike-2026-12-19",
-        "time": "2026-12-19T02:12:07.737508+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "वर्ल्ड अपडेट: अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी",
-        "summary": "World Updates Of 19 Dec: World News, US-Iran Crisis, Russia Ukraine War, US, China; World News In Hindi - वर्ल्ड अपडेट: अगले साल किम जोंग उन से मिलेंगे डोनाल्ड ट्रंप; दक्षिण कोरिया से अमेरिकी सैनिक हटाने की दी धमकी",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/world-updates-of-19-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-19",
-        "time": "2026-12-19T02:12:07.737524+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "भारत-कनाडा व्यापार समझौता: पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया?",
-        "summary": "भारत-कनाडा व्यापार समझौता: पीएम कार्नी बोले- कामगारों को अवसर, कारोबारियों को ग्राहक मिलेंगे; और क्या बताया? \"More opportunity for workers, more customers for businesses\": Canadian PM Mark Carney on CEPA",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/more-opportunity-for-workers-more-customers-for-businesses-canadian-pm-mark-carney-on-cepa-2026-12-19",
-        "time": "2026-12-19T02:12:07.737536+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे हालात?",
-        "summary": "अमेरिका में बर्फीले तूफान का कहर: 12 हजार घरों और कारोबारों की बिजली गुल, पेड़ गिरे; कब सुधरेंगे हालात? Maine blizzard power outage: more than 12000 homes businesses without electricity restoration efforts continue",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/maine-blizzard-power-outage-more-than-12000-homes-businesses-without-electricity-restoration-efforts-continue-2026-12-19",
-        "time": "2026-12-19T02:12:07.737547+00:00",
+        "time": "2026-12-19T03:05:11.899274+00:00",
         "category": "दुनिया"
       }
     ],
@@ -254,7 +254,7 @@
         "summary": "अमर उजाला ब्यूरो झांसी। खेल प्रतिभाओं को मंच देने और विभागीय कर्मचारियों में खेल भावना को बढ़ावा देने के उद्देश्य से सिंचाई विभाग स्पोर्ट्स क्लब झांसी की ओर से 19 से 26 दिसंबर तक",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/video/sports/video-the-excitement-of-cricket-begins-today-among-eight-teams-2026-12-18",
-        "time": "2026-12-19T02:12:08.126764+00:00",
+        "time": "2026-12-19T03:05:12.246357+00:00",
         "category": "खेल"
       },
       {
@@ -262,15 +262,15 @@
         "summary": "Mahesh Bhupathi reveals how romance with Lara Dutta began during first divorce कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले Read latest hindi news (ताजा हि",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/sports/mahesh-bhupathi-reveals-how-romance-with-lara-dutta-began-during-first-divorce-2026-12-18",
-        "time": "2026-12-19T02:12:08.126797+00:00",
+        "time": "2026-12-19T03:05:12.246388+00:00",
         "category": "खेल"
       },
       {
         "title": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
-        "summary": "विश्व शतरंज चैंपियनशिप के बाद भारतीय ग्रैंडमास्टर डी गुकेश ने हंगरी की खिलाड़ी कॉराचोन्यी कॉतॉ के साथ तस्वीरें साझा की हैं, जिससे सोशल मीडिया पर उनकी डेटिंग की चर्चाएं तेज हो गई हैं।",
+        "summary": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं। उन्होंने हंगरी की शतरंज खिलाड़ी कॉराचोन्यी कॉतॉ के साथ तस्वीरें साझा कर 'तूफान के बीच",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/sports/who-is-kata-karacsonyi-hungarian-chess-star-seen-with-d-gukesh-in-viral-instagram-post-dating-rumors-2026-12-18",
-        "time": "2026-12-19T02:12:08.126814+00:00",
+        "time": "2026-12-19T03:05:12.246402+00:00",
         "category": "खेल"
       },
       {
@@ -278,7 +278,7 @@
         "summary": "Bengaluru FC Fight Back from Two Goals Down to Hold East Bengal FC to a 3-3 Draw in ISL आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/bengaluru-fc-fight-back-from-two-goals-down-to-hold-east-bengal-fc-to-a-3-3-draw-in-isl-2026-12-17",
-        "time": "2026-12-19T02:12:08.126829+00:00",
+        "time": "2026-12-19T03:05:12.246413+00:00",
         "category": "खेल"
       },
       {
@@ -286,7 +286,7 @@
         "summary": "Delhi Court Acquits Three Former CWG Officials in 2010 Corruption Case कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/delhi-court-acquits-three-former-cwg-officials-in-2010-corruption-case-2026-12-17",
-        "time": "2026-12-19T02:12:08.126842+00:00",
+        "time": "2026-12-19T03:05:12.246424+00:00",
         "category": "खेल"
       },
       {
@@ -294,7 +294,7 @@
         "summary": "Indian men Squash team, World Squash Team Championship भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया। र",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/indian-men-team-storm-into-world-squash-team-championship-semi-final-match-highlights-and-analysis-2026-12-17",
-        "time": "2026-12-19T02:12:08.126860+00:00",
+        "time": "2026-12-19T03:05:12.246439+00:00",
         "category": "खेल"
       },
       {
@@ -302,7 +302,7 @@
         "summary": "Bengaluru Open 2027, Davis Cup, Dakshineswar Suresh डेविस कप अभियान में अपने प्रदर्शन से सुर्खियां बटोरने वाले दक्षिणेश्वर सुरेश को बंगलूरू ओपन के लिए वाइल्डकार्ड प्रवेश मिला है। बंगलूरू ओपन का आयोजन 4 से 9 जनवरी तक होगा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/tennis/bengaluru-open-2027-davis-cup-star-dakshineswar-suresh-receives-a-wildcard-entry-know-tournament-details-2026-12-17",
-        "time": "2026-12-19T02:12:08.126875+00:00",
+        "time": "2026-12-19T03:05:12.246451+00:00",
         "category": "खेल"
       },
       {
@@ -310,7 +310,7 @@
         "summary": "Amar Ujala Haryana Samwad 2026 sujeet kalkal, kuldeep singh know what they says अमर उजाला संवाद: आखिरी समय में सुजीत ने एशियाड में कैसे पलटी बाजी? कोच कुलदीप ने बताया लेग अटैक में क्या खास",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/amar-ujala-haryana-samwad-2026-sujeet-kalkal-kuldeep-singh-know-what-they-says-2026-12-17",
-        "time": "2026-12-19T02:12:08.126886+00:00",
+        "time": "2026-12-19T03:05:12.246462+00:00",
         "category": "खेल"
       },
       {
@@ -318,7 +318,7 @@
         "summary": "Amar Ujala Haryana Samwad 2026 Mary Kom talks about not winning olympic gold अमर उजाला संवाद: विश्व की नंबर-1 मुक्केबाज बनने के बावजूद मैरी कॉम को किस चीज की खलती है कमी? खुद किया खुलासा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/amar-ujala-haryana-samwad-2026-mary-kom-talks-about-not-winning-olympic-gold-2026-12-17",
-        "time": "2026-12-19T02:12:08.126897+00:00",
+        "time": "2026-12-19T03:05:12.246472+00:00",
         "category": "खेल"
       },
       {
@@ -326,17 +326,25 @@
         "summary": "RP Singh Confident About Hockey’s Future at Brisbane 2032 Olympics, Says India’s Huge Fan Base Is a Major Strength RP Singh, Hockey India, Brisbane 2032 Olympics, Indian Hockey, Hockey Olympics, International Olympic Com",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/hockey/rp-singh-confident-about-hockey-future-at-brisbane-2032-olympics-says-india-huge-fan-base-is-a-major-strength-2026-12-17",
-        "time": "2026-12-19T02:12:08.126909+00:00",
+        "time": "2026-12-19T03:05:12.246482+00:00",
         "category": "खेल"
       }
     ],
     "entertainment": [
       {
+        "title": "बॉक्स ऑफिस कलेक्शन: 'ड्यून 3' को पछाड़ 'डूम्सडे' ने पार किया 200 करोड़ का आंकड़ा, 'ईठा' ने कमाए 100 करोड़",
+        "summary": "हॉलीवुड फिल्म 'एवेंजर्स डूम्सडे' भारत में अच्छा कलेक्शन कर रही है। वहीं, 'ड्यून 3' ने पहले दिन भारतीय बॉक्स ऑफिस पर बेहद धीमी शुरुआत की। इनके अलावा श्रद्धा कपूर की 'ईठा' ने 15 दिनों में 109 करोड़ कमा लिए हैं।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/box-office-collection-avengers-doomsday-day-2-dune-3-ramayana-maatrubhumi-eetha-report-2026-12-19",
+        "time": "2026-12-19T03:05:12.589082+00:00",
+        "category": "मनोरंजन"
+      },
+      {
         "title": "वायरल वीडियो: गेमर्स से मिलने पहुंचीं काशवी को फैंस की भीड़ ने घेरा, स्काउट को लेकर हुआ सवाल तो मिला ऐसा जवाब",
         "summary": "गेमर काशवी बीते कुछ दिनों से स्काउट की वजह से चर्चा में हैं। हाल ही में स्काउट शो बिग बॉस 20 में टॉप 3 कंटेस्टेंट में अपनी जगह बना चुके हैं। अब काशवी के कुछ वीडियोज सामने आए हैं, जिनमें वे स्काउट पर बात करती नजर आ रही है",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bigg-boss-20-scout-op-girlfriend-kashvi-mobbed-by-fans-at-event-says-he-will-win-the-show-2026-12-18",
-        "time": "2026-12-19T02:12:08.552986+00:00",
+        "time": "2026-12-19T03:05:12.589133+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,7 +352,7 @@
         "summary": "मुंबई में धीरूभाई अंबानी इंटरनेशनल स्कूल का एनुअल डे इवेंट चल रहा है। इस खास मौके पर बॉलीवुड के कई सितारे अपने बच्चों और परिवार के साथ पहुंचे। इवेंट में शाहरुख और ऐश्वर्या जैसे बड़े स्टार्स नजर आए।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/dhirubhai-ambani-international-school-annual-day-shah-rukh-khan-aishwarya-rai-attend-event-2026-12-18",
-        "time": "2026-12-19T02:12:08.553021+00:00",
+        "time": "2026-12-19T03:05:12.589157+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -352,7 +360,7 @@
         "summary": "हॉलीवुड फिल्म 'ड्यून: पार्ट थ्री' शुक्रवार को सिनेमाघरों में रिलीज हो गई है। हालांकि फिल्म की भारतीय बॉक्स ऑफिस पर शुरुआत ज्यादा खास नहीं रही। जानिए फिल्म ने पहले दिन कितना कलेक्शन किया है। Read latest hindi news (ताजा ह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/entertainment/hollywood/dune-part-three-box-office-collection-day-1-film-opens-slow-in-india-amid-avengers-doomsday-storm-2026-12-18",
-        "time": "2026-12-19T02:12:08.553040+00:00",
+        "time": "2026-12-19T03:05:12.589176+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +368,7 @@
         "summary": "शाहरुख खान इन दिनों अपनी आने वाली फिल्म 'किंग' को लेकर चर्चा में हैं। फिल्म की रिलीज से पहले अभिनेता ने एक्स पर अपना मशहूर आस्क एसआरके सेशन रखा। इस दौरान उन्होंने फैंस से बातचीत की और उनके कई सवालों के मजेदार जवाब दिए।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/asksrk-session-from-his-biopic-title-to-avengers-clash-shah-rukh-khan-gives-hilarious-replies-to-fans-2026-12-18",
-        "time": "2026-12-19T02:12:08.553058+00:00",
+        "time": "2026-12-19T03:05:12.589198+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,7 +376,7 @@
         "summary": "मार्वल फिल्म 'एवेंजर्स डूम्सडे' गुरुवार को सिनेमाघरों में रिलीज हो गई है। फिल्म ने पहले दिन बॉक्स ऑफिस पर शानदार शुरुआत की। वहीं, जानिए 'एवेंजर्स डूम्सडे' ने दूसरे दिन कितना कलेक्शन किया है। Read latest hindi news (ताजा ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/entertainment/hollywood/box-office-collection-avengers-doomsday-crosses-200-crore-mark-gross-in-india-in-just-two-days-2026-12-18",
-        "time": "2026-12-19T02:12:08.553072+00:00",
+        "time": "2026-12-19T03:05:12.589217+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -376,7 +384,7 @@
         "summary": "मशहूर अभिनेत्री अरुणा ईरानी का फिल्मी सफर कई दशक लंबा रहा रहा है। अब वह अपने लोकप्रिय सीरियल 'जमाना बदल गया' के दूसरे सीजन में भी अभिनय करती दिखाई देंगी हाल ही में अमर उजाला से बातचीत में एक्ट्रेस ने नई पीढ़ी के बच्चों क",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/aruna-irani-shared-about-her-upcoming-serial-zamana-badal-gaya-part-2-in-recent-interview-2026-12-18",
-        "time": "2026-12-19T02:12:08.553090+00:00",
+        "time": "2026-12-19T03:05:12.589241+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -384,7 +392,7 @@
         "summary": "बॉलीवुड अभिनेता इमरान खान जल्द फिल्म 'अधूरे हम अधूरे तुम' में नजर आएंगे। शुक्रवार को फिल्म का ट्रेलर भी रिलीज हो गया है। जानिए कैसा है ट्रेलर और कब रिलीज होगी फिल्म।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/adhoore-hum-adhoore-tum-trailer-out-imran-khan-returns-with-bhumi-pednekar-film-to-release-on-netflix-2026-12-18",
-        "time": "2026-12-19T02:12:08.553104+00:00",
+        "time": "2026-12-19T03:05:12.589260+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -392,7 +400,7 @@
         "summary": "फिल्म ‘किंग’ का दर्शकों को बसब्री से इंतजार है। फिल्म में शाहरुख के साथ सुहाना खान और अनिल कपूर भी अहम किरदारों में हैं। ऋतिक रोशन ने फिल्म के ट्रेलर पर सोशल मीडिया पर पोस्ट करते हुए टीम की खूब तारीफ की। एक्टर की इस पोस्",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/hrithik-roshan-praised-shah-rukh-khan-and-suhana-khan-amid-film-king-trailer-release-2026-12-18",
-        "time": "2026-12-19T02:12:08.553116+00:00",
+        "time": "2026-12-19T03:05:12.589277+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -400,15 +408,7 @@
         "summary": "बॉलीवुड के महानायक अमिताभ बच्चन का बंगला 'जलसा' एक बार फिर धमकी के चलते चर्चा में है। महाराष्ट्र में कई जगहों को बम से उड़ाने की धमकी भरे ईमेल मिले हैं। जानिए क्या है पूरा मामला।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/amitabh-bachchan-jalsa-receives-bomb-threat-via-email-maharashtra-cm-and-deputy-cm-also-targeted-2026-12-18",
-        "time": "2026-12-19T02:12:08.553134+00:00",
-        "category": "मनोरंजन"
-      },
-      {
-        "title": "अमर उजाला संवाद: विवेक अग्निहोत्री की नजरों में बॉलीवुड की सबसे बड़ी समस्या क्या है? देशभक्ति पर कही ये बात",
-        "summary": "निर्माता-निर्देशक विवेक रंजन अग्निहोत्री ने अमर उजाला हरियाणा संवाद कार्यक्रम में शिरकत की। कल गुरुवार को चंडीगढ़ में आयोजित इस इवेंट में निर्देशक ने सिनेमा के कई पहलुओं पर बात की। बॉलीवुड में नेपोटिज्म को लेकर वे क्या र",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/entertainment/amar-ujala-haryana-samwad-2026-vivek-agnihotri-talks-about-nepotism-in-bollywood-industry-2026-12-18",
-        "time": "2026-12-19T02:12:08.553150+00:00",
+        "time": "2026-12-19T03:05:12.589296+00:00",
         "category": "मनोरंजन"
       }
     ],
@@ -418,7 +418,7 @@
         "summary": "Gold loans cross ₹9.69 lakh crore mark: Falling prices fuels crisis, banks and NBFCs growing concerned - ₹9.69 लाख करोड़ के पार पहुंचा गोल्ड लोन: घटती कीमतें बढ़ा रहीं संकट, बैंकों और एनबीएफसी की क्यों बढ़ी चिंता?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/gold-loans-cross-9-69-lakh-crore-mark-falling-prices-fuels-crisis-banks-and-nbfcs-growing-concerned-2026-12-19",
-        "time": "2026-12-19T02:12:08.999872+00:00",
+        "time": "2026-12-19T03:05:12.926569+00:00",
         "category": "बिजनेस"
       },
       {
@@ -426,7 +426,7 @@
         "summary": "एक्सप्लेनर: आरबीआई मिनट्स की चेतावनी, रोजमर्रा के हर खर्च में घुल रही महंगाई, समझिए पूरा गणित Explainer RBI Minutes Warn How Inflation Is Affecting Everyday Expenses Understand the Full Impact",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/bonus/explainer-rbi-minutes-warn-how-inflation-is-affecting-everyday-expenses-understand-the-full-impact-2026-12-19",
-        "time": "2026-12-19T02:12:08.999904+00:00",
+        "time": "2026-12-19T03:05:12.926600+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,7 +434,7 @@
         "summary": "एयरपोर्ट पर पांच फीसदी स्लॉट नई एयरलाइंस के लिए: 13 साल बाद केंद्र का प्रस्ताव, इंडिगो-एअर इंडिया पर क्या असर? five percent airport slots reserved for new airlines at capacity constrained airports after 13 years",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/five-percent-airport-slots-reserved-for-new-airlines-at-capacity-constrained-airports-after-13-years-2026-12-19",
-        "time": "2026-12-19T02:12:08.999919+00:00",
+        "time": "2026-12-19T03:05:12.926645+00:00",
         "category": "बिजनेस"
       },
       {
@@ -442,7 +442,7 @@
         "summary": "दो हफ्तों की तेजी के बाद महंगाई, वैश्विक ब्याज दरों में सख्ती और टेक शेयरों की बिकवाली से बाजार गिरा। जानिए निफ्टी का सपोर्ट जोन और आने वाले हफ्तों की रणनीति अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/inflation-global-rate-hikes-and-tech-sell-off-weigh-on-indian-markets-experts-flag-cautious-outlook-ahead-2026-12-18",
-        "time": "2026-12-19T02:12:08.999935+00:00",
+        "time": "2026-12-19T03:05:12.926661+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +450,7 @@
         "summary": "आरबीआई गवर्नर संजय मल्होत्रा ने स्पष्ट किया है कि महंगाई के चलते फिलहाल ब्याज दरों में कटौती नहीं होगी, लेकिन नीतिगत दरों का कोई तयशुदा रास्ता भी नहीं है। एमपीसी मिनट्स की पूरी खबर अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/rate-cuts-off-the-table-for-now-but-no-preset-path-amid-uncertainty-rbi-governor-sanjay-malhotra-2026-12-18",
-        "time": "2026-12-19T02:12:08.999951+00:00",
+        "time": "2026-12-19T03:05:12.926675+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +458,7 @@
         "summary": "17 दिसंबर तक नेट डायरेक्ट टैक्स कलेक्शन 12.16% बढ़कर 19.07 लाख करोड़ रुपये पहुंच गया है, जो बजट लक्ष्य का करीब 71% है। कॉरपोरेट टैक्स, रिफंड और एसटीटी के पूरे आंकड़े अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/net-direct-tax-collection-jumps-12-16-to-rs-19-07-lakh-crore-till-dec-17-corporate-advance-tax-surges-17-2026-12-18",
-        "time": "2026-12-19T02:12:08.999969+00:00",
+        "time": "2026-12-19T03:05:12.926690+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +466,7 @@
         "summary": "सोशल मीडिया पर वायरल 10 रुपये के प्लास्टिक नोट को आरबीआई ने नकली बताया है। जानिए 2027-28 में होने वाले असली पॉलीमर नोटों के ट्रायल और पुराने नोटों से जुड़ी पूरी सच्चाई अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/rbi-busts-fake-rs-10-plastic-note-video-on-social-media-no-polymer-currency-issued-yet-2026-12-18",
-        "time": "2026-12-19T02:12:08.999986+00:00",
+        "time": "2026-12-19T03:05:12.926704+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,7 +474,7 @@
         "summary": "सर्राफा बाजार: वैश्विक ब्याज दरों की चिंता से सोना 600 और चांदी 1000 रुपये सस्ती, जानिए बाजार का क्या हाल?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/gold-silver-price-silver-price-today-sone-chandi-ka-bhav-gold-price-today-bullion-market-today-2026-12-18",
-        "time": "2026-12-19T02:12:08.999999+00:00",
+        "time": "2026-12-19T03:05:12.926715+00:00",
         "category": "बिजनेस"
       },
       {
@@ -482,7 +482,7 @@
         "summary": "टीवीएस परिवार के 1 लाख करोड़ रुपये के संपत्ति विवाद में मद्रास हाईकोर्ट ने लक्ष्मी वेणु के एचयूएफ दावे पर सवाल उठाए और बड़ी अंतरिम राहत से इनकार किया। पूरे मामले की खबर अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/tvs-family-dispute-madras-hc-questions-basis-of-lakshmi-venu-s-huf-claim-over-rs-1-lakh-crore-estate-2026-12-18",
-        "time": "2026-12-19T02:12:09.000013+00:00",
+        "time": "2026-12-19T03:05:12.926729+00:00",
         "category": "बिजनेस"
       },
       {
@@ -490,25 +490,17 @@
         "summary": "सेंसेक्स 3.30 के स्तर से 700 अंक लुढ़का और निफ्टी 250 अंक से ज्यादा फिसला। एफएमसीजी-सीमेंट में गिरावट के बीच मेटल व आईटी ने बाजार को संभाला।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/bazaar/sensex-closing-bell-share-market-closing-sensex-nifty-share-market-news-and-updates-2026-12-18",
-        "time": "2026-12-19T02:12:09.000027+00:00",
+        "time": "2026-12-19T03:05:12.926740+00:00",
         "category": "बिजनेस"
       }
     ],
     "tech": [
       {
-        "title": "iPhone 17 पर बंपर ऑफर, फ्लिपकार्ट पर 10 हजार का प्राइस कट, कैसे मिलेगा सस्ता",
-        "summary": "iPhone 17 पर बंपर ऑफर, फ्लिपकार्ट पर 10 हजार का प्राइस कट, कैसे मिलेगा सस्ता AajTak iPhone 17 Pro पर ₹17,000 की छूट! Reliance Digital पर सस्ते में खरीदने का मौका Gadgets 360 Hindi इस छुट्टियों के मौसम में खरीदने लायक 5 आ",
+        "title": "Vivo V80 FE या Samsung Galaxy A57? एक में है 7000mAh बैटरी तो दूसरे में तीन कैमरे",
+        "summary": "Vivo V80 FE या Samsung Galaxy A57? एक में है 7000mAh बैटरी तो दूसरे में तीन कैमरे AajTak Vivo V80 FE भारत में लॉन्च, 7000mAh बैटरी के साथ मिलेंगे 50MP के तीन कैमरे India TV Hindi वीवो वी80 बनाम वीवो वी80 एफई 5जी: कैमरा, ",
         "source": "AajTak",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdHZiMlRnM3R4b3JrZTZ0YWdaRXVFa3NXdGtnQ052ZHItN2Myc1Q0aXJWWFUzbE1LT0tUamFDUm1SbTJoUmVDbVNzVmVVTVlJUHo2QTViT0VpbVU4MDVjMjhYRDNBTXZ3MDVWSndwZjlNVVFpbmkyaDZkc1NWMjZGSHlmckY0TG5HMGlMUXYtUE1XRmFpTFNZNHQwN0Z2MWJVOFJaTERuTWdjMFJjbkROeDhkQTVaVDAxbzRRVEtQRdIBxAFBVV95cUxNeWRUZ3F2UWNtU1JGOEJ6RG1faGlsMFpiUkZsaHpUVFpHVTNHd1J6Z0VIUm5wbjVvamxfdXFLeFB6dENBeVVzN1M4LV9YZGNEaDFFcmhnSlkxdDNKY04tN0lTWU1rZXE2WXRuYzA0OWhSRkdOMFVvMmt5Tmw2ZHFnOUZObnJLb1pqdENfM2RaS2tSNkN3VFc3V1liZzlUVlc5cEFtSmktVUhRRldsZmp1VlpzeGFlWnFsc25sT0UtNWFhbDVL?oc=5",
-        "time": "2026-12-18T12:03:27+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "Vivo V80 FE भारत में लॉन्च, 50MP के 3 ZEISS कैमरे और 7000mAh बैटरी के साथ कीमत ₹52,999 से शुरू",
-        "summary": "Vivo V80 FE भारत में लॉन्च, 50MP के 3 ZEISS कैमरे और 7000mAh बैटरी के साथ कीमत ₹52,999 से शुरू Navbharat Live Vivo V80 FE या Samsung Galaxy A57? एक में है 7000mAh बैटरी तो दूसरे में तीन कैमरे AajTak Vivo V80 FE भारत में ",
-        "source": "Navbharat Live",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeDhUN0ptLVlQRmFOQmpyemJHZW1FVWlVb05KWDcwRFoxaW5SNkFJWDdPYU1WSFdaZGU4OVdTNVZMR0JmY2tBdWpDNmhQTmVpUFFGVUdhb0RPcGtlMGtLS3gwYnVTN0NKU3h1c3NTaThfTC00M3BNSkVvNThBOEpBRl9tNDFRZUwwcVlRcVNVcEotZkVDWWUyeHVvYkJEa1pPdi1GVnFmOGJqdkVqQ1NMTEc5SjhMbUtxbko3OGYzVdIBzAFBVV95cUxQT3I2RGJXWjhLcHlGUWlfZEoxM3k4RWhCRHR2dUxfVEVtSVZYTXN6d1o1Zkx4elZCLS1mQnVtZDROQlhmUFFEallnQXBVTVN3S3J5YTc0eHZWODNOT3YxLUxqRVN4MExuYmZRcXh3OEdKMWxvNHFZQTR3RGZ6MFZVbFprQVBGRk1oeTNKOEVGMW9oWHYtMmthUkRfTzBVWjU1cnVzWFFPZ0hZVGVmYjBRZkpReDNMYkNNdWI2U0dzcWpRMnFTZFFHdFNDeDA?oc=5",
-        "time": "2026-12-17T11:20:31+00:00",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVll0dlhkdXk1YTR0RHZBOVBHWDJuSmdFdV80SjliMURsblotZzJVZFBJVFdKZ3Z1QnZOdTRrd3ByV2x4b2M0X0xvQ1ZweVp5UDE3aUtIb0JvWmhCMzQwRXBtWE5mUG9BOVZJNHlvTnlacjc3bEJObmxVQVFLcGxvdGkxRzQwZWViYnZKOEJDX24xMUM3ZnEyaTBNbXp5djZ4d0E0MXlSdEJHWm9vcWFQczFkalhfeE9IZzd1M2kxOXRPcVczVnN6NTZjUVNWalVaLXFWZmg3S0JHM0J6N1k2d3FqR1rSAeoBQVVfeXFMTzh6UDBiTjNRM2NRNXVfQ1oxT2VBWWxNNmZZWFdoSlhjZW5JUjJGU0hvUF94bWN3TFRkLWNBb0hKZ2N5elNvSFBOcm9SNlFhMG5PbUxwYzQ3eHI0emhvZlI1WlBnZzlSRjd0b0dIQjVJdlFDVldxS1JQejc2blExMUFRRkJJeWJIQmFSTWhraExxelViRWpzNGt0bDJGNHZrelY2UC1JTFZhUGdicWxTR2JKNFJKRlJKMDRpUkN3UFZueUxkMXEwOEtpZS1tb3pGWWVRYjVycEtMTFMwVklRcUhLNTFCb2JnSFBB?oc=5",
+        "time": "2026-12-18T15:47:30+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -520,19 +512,19 @@
         "category": "टेक्नोलॉजी"
       },
       {
+        "title": "iPhone 17 पर बंपर ऑफर, फ्लिपकार्ट पर 10 हजार का प्राइस कट, कैसे मिलेगा सस्ता",
+        "summary": "iPhone 17 पर बंपर ऑफर, फ्लिपकार्ट पर 10 हजार का प्राइस कट, कैसे मिलेगा सस्ता AajTak iPhone 17 Pro पर ₹17,000 की छूट! Reliance Digital पर सस्ते में खरीदने का मौका Gadgets 360 Hindi इस छुट्टियों के मौसम में खरीदने लायक 5 आ",
+        "source": "AajTak",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdHZiMlRnM3R4b3JrZTZ0YWdaRXVFa3NXdGtnQ052ZHItN2Myc1Q0aXJWWFUzbE1LT0tUamFDUm1SbTJoUmVDbVNzVmVVTVlJUHo2QTViT0VpbVU4MDVjMjhYRDNBTXZ3MDVWSndwZjlNVVFpbmkyaDZkc1NWMjZGSHlmckY0TG5HMGlMUXYtUE1XRmFpTFNZNHQwN0Z2MWJVOFJaTERuTWdjMFJjbkROeDhkQTVaVDAxbzRRVEtQRdIBxAFBVV95cUxNeWRUZ3F2UWNtU1JGOEJ6RG1faGlsMFpiUkZsaHpUVFpHVTNHd1J6Z0VIUm5wbjVvamxfdXFLeFB6dENBeVVzN1M4LV9YZGNEaDFFcmhnSlkxdDNKY04tN0lTWU1rZXE2WXRuYzA0OWhSRkdOMFVvMmt5Tmw2ZHFnOUZObnJLb1pqdENfM2RaS2tSNkN3VFc3V1liZzlUVlc5cEFtSmktVUhRRldsZmp1VlpzeGFlWnFsc25sT0UtNWFhbDVL?oc=5",
+        "time": "2026-12-18T12:03:27+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
         "title": "जेम्स बॉन्ड वीडियो गेम '००७ फर्स्ट लाइट' के सीक्वल की पुष्टि, रॉबर्ट पैटिनसन की बॉन्ड फिल्म से होगी कहानी अलग",
         "summary": "जेम्स बॉन्ड वीडियो गेम '००७ फर्स्ट लाइट' के सीक्वल की पुष्टि, रॉबर्ट पैटिनसन की बॉन्ड फिल्म से होगी कहानी अलग Lokmat News Hindi",
         "source": "Lokmat News Hindi",
         "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcFFwdHJLamZGelVtc2tERWdndEoxQ19BYTBubkNvYndfTF9qbldlQTUxQWxGdkk4Um1XckU0TGlrVlp5WGJmeGhITk5LWlhkMTMwelBwRnctcXRjZ3hTRHBoTnB2bmNaRWVvNllEUHlhSEVTNDkwRFpvTXNkcl9UQUZIdTQzV0EwSjB0YW9aUGx0WnR3SkNHQ0QzcFl1WnRpRnRDUjluMnlhTTNNYjZwQjZnRHQzRnNRMXZXbEdnbDF3U1d1Nl83ZWZpalc0WF9oVDNFOXdNcDZ2bXJLQnQwOTlqV3JEOU9K0gHuAUFVX3lxTE5aVnUzekt4WC1iSnpTSU9sVGItYW4tVURYWWNjMnljb1dCXzRWU2hUMlZNemhxQ2Rhd1BlX0ExV0E4N05HYTJpTnZQWXRBUktfWDVmOG02c3F1Yk05TDdRSmo1UUw4SUNab0dsaW1qWUdwOXlER3VuQ0FWbjI4UTBieDNvalJSaEQwenQzS3FRM2thMGY3YjN2Ukh6RjV3S3hQLUhVU2tHYlRuTGliMmcwZ3VFMFdPLUpzMTdHRkVBQnBEZWo5TmdRek5mU3UzWlhxVjN6UktBdWtCTVBkZS1vYWJHZGNkcHNjR2V1TUE?oc=5",
         "time": "2026-12-18T17:50:00+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "OPPO Reno 17 और Reno 17c भारत में जनवरी 2027 में हो सकते हैं लॉन्च, संभावित कीमत और फीचर्स लीक",
-        "summary": "OPPO Reno 17 और Reno 17c भारत में जनवरी 2027 में हो सकते हैं लॉन्च, संभावित कीमत और फीचर्स लीक 91Mobiles 7000mAh बैटरी वाले दो नए 5G फोन लॉन्च करेगा Oppo, 50 मेगापिक्सल का सेल्फी कैमरा और 80W की फास्ट चार्जिंग Jagran Opp",
-        "source": "91Mobiles",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeUtlVHozdTZhWV9aYmpTRDBJR0lTQTZVMVpJc2Zwa29aZUJGMjhkTjBMMnV6LVBsRXRnLUdvYlF1TG9LT3htMG1jTjIyQzlraFBtN1YwX05pVUo4TGI1Y2FQaG1tTVM2WXYxT1dyelhrVUFlQm1RTHlVTHpDOGJmMHdaVkVONjRQYnNaX0N1NWtJc28xalBEbDluVkdpZ9IBowFBVV95cUxPUUlyby1hM0s5X09sSXZUNUc3MmdfNTRvaVFMdnB6U25uUWc5UThvekppUkxESDR1S2NucERxbUhiR0tFYXdHTHhKdHJ4YXZtUkVaNl9FaHpES3gtVEo1bnlpZ1k4djRJMEc3MDJMWmFQUFpOVDQ0WUR3eXh5U3A5YjFlSXUzZUZLU3AySlp5bjZaeWJBbHFmT1RueVpuRUxGSzZZ?oc=5",
-        "time": "2026-12-17T11:23:49+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -544,6 +536,14 @@
         "category": "टेक्नोलॉजी"
       },
       {
+        "title": "OPPO Reno 17 और Reno 17c भारत में जनवरी 2027 में हो सकते हैं लॉन्च, संभावित कीमत और फीचर्स लीक",
+        "summary": "OPPO Reno 17 और Reno 17c भारत में जनवरी 2027 में हो सकते हैं लॉन्च, संभावित कीमत और फीचर्स लीक 91Mobiles 7000mAh बैटरी वाले दो नए 5G फोन लॉन्च करेगा Oppo, 50 मेगापिक्सल का सेल्फी कैमरा और 80W की फास्ट चार्जिंग Jagran Opp",
+        "source": "91Mobiles",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeUtlVHozdTZhWV9aYmpTRDBJR0lTQTZVMVpJc2Zwa29aZUJGMjhkTjBMMnV6LVBsRXRnLUdvYlF1TG9LT3htMG1jTjIyQzlraFBtN1YwX05pVUo4TGI1Y2FQaG1tTVM2WXYxT1dyelhrVUFlQm1RTHlVTHpDOGJmMHdaVkVONjRQYnNaX0N1NWtJc28xalBEbDluVkdpZ9IBowFBVV95cUxPUUlyby1hM0s5X09sSXZUNUc3MmdfNTRvaVFMdnB6U25uUWc5UThvekppUkxESDR1S2NucERxbUhiR0tFYXdHTHhKdHJ4YXZtUkVaNl9FaHpES3gtVEo1bnlpZ1k4djRJMEc3MDJMWmFQUFpOVDQ0WUR3eXh5U3A5YjFlSXUzZUZLU3AySlp5bjZaeWJBbHFmT1RueVpuRUxGSzZZ?oc=5",
+        "time": "2026-12-17T11:23:49+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
         "title": "OnePlus Turbo 7 Series लॉन्च, 10,000mAh बैटरी और गेमिंग के लिए कूलिंग फैन से लैस है Pro मॉडल, जानें कीमत",
         "summary": "OnePlus Turbo 7 Series लॉन्च, 10,000mAh बैटरी और गेमिंग के लिए कूलिंग फैन से लैस है Pro मॉडल, जानें कीमत Navbharat Live OnePlus Turbo 7 लॉन्च, ब्रांड ने पहली बार दी 10,000mAh बैटरी, जानिए कीमत और स्पेसिफिकेशन्स AajTak On",
         "source": "Navbharat Live",
@@ -552,19 +552,19 @@
         "category": "टेक्नोलॉजी"
       },
       {
+        "title": "₹6,700 सस्ता मिल रहा OnePlus का 5000mAh बैटरी वाला धांसू फोन! बेस्ट स्मार्टफोन ऑफर",
+        "summary": "₹6,700 सस्ता मिल रहा OnePlus का 5000mAh बैटरी वाला धांसू फोन! बेस्ट स्मार्टफोन ऑफर Gadgets 360 Hindi नई Amazon Sale शुरू, OnePlus स्मार्टफोन पर धांसू ऑफर, कीमत 15 हजार से शुरू AajTak लूट लो ऑफर! 20 हजार रुपये की भारी छूट",
+        "source": "Gadgets 360 Hindi",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa0JjWVRHU3pfeTNkeFZ3OXYwc2FLXzl0djlyMTU1V3A3RXBVNEVoRUx0Sld0VllndVI0UFkxUWxNSzllWmZieUpMbUxnaVNRZTlpdmFhZTcxUlp5UmhuSTJ3bWhmWW5UaEhhVUlaQkhzLUxOcXR0aDZDVUttcjFzUzhYcjZpa3VZQnNtd1RiVS1fMURPQW1oX3duMW5DaW5TUVdaMWU4anJ6U09idjZYNGdMMWxyMDhrSkIwWV9qU3R2b18wekFZb0QwMWlnTV9NV3hCeEhBMlNBakpQR1RHYWNMVHM3ZXfSAe8BQVVfeXFMTVBjSFFhLXkxTHlVRFVFZm0zbDJDUTBVME5fX0IzZHF5Y29vRFRGaldYb1hxTXBKcmxaeE5xZFc2NmtadkticU9ac0V4Tnk5Znd5ZXZzOUFmUXYzSGc2bkItS2NacVgxalQwaU4xLUNJaWJMcTVUOXhyS1lKNE5oR1UyeE9mS2NfSW4zX2ZDc0d1SDJwXzRLQTJCazNQRlFvSm85elJKN3dPRnhIQjY0Y1dzV2JxenZJRm54cWo5dWE3LWRhVTNfYVpQOHpjS3NPTUhRcDYwa1lObk02N1IzTXQ3MjhUZGZvY05LSDJKUUE?oc=5",
+        "time": "2026-12-19T00:26:31+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
         "title": "iQOO 16s की कीमत लीक, 7650mAh बैटरी और 50MP जूम कैमरा मिलेगा",
         "summary": "iQOO 16s की कीमत लीक, 7650mAh बैटरी और 50MP जूम कैमरा मिलेगा AajTak दमदार स्मार्टफोन, 200MP कैमरा और 9000mAh बैटरी जैसे मिलेंगे फीचर्स Webdunia इंतजार खत्म, 7 जनवरी को लॉन्च होगा iQOO 16s, 7650mAh बैटरी वाला सबसे पतला फो",
         "source": "AajTak",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZThHSWlzUlFrSjN6M2t5Nlg5SHM3aklES2Q1LWM2NUFSTE5BOEhqVmlIVEhqUG00U0E2UmJlTWpmTldzZmpmNGQ3dXl3T25CcktNYWlDU3Y1a2NYbjYwTm56UTdSUEMtck1OazFYUG50YzdueDBWOE5VakYtLXZFWUNXdWpCeUpKaXU1N1ZiaGxiZldBT0E1aGlyb1dJWlRIT3VxQVk0SjRXT3oyYllOYXdlaEtZUU5LbUI0cGtpSmlvd1lITnFpd3M0S3h6WDRmMnlmYlJ0Z2lucEc2M2tn0gHkAUFVX3lxTE5lbmpvQi1CZUxKSkkzTFR0TWNSQUhHRy1sZlVkTHV5VGoxRFJtZDN0akY5YjZjbXFFaUQ5Qy1IWHprTHBaVklvWkFJSzF6YXNuczJsVUxVb2hOSzlWY0xXdWNob18wMUlmMUxEVVk2UXcxZTJuaGZnUC1rUE4ydVE0TkVaQ05oS0VONTlPeGNMNUZmVUI0Z0lKYnBtdjhzN2Y1SGh2cl90NkM0QV9YYkxsSlVBZGM3VG9SX2JtNUpxenRUMmJYeTEyT3BCTHNmUndYRWNVYVNHNjBhRGtMOEVKS0dWYw?oc=5",
         "time": "2026-12-18T12:31:05+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "नई Amazon Sale शुरू, OnePlus स्मार्टफोन पर धांसू ऑफर, कीमत 15 हजार से शुरू",
-        "summary": "नई Amazon Sale शुरू, OnePlus स्मार्टफोन पर धांसू ऑफर, कीमत 15 हजार से शुरू AajTak लूट लो ऑफर! 20 हजार रुपये की भारी छूट पर मिल रहा OnePlus का यह फ्लैगशिप फोन, 50MP कैमरा और धांसू बैटरी से है लैस Nai Dunia ₹21 हजार से सस्",
-        "source": "AajTak",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdVdwbEtqSkdlS0Znb3I1SEhQaTRMc3BSX0ZXZERsb1MzV004SVRHWVNKN0lrRUNGVktxSGp2Umx5Y201LVdUbVMwd0ZGNkw1UC1xRVRDclRKckozMEQwRzRKTEhGdWhfaXA1MW1sOFFIZ0VOaVp6YnFfMU44OU1ucFdLT1Bra1h4Mnp4VWVvb2ItVzNwOWFLcTA3MnJwNi1pLWdTTHVaQXh3VDJSZ0JQS0dJam1CaWtZZ19kYThpUTNJTWNiamtn0gHMAUFVX3lxTE15bmJMei1nOW1sUDBUOHhzT0dWa0xGbnkzSzgyTUQ4YldKRkZNTGowM3k1MkJ6dE13c3JvZFFfb0NNZUdUUVJ5d09GV0FyZ1ppQWJJR0hDR0pJeEdhbm8xcDlHNEpCMlFVY0dXYlU0WmRUVHFtelhOcXZZTXFYT0g2b2UtT0dkSEVfbjVVSWl6V0R6S1JqM3pHaVVPd29UOHc0ZGtRZXJHbmVYUTgxV2NXWVN4M2pSMkxjNWE2NTNKUWltVFJuRjBSVnlEUA?oc=5",
-        "time": "2026-12-18T04:35:43+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
