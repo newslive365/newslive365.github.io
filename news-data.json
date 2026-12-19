@@ -1,78 +1,46 @@
 {
-  "updated": "2026-12-20T01:47:57.234375+05:30",
+  "updated": "2026-12-20T02:25:20.675092+05:30",
   "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
+        "title": "ऑपरेशन सिंदूर: पूर्व सेना प्रमुख बोले- पीएम मोदी ने सेना को दी थी खुली छूट, पाकिस्तान को सबक सिखाने को कहा था",
+        "summary": "Op Sindoor: PM Modi gave free hand to three services to teach Pak a lesson, says former Army Chief - ऑपरेशन सिंदूर: पूर्व सेना प्रमुख बोले- पीएम मोदी ने सेना को दी थी खुली छूट, पाकिस्तान",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/national/op-sindoor-pm-modi-gave-free-hand-to-three-services-to-teach-pak-a-lesson-says-former-army-chief-2026-12-20",
+        "time": "2026-12-19T20:55:13.779190+00:00",
+        "category": "होम"
+      },
+      {
         "title": "वृंदावन में वाहनों की नो एंट्री: 23 दिसंबर से 3 जनवरी तक रोक, नए साल पर उमड़ेगी आठ लाख श्रद्धालुओं की भीड़",
-        "summary": "नए साल पर वृंदावन में उमड़ने वाली भारी भीड़ को देखते हुए, प्रशासन ने 23 दिसंबर से 3 जनवरी तक वाहनों के प्रवेश पर रोक लगा दी है।",
+        "summary": "नव वर्ष पर लाखों की संख्या में देशभर से आने वाले श्रद्धालुओं को देखते हुए जिला प्रशासन एवं पुलिस ने तैयारी शुरु कर दी",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/uttar-pradesh/mathura/vrindavan-bankebihari-temple-new-year-traffic-diversion-vehicle-ban-december-23-2026-12-19",
-        "time": "2026-12-19T20:17:48.494352+00:00",
+        "time": "2026-12-19T20:55:13.779239+00:00",
         "category": "होम"
       },
       {
         "title": "बीएसएफ ने पाकिस्तान के दावों को बताया बेबुनियाद: 17 दिसंबर की घटना पर दिया जवाब; क्या हुआ था सीमा पर?",
-        "summary": "बीएसएफ ने 17 दिसंबर की सीमा घटना पर पाकिस्तान के सभी दावों को पूरी तरह खारिज करते हुए उन्हें बेबुनियाद और झूठा करार दिया है।",
+        "summary": "बीएसएफ ने पाकिस्तान के दावों को बताया बेबुनियाद: 17 दिसंबर की घटना पर दिया जवाब; क्या हुआ था सीमा पर?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/factually-incorrect-and-devoid-of-truth-bsf-refutes-pakistan-s-version-of-events-regarding-dec-17-incident-2026-12-20",
-        "time": "2026-12-19T20:17:48.494390+00:00",
+        "time": "2026-12-19T20:55:13.779259+00:00",
         "category": "होम"
       },
       {
-        "title": "खबरों के खिलाड़ी: यूपी चुनाव से पहले संजय निषाद मैदान में डटे; विशेषज्ञों ने बताया- सपा-कांग्रेस कहां उलझे?",
-        "summary": "यूपी चुनाव से पहले संजय निषाद चुनावी मैदान में डटे हैं, जबकि विशेषज्ञों ने सपा और कांग्रेस की रणनीतिक उलझनों और दबाव की राजनीति पर चर्चा की है।",
+        "title": "यूपी: आगे बढ़ी सपा-कांग्रेस गठबंधन की बात, शीतकालीन सत्र में लग सकती है मुहर; मिलेंगे राहुल-अखिलेश",
+        "summary": "SP-Congress alliance: यूपी में सपा-कांग्रेस के बीच चल रही गठबंधन की बातों के बीच दोनों दलों के शीर्ष नेता दिल्ली में मिलने जा रहे हैं।",
         "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/khabaron-ke-khiladi-up-election-2026-sp-congress-alliance-question-sanjay-nishad-equation-expert-analyse-2026-12-19",
-        "time": "2026-12-19T20:17:48.494407+00:00",
+        "link": "https://www.amarujala.com/lucknow/up-talks-on-an-sp-congress-alliance-progress-a-formal-agreement-could-be-sealed-during-the-winter-session-of-2026-12-19",
+        "time": "2026-12-19T20:55:13.779277+00:00",
         "category": "होम"
       },
       {
-        "title": "बिग बॉस 20: फिनाले से पहले आम्रपाली दुबे ने यंग डीएसए के लिए मांगे वोट, कृष्णा अभिषेक ने किसकी तारीफ की?",
-        "summary": "'बिग बॉस 20' के ग्रैंड फिनाले से ठीक पहले, अभिनेत्री आम्रपाली दुबे ने प्रतिभागी यंग डीएसए के लिए फैंस से वोट करने की अपील की है। रविवार को होने वाले इस रोमांचक मुकाबले में टॉप 5 में से किसी एक के सिर सजेगा जीत का ताज।",
+        "title": "गुजरात: तीन आरोपियों पर आतंकी साजिश का आरोप, देशभर में युवाओं को जोड़ने की थी योजना; कौन था निशाने पर?",
+        "summary": "गुजरात: तीन आरोपियों पर आतंकी साजिश का आरोप, देशभर में युवाओं को जोड़ने की थी योजना; कौन था निशाने पर? Arrested terror accused planned to set up 'micro-units' capable of lone-wolf attacks: Gujarat ATS",
         "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/entertainment/bigg-boss-20-grand-finale-bhojpuri-actress-aamrapali-dubey-asks-for-votes-for-yung-dsa-2026-12-19",
-        "time": "2026-12-19T20:17:48.494423+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "विराट कोहली का ऐतिहासिक शतक: श्रीलंका के खिलाफ विश्व रिकॉर्ड, एक टीम के खिलाफ सर्वाधिक रन बनाने वाले तीसरे",
-        "summary": "विराट कोहली ने श्रीलंका के खिलाफ ऐतिहासिक शतक जड़कर वनडे क्रिकेट में एक टीम के खिलाफ सबसे ज्यादा रन बनाने का विश्व रिकॉर्ड अपने नाम किया है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/cricket/cricket-news/virat-kohli-historic-century-against-sri-lanka-world-record-most-odi-centuries-against-one-team-2026-12-19",
-        "time": "2026-12-19T20:17:48.494433+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "यूपी का मौसम: तीन दिन तक रहेगा कोहरे का असर, इन 11 जिलों में रेड अलर्ट; यहां के लिए शीत लहर की चेतावनी",
-        "summary": "यूपी में मौसम लगातार सर्द बना हुआ है। आने वाले तीन दिनों में मौसम लगातार ठंडा होता जाएगा। इसको लेकर चेतावनी जारी की",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/lucknow/up-fog-to-persist-across-the-state-for-three-days-red-alert-issued-for-11-districts-2026-12-19",
-        "time": "2026-12-19T20:17:48.494443+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "जयपुर होटल हत्याकांड: पुलिस का दावा- आतिफा ने नारायण को बाथटब में गिराया, ऊपर बैठ गई",
-        "summary": "जयपुर के होटल द ललित में नारायण झंवर की मौत के मामले में गिरफ्तार आतिफा उर्फ सिमरन को लेकर पुलिस ने नया खुलासा किया है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/rajasthan/jaipur/jaipur-lalit-hotel-narayan-jhanwar-murder-case-atifa-police-reveal-2026-12-19",
-        "time": "2026-12-19T20:17:48.494453+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "कौन हैं आयलेट शकेद?: गाजा को फुटबॉल मैदान बनाने की कही थी बात, अब इस्राइली रक्षा मंत्रालय में पहली महिला डीजी",
-        "summary": "Who is Ayelet Shaked From Software Engineer to Israels First Female Defense Ministry Director General इंजीनियरिंग की पढ़ाई, टेक्नोलॉजी कंपनी में नौकरी, सेना में सेवा और फिर इस्राइल की राजनीति में बड़ा मुकाम। आयलेट शकेद क",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/who-is-ayelet-shaked-from-software-engineer-to-israels-first-female-defense-ministry-director-general-2026-12-19",
-        "time": "2026-12-19T20:17:48.494461+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "एवेंजर्स के अंदाज में पीएम मोदी का संदेश: बताया- किन चुनौतियों का होने वाला है द एंड? उपलब्धियां भी गिनाईं",
-        "summary": "Avengers May Return, But What Won’t? PM Modi’s Cryptic Instagram Post Sparks Curiosity",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/pm-modi-political-endgame-amid-avengers-buzz-which-long-standing-challenges-does-he-say-are-coming-to-an-end-2026-12-19",
-        "time": "2026-12-19T20:17:48.494470+00:00",
+        "link": "https://www.amarujala.com/india-news/arrested-terror-accused-planned-to-set-up-micro-units-capable-of-lone-wolf-attacks-gujarat-ats-2026-12-19",
+        "time": "2026-12-19T20:55:13.779292+00:00",
         "category": "होम"
       },
       {
@@ -80,7 +48,39 @@
         "summary": "Nearly 1 in 8 Vehicles Registered in Delhi in 2026 Is Electric: 1.08 Lakh Pure EVs Sold, Check Subsidies & Policy Rules दिल्ली में 2026 में रजिस्टर्ड हर 8 में से करीब 1 वाहन इलेक्ट्रिक: 1.08 लाख के पार पहुंची बिक्री, जान",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/automobiles/nearly-1-in-8-vehicles-registered-in-delhi-in-2026-is-electric-1-08-lakh-pure-evs-sold-check-subsidies-2026-12-19",
-        "time": "2026-12-19T20:17:48.494481+00:00",
+        "time": "2026-12-19T20:55:13.779310+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "विराट कोहली ने क्यों धीमी की बल्लेबाजी की रफ्तार?: किंग ने बताई रणनीति, शुभमन गिल के प्रदर्शन पर भी बोले",
+        "summary": "IND vs SL: Virat Kohli opens up about his batting approach says he does not want to play in one mode विराट कोहली ने बताया क्यों धीमी की बल्लेबाजी की रफ्तार?: किंग ने बताई रणनीति, शुभमन गिल के प्रदर्शन पर भी बोले",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/cricket/cricket-news/ind-vs-sl-virat-kohli-opens-up-about-his-batting-approach-says-he-does-not-want-to-play-in-one-mode-2026-12-19",
+        "time": "2026-12-19T20:55:13.779325+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "खबरों के खिलाड़ी: यूपी चुनाव से पहले संजय निषाद मैदान में डटे; विशेषज्ञों ने बताया- सपा-कांग्रेस कहां उलझे?",
+        "summary": "वरिष्ठ पत्रकार सुनील शुक्ल, राकेश शुक्ल और विनोद अग्निहोत्री ने यूपी की मौजूदा राजनीति, सहयोगी दलों की दबाव की राजनीति और हालिया विवादों पर गहराई से चर्चा की।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/khabaron-ke-khiladi-up-election-2026-sp-congress-alliance-question-sanjay-nishad-equation-expert-analyse-2026-12-19",
+        "time": "2026-12-19T20:55:13.779341+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "बिग बॉस 20: फिनाले से पहले आम्रपाली दुबे ने यंग डीएसए के लिए मांगे वोट, कृष्णा अभिषेक ने किसकी तारीफ की?",
+        "summary": "रियलिटी शो 'बिग बॉस 20' का कल रविवार 20 दिसंबर को फिनाले है। टॉप 5 में पहुंचे प्रतिभागियों में से किसी एक का विनर के रूप में एलान होगा। वोटिंग लाइन कल सुबह दस बजे तक खुली हैं। ऐसे में आम्रपाली ने यंग को सपोर्ट किया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/bigg-boss-20-grand-finale-bhojpuri-actress-aamrapali-dubey-asks-for-votes-for-yung-dsa-2026-12-19",
+        "time": "2026-12-19T20:55:13.779362+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "विराट कोहली का ऐतिहासिक शतक: श्रीलंका के खिलाफ विश्व रिकॉर्ड, एक टीम के खिलाफ सर्वाधिक रन बनाने वाले तीसरे",
+        "summary": "Virat kohli historic century against sri lanka world record most odi centuries against one team विराट कोहली का ऐतिहासिक शतक: श्रीलंका के खिलाफ विश्व रिकॉर्ड, एक टीम के खिलाफ सर्वाधिक रन बनाने वाले तीसरे",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/cricket/cricket-news/virat-kohli-historic-century-against-sri-lanka-world-record-most-odi-centuries-against-one-team-2026-12-19",
+        "time": "2026-12-19T20:55:13.779375+00:00",
         "category": "होम"
       }
     ],
@@ -90,23 +90,23 @@
         "summary": "कर्नाटक: 'थाने और पुलिसकर्मियों की तस्वीर लेने पर रोक नहीं', हाईकोर्ट की अहम टिप्पणी; क्या-क्या कहा?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/citizens-can-photograph-police-stations-officers-who-misbehave-karnataka-hc-2026-12-20",
-        "time": "2026-12-19T20:17:48.939737+00:00",
+        "time": "2026-12-19T20:55:14.191679+00:00",
         "category": "देश"
       },
       {
         "title": "अपराध: पुणे में ₹40 हजार की रिश्वत लेते तीन सरकारी कर्मचारी गिरफ्तार, घरों से मिले ₹6.69 करोड़ के नकदी-जेवर",
-        "summary": "पुणे में 40 हजार रुपये की रिश्वत लेते गिरफ्तार तीन सरकारी कर्मचारियों के ठिकानों पर एसीबी ने छापेमारी की। इस दौरान उनके घरों से 6.69 करोड़ रुपये की नकदी और जेवर बरामद किए गए हैं।",
+        "summary": "3 govt employees arrested in Pune while accepting a bribe of ₹40000; cash-jewellery worth ₹6.69cr recovered - अपराध: पुणे में ₹40 हजार की रिश्वत लेते तीन सरकारी कर्मचारी गिरफ्तार, घरों से मिले ₹6.69 करोड़ के नकदी-जेवर",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/3-govt-employees-arrested-in-pune-while-accepting-a-bribe-of-40000-cash-jewellery-worth-6-69cr-recovered-2026-12-20",
-        "time": "2026-12-19T20:17:48.939770+00:00",
+        "time": "2026-12-19T20:55:14.191721+00:00",
         "category": "देश"
       },
       {
         "title": "बीएसएफ ने पाकिस्तान के दावों को बताया बेबुनियाद: 17 दिसंबर की घटना पर दिया जवाब; क्या हुआ था सीमा पर?",
-        "summary": "बीएसएफ ने 17 दिसंबर की सीमा घटना पर पाकिस्तान के सभी दावों को पूरी तरह से बेबुनियाद और झूठा करार दिया है।",
+        "summary": "बीएसएफ ने पाकिस्तान के दावों को बताया बेबुनियाद: 17 दिसंबर की घटना पर दिया जवाब; क्या हुआ था सीमा पर?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/factually-incorrect-and-devoid-of-truth-bsf-refutes-pakistan-s-version-of-events-regarding-dec-17-incident-2026-12-20",
-        "time": "2026-12-19T20:17:48.939781+00:00",
+        "time": "2026-12-19T20:55:14.191738+00:00",
         "category": "देश"
       },
       {
@@ -114,7 +114,7 @@
         "summary": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-20",
-        "time": "2026-12-19T20:17:48.939793+00:00",
+        "time": "2026-12-19T20:55:14.191757+00:00",
         "category": "देश"
       },
       {
@@ -122,7 +122,7 @@
         "summary": "गुजरात: तीन आरोपियों पर आतंकी साजिश का आरोप, देशभर में युवाओं को जोड़ने की थी योजना; कौन था निशाने पर? Arrested terror accused planned to set up 'micro-units' capable of lone-wolf attacks: Gujarat ATS",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/arrested-terror-accused-planned-to-set-up-micro-units-capable-of-lone-wolf-attacks-gujarat-ats-2026-12-19",
-        "time": "2026-12-19T20:17:48.939801+00:00",
+        "time": "2026-12-19T20:55:14.191799+00:00",
         "category": "देश"
       },
       {
@@ -130,7 +130,7 @@
         "summary": "Bank of Maharashtra’s banking system hacked: ₹88 crore siphoned off from CM Gram Sadak Yojana accounts, BCCI - बैंक ऑफ महाराष्ट्र की बैंकिंग प्रणाली हैक: सीएम ग्राम सड़क योजना के खाते से निकाले 88 करोड़, और कौन प्रभावित?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/bank-of-maharashtra-s-banking-system-hacked-88-crore-siphoned-off-from-cm-gram-sadak-yojana-accounts-bcci-2026-12-19",
-        "time": "2026-12-19T20:17:48.939813+00:00",
+        "time": "2026-12-19T20:55:14.191836+00:00",
         "category": "देश"
       },
       {
@@ -138,7 +138,7 @@
         "summary": "आप के राष्ट्रीय मीडिया प्रभारी अनुराग ढांडा ने चंडीगढ़ प्रेस कॉन्फ्रेंस में कहा कि पंजाब चुनाव के बाद भाजपा नायब सिंह सैनी को मुख्यमंत्री पद से हटा सकती है। उन्होंने हरियाणा की कानून-व्यवस्था और 24 घंटे जलापूर्ति योजना प",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/naib-saini-may-have-to-quit-as-cm-after-punjab-polls-claims-aap-s-anurag-dhanda-2026-12-19",
-        "time": "2026-12-19T20:17:48.939825+00:00",
+        "time": "2026-12-19T20:55:14.191857+00:00",
         "category": "देश"
       },
       {
@@ -146,7 +146,7 @@
         "summary": "Pramod Sawant Hits Back at Rahul Gandhi Over His Goa Remarks, Says He Must First Answer for Congress-Ruled States",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/pramod-sawant-hits-back-at-rahul-gandhi-over-his-goa-remarks-says-he-must-first-answer-for-congress-ruled-sta-2026-12-19",
-        "time": "2026-12-19T20:17:48.939833+00:00",
+        "time": "2026-12-19T20:55:14.191871+00:00",
         "category": "देश"
       },
       {
@@ -154,7 +154,7 @@
         "summary": "Manoj Jarange Patil Begins Indefinite Hunger Strike in Beed Over Maratha Reservation Demands मराठा आरक्षण पर महाराष्ट्र में फिर आंदोलन शुरू हो गया है। तीन महीने के इंतजार के बाद मनोज जरांगे पाटिल ने बीड़ में अनिश्चितकाली",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/manoj-jarange-patil-begins-indefinite-hunger-strike-in-beed-over-maratha-reservation-demands-2026-12-19",
-        "time": "2026-12-19T20:17:48.939843+00:00",
+        "time": "2026-12-19T20:55:14.191889+00:00",
         "category": "देश"
       },
       {
@@ -162,25 +162,33 @@
         "summary": "Savarkar books hindutva mohan bhagwat vishwaguru 2057 सावरकर के विचार आने वाली पीढ़ियों के लिए हिंदुत्व को समझने का आधार बनेंगे। आरएसएस प्रमुख मोहन भागवत ने कहा कि भविष्य के विद्वान उनकी किताबों का अध्ययन करेंगे। साथ ही ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/savarkar-books-hindutva-mohan-bhagwat-vishwaguru-2057-2026-12-19",
-        "time": "2026-12-19T20:17:48.939853+00:00",
+        "time": "2026-12-19T20:55:14.191905+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
+        "title": "अमेरिका की बड़ी कार्रवाई: 51 कंपनियां प्रतिबंध सूची में, एनवीडिया से क्या है इनका कनेक्शन; किन देशों पर असर?",
+        "summary": "अमेरिका की बड़ी कार्रवाई: 51 कंपनियां प्रतिबंध सूची में, एनवीडिया से क्या है इनका कनेक्शन; किन देशों पर असर? US blacklists 51 entities related to AI chips, cloud computing",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/us-blacklists-51-entities-related-to-ai-chips-cloud-computing-2026-12-20",
+        "time": "2026-12-19T20:55:14.592402+00:00",
+        "category": "दुनिया"
+      },
+      {
         "title": "होर्मुज में तनाव: दो तेल टैंकरों में धमाके के बाद लगी आग, ईरान ने क्यों दी कड़ी चेतावनी; जहाजों को खाली कराया",
         "summary": "Hormuz Fires break out following explosions on two oil tankers Iran issues warning vessels evacuated",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/hormuz-fires-break-out-following-explosions-on-two-oil-tankers-iran-issues-warning-vessels-evacuated-2026-12-19",
-        "time": "2026-12-19T20:17:49.331139+00:00",
+        "time": "2026-12-19T20:55:14.592436+00:00",
         "category": "दुनिया"
       },
       {
         "title": "कौन हैं आयलेट शकेद?: गाजा को फुटबॉल मैदान बनाने की कही थी बात, अब इस्राइली रक्षा मंत्रालय में पहली महिला डीजी",
-        "summary": "इंजीनियरिंग से राजनीति तक का सफर तय करने वाली आयलेट शकेद इस्राइल के रक्षा मंत्रालय की पहली महिला महानिदेशक बन गई हैं। अपने बयानों को लेकर चर्चा में रहने वाली शकेद ने कभी गाजा को फुटबॉल मैदान बनाने की बात कही थी।",
+        "summary": "Who is Ayelet Shaked From Software Engineer to Israels First Female Defense Ministry Director General इंजीनियरिंग की पढ़ाई, टेक्नोलॉजी कंपनी में नौकरी, सेना में सेवा और फिर इस्राइल की राजनीति में बड़ा मुकाम। आयलेट शकेद क",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/who-is-ayelet-shaked-from-software-engineer-to-israels-first-female-defense-ministry-director-general-2026-12-19",
-        "time": "2026-12-19T20:17:49.331167+00:00",
+        "time": "2026-12-19T20:55:14.592452+00:00",
         "category": "दुनिया"
       },
       {
@@ -188,7 +196,7 @@
         "summary": "indian seafarers safe after drone attack on black sea tanker काला सागर में ड्रोन हमले के बाद एक तेल टैंकर पर सवार दो भारतीय नाविकों की सुरक्षा को लेकर चिंता पैदा हो गई थी। हालांकि, दोनों सुरक्षित हैं। भारतीय दूतावास उनकी",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/indian-seafarers-safe-after-drone-attack-on-black-sea-tanker-2026-12-19",
-        "time": "2026-12-19T20:17:49.331180+00:00",
+        "time": "2026-12-19T20:55:14.592469+00:00",
         "category": "दुनिया"
       },
       {
@@ -196,7 +204,7 @@
         "summary": "Ukraine kyiv car bombing 66 year old suspect charged russian intelligence कीव में कार बम धमाके ने यूक्रेन की सुरक्षा व्यवस्था के सामने नई चुनौती खड़ी कर दी है। चार लोगों की जान गई, जिनमें तीन सैन्यकर्मी थे। अब यूक्रेन की",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/ukraine-kyiv-car-bombing-66-year-old-suspect-charged-russian-intelligence-2026-12-19",
-        "time": "2026-12-19T20:17:49.331191+00:00",
+        "time": "2026-12-19T20:55:14.592487+00:00",
         "category": "दुनिया"
       },
       {
@@ -204,7 +212,7 @@
         "summary": "शेख हसीना के गृह जिले गोपालगंज के मुकसुदपुर में राजनीतिक बंद के दौरान प्रदर्शनकारियों और सुरक्षाबलों में टकराव हुआ। पुलिस कार्रवाई के बाद हिंसा में दो लोगों की जान गई, जबकि 32 घायलों को विभिन्न अस्पतालों में भेजा गया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/two-killed-32-injured-in-violent-clash-in-gopalganj-ahead-of-sheikh-hasina-s-return-2026-12-19",
-        "time": "2026-12-19T20:17:49.331205+00:00",
+        "time": "2026-12-19T20:55:14.592509+00:00",
         "category": "दुनिया"
       },
       {
@@ -212,7 +220,7 @@
         "summary": "Obtaining US citizenship not easy now require information about relatives change significant for Indians",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/obtaining-us-citizenship-not-easy-now-require-information-about-relatives-change-significant-for-indians-2026-12-19",
-        "time": "2026-12-19T20:17:49.331216+00:00",
+        "time": "2026-12-19T20:55:14.592527+00:00",
         "category": "दुनिया"
       },
       {
@@ -220,7 +228,7 @@
         "summary": "Alice accused of attempting to honey-trap Jensen Huang Nvidia in Shanghai Reports she barred leaving country",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/alice-accused-of-attempting-to-honey-trap-jensen-huang-nvidia-in-shanghai-reports-she-barred-leaving-country-2026-12-19",
-        "time": "2026-12-19T20:17:49.331228+00:00",
+        "time": "2026-12-19T20:55:14.592544+00:00",
         "category": "दुनिया"
       },
       {
@@ -228,7 +236,7 @@
         "summary": "AI succeeding in concealing own thinking Second engineer resigns from Google within month what concerns raise",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/ai-succeeding-in-concealing-own-thinking-second-engineer-resigns-from-google-within-month-what-concerns-raise-2026-12-19",
-        "time": "2026-12-19T20:17:49.331238+00:00",
+        "time": "2026-12-19T20:55:14.592561+00:00",
         "category": "दुनिया"
       },
       {
@@ -236,15 +244,7 @@
         "summary": "ईरान के तेल व्यापार पर शिकंजा कसते हुए अमेरिका ने भारत समेत कई देशों की शिपिंग फर्मों पर प्रतिबंध लगा दिए हैं। इन फर्मों पर आरोप है कि उन्होंने ईरान के तेल उत्पादों के आयात-निर्यात में मदद की कोशिश की।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/usa-sanctions-firms-of-india-china-pakistan-for-iran-oil-trade-2026-12-19",
-        "time": "2026-12-19T20:17:49.331246+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
-        "summary": "'War objective to dismantle Hamas, Islamic Jihad not yet achieved': Israeli PM Eisenkot; IDF struck suspects - इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/war-objective-to-dismantle-hamas-islamic-jihad-not-yet-achieved-israeli-pm-eisenkot-idf-struck-suspects-2026-12-19",
-        "time": "2026-12-19T20:17:49.331258+00:00",
+        "time": "2026-12-19T20:55:14.592574+00:00",
         "category": "दुनिया"
       }
     ],
@@ -254,15 +254,15 @@
         "summary": "Brazil Football Confederation, CBF, AIFF, FIFA, India vs Brazil, India Football, Friendly Match, Payment Dispute, Uruguay Football, Salt Lake Stadium, Praful Patel, Kalyan Chaubey, Indian Football भारत के खिलाफ मैत्री मै",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/brazil-to-approach-fifa-over-unpaid-friendly-match-dues-accuses-aiff-of-withholding-payment-2026-12-19",
-        "time": "2026-12-19T20:17:49.755680+00:00",
+        "time": "2026-12-19T20:55:15.005051+00:00",
         "category": "खेल"
       },
       {
         "title": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-        "summary": "सिंचाई विभाग स्पोर्ट्स क्लब झांसी द्वारा आज से आठ टीमों के बीच क्रिकेट प्रतियोगिता का शुभारंभ हो रहा है, जो 26 दिसंबर तक चलेगी।",
+        "summary": "अमर उजाला ब्यूरो झांसी। खेल प्रतिभाओं को मंच देने और विभागीय कर्मचारियों में खेल भावना को बढ़ावा देने के उद्देश्य से सिंचाई विभाग स्पोर्ट्स क्लब झांसी की ओर से 19 से 26 दिसंबर तक",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/video/sports/video-the-excitement-of-cricket-begins-today-among-eight-teams-2026-12-18",
-        "time": "2026-12-19T20:17:49.755707+00:00",
+        "time": "2026-12-19T20:55:15.005081+00:00",
         "category": "खेल"
       },
       {
@@ -270,7 +270,7 @@
         "summary": "Mahesh Bhupathi reveals how romance with Lara Dutta began during first divorce कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले Read latest hindi news (ताजा हि",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/sports/mahesh-bhupathi-reveals-how-romance-with-lara-dutta-began-during-first-divorce-2026-12-18",
-        "time": "2026-12-19T20:17:49.755718+00:00",
+        "time": "2026-12-19T20:55:15.005098+00:00",
         "category": "खेल"
       },
       {
@@ -278,7 +278,7 @@
         "summary": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं। उन्होंने हंगरी की शतरंज खिलाड़ी कॉराचोन्यी कॉतॉ के साथ तस्वीरें साझा कर 'तूफान के बीच",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/sports/who-is-kata-karacsonyi-hungarian-chess-star-seen-with-d-gukesh-in-viral-instagram-post-dating-rumors-2026-12-18",
-        "time": "2026-12-19T20:17:49.755728+00:00",
+        "time": "2026-12-19T20:55:15.005113+00:00",
         "category": "खेल"
       },
       {
@@ -286,7 +286,7 @@
         "summary": "Bengaluru FC Fight Back from Two Goals Down to Hold East Bengal FC to a 3-3 Draw in ISL आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/bengaluru-fc-fight-back-from-two-goals-down-to-hold-east-bengal-fc-to-a-3-3-draw-in-isl-2026-12-17",
-        "time": "2026-12-19T20:17:49.755737+00:00",
+        "time": "2026-12-19T20:55:15.005128+00:00",
         "category": "खेल"
       },
       {
@@ -294,7 +294,7 @@
         "summary": "Delhi Court Acquits Three Former CWG Officials in 2010 Corruption Case कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/delhi-court-acquits-three-former-cwg-officials-in-2010-corruption-case-2026-12-17",
-        "time": "2026-12-19T20:17:49.755746+00:00",
+        "time": "2026-12-19T20:55:15.005141+00:00",
         "category": "खेल"
       },
       {
@@ -302,7 +302,7 @@
         "summary": "Indian men Squash team, World Squash Team Championship भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया। र",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/indian-men-team-storm-into-world-squash-team-championship-semi-final-match-highlights-and-analysis-2026-12-17",
-        "time": "2026-12-19T20:17:49.755758+00:00",
+        "time": "2026-12-19T20:55:15.005161+00:00",
         "category": "खेल"
       },
       {
@@ -310,7 +310,7 @@
         "summary": "Bengaluru Open 2027, Davis Cup, Dakshineswar Suresh डेविस कप अभियान में अपने प्रदर्शन से सुर्खियां बटोरने वाले दक्षिणेश्वर सुरेश को बंगलूरू ओपन के लिए वाइल्डकार्ड प्रवेश मिला है। बंगलूरू ओपन का आयोजन 4 से 9 जनवरी तक होगा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/tennis/bengaluru-open-2027-davis-cup-star-dakshineswar-suresh-receives-a-wildcard-entry-know-tournament-details-2026-12-17",
-        "time": "2026-12-19T20:17:49.755768+00:00",
+        "time": "2026-12-19T20:55:15.005178+00:00",
         "category": "खेल"
       },
       {
@@ -318,15 +318,15 @@
         "summary": "Amar Ujala Haryana Samwad 2026 sujeet kalkal, kuldeep singh know what they says अमर उजाला संवाद: आखिरी समय में सुजीत ने एशियाड में कैसे पलटी बाजी? कोच कुलदीप ने बताया लेग अटैक में क्या खास",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/amar-ujala-haryana-samwad-2026-sujeet-kalkal-kuldeep-singh-know-what-they-says-2026-12-17",
-        "time": "2026-12-19T20:17:49.755776+00:00",
+        "time": "2026-12-19T20:55:15.005191+00:00",
         "category": "खेल"
       },
       {
         "title": "अमर उजाला संवाद: विश्व की नंबर-1 मुक्केबाज बनने के बावजूद मैरी कॉम को किस चीज की खलती है कमी? खुद किया खुलासा",
-        "summary": "'अमर उजाला संवाद' में मुक्केबाज मैरी कॉम ने खुलासा किया कि विश्व की नंबर-1 बॉक्सर बनने के बावजूद उन्हें ओलंपिक में स्वर्ण पदक न जीत पाने की कसक हमेशा खलती है।",
+        "summary": "Amar Ujala Haryana Samwad 2026 Mary Kom talks about not winning olympic gold अमर उजाला संवाद: विश्व की नंबर-1 मुक्केबाज बनने के बावजूद मैरी कॉम को किस चीज की खलती है कमी? खुद किया खुलासा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/amar-ujala-haryana-samwad-2026-mary-kom-talks-about-not-winning-olympic-gold-2026-12-17",
-        "time": "2026-12-19T20:17:49.755784+00:00",
+        "time": "2026-12-19T20:55:15.005204+00:00",
         "category": "खेल"
       }
     ],
@@ -336,7 +336,7 @@
         "summary": "रियलिटी शो 'बिग बॉस 20' का कल रविवार 20 दिसंबर को फिनाले है। टॉप 5 में पहुंचे प्रतिभागियों में से किसी एक का विनर के रूप में एलान होगा। वोटिंग लाइन कल सुबह दस बजे तक खुली हैं। ऐसे में आम्रपाली ने यंग को सपोर्ट किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bigg-boss-20-grand-finale-bhojpuri-actress-aamrapali-dubey-asks-for-votes-for-yung-dsa-2026-12-19",
-        "time": "2026-12-19T20:17:50.121340+00:00",
+        "time": "2026-12-19T20:55:15.419351+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,7 +344,7 @@
         "summary": "अभिनेत्री सामंथा रुथ प्रभु की मदरहुड जर्नी को एक महीना पूरा हो गया है। उन्होंने 19 नवंबर 2026 को बेटे देव को जन्म दिया। आज शनिवार को एक पोस्ट के जरिए सामंथा ने उन सभी का शुक्रिया अदा किया है, जो उनका सपोर्ट सिस्टम बने।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/samantha-ruth-marked-one-month-of-motherhood-thanks-people-who-supported-her-through-pregnancy-and-childbirth-2026-12-19",
-        "time": "2026-12-19T20:17:50.121373+00:00",
+        "time": "2026-12-19T20:55:15.419391+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -352,7 +352,7 @@
         "summary": "Avengers Doomsday VS Dune 3 Box Office: हॉलीवुड की दो फिल्में इन दिनों भारतीय सिनेमाघरों में लगी हैं। 'एवेंजर्स डूम्सडे' ने शानदार ओपनिंग ली। यह भारत में अच्छा कलेक्शन जुटा रही है। वहीं, साइंस फिक्शन फिल्म 'ड्यून 3' का क",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/avengers-doomsday-vs-dune-part-three-box-office-collection-and-latest-earning-on-saturday-2026-12-19",
-        "time": "2026-12-19T20:17:50.121388+00:00",
+        "time": "2026-12-19T20:55:15.419416+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +360,7 @@
         "summary": "Balaji Telefilms Office Firing Case: एकता कपूर के ऑफिस के बाहर हुई गोलीबारी घटना के आरोपियों की शनिवार को कोर्ट में पेशी हुई। दोनों आरोपियों को 24 दिसंबर तक पुलिस कस्टडी में भेजा गया है। पूछताछ और मुखबिर नेटवर्क से मिले ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/ektaa-kapoor-office-firing-case-two-accused-remanded-to-police-custody-till-december-24-2026-12-19",
-        "time": "2026-12-19T20:17:50.121400+00:00",
+        "time": "2026-12-19T20:55:15.419434+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,7 +368,7 @@
         "summary": "'दिलवाले दुल्हनिया ले जाएंगे' शाहरुख खान की चर्चित फिल्मों में शामिल है। इसमें उन्होंने राज का रोल निभाया। हाल ही में नन्हे अबराम ने पापा के इस किरदार को स्टेज पर रिक्रिएट करके सभी का दिल जीत लिया। अबराम ने अपने स्कूल के",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/little-abram-khan-recreated-his-father-srk-character-raj-from-ddlj-at-dais-annual-day-function-video-viral-2026-12-19",
-        "time": "2026-12-19T20:17:50.121411+00:00",
+        "time": "2026-12-19T20:55:15.419452+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -376,7 +376,7 @@
         "summary": "‘बिग बॉस 20’ के विजेता की घोषणा 20 दिसंबर 2026 को हो जाएगी। इसके साथ ही कई हफ्तों लंबा सफर भी यहीं थम जाएगा। प्रतियोगी काजी तौकीर की पत्नी हिफ्सा ने सोशल मीडिया पर वीडियो शेयर कर अपनी भावनाएं शेयर कीं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/television/qazi-touqeer-wife-dr-hifsa-posted-emotional-video-asking-votes-for-biggboss-20-2026-12-19",
-        "time": "2026-12-19T20:17:50.121423+00:00",
+        "time": "2026-12-19T20:55:15.419471+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -384,7 +384,7 @@
         "summary": "अमिताभ बच्चन की नातिन नव्या नवेली नंदा ने पोस्ट ग्रेजुएशन पूरा कर लिया है। उन्होंने देश के प्रतिष्ठित मैनेजमेंट संस्थान आईआईएम अहमदाबाद दो साल का मैनेजमेंट प्रोग्राम पूरा किया है। नव्या ने अपने दीक्षांत समारोह की कुछ तस्",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/amitabh-bachchan-granddaughter-navya-naveli-nanda-completes-bpgp-iim-ahmedabad-shares-photos-from-convocation-2026-12-19",
-        "time": "2026-12-19T20:17:50.121433+00:00",
+        "time": "2026-12-19T20:55:15.419487+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -392,7 +392,7 @@
         "summary": "दीपिका पादुकोण कुछ महीनों पहले ही दूसरी बार मां बनी हैं। मगर अब उन्होंने दोबारा सेट पर वापस आने का मन बना लिया है। करीबी सूत्रों की माने तो एक्ट्रेस 2027 के शुरुआती महीने में शूटिंग शुरू कर सकती हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/deepika-padukone-is-reportedly-set-to-resume-work-in-january-2027-with-allu-arjun-raaka-2026-12-19",
-        "time": "2026-12-19T20:17:50.121445+00:00",
+        "time": "2026-12-19T20:55:15.419507+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -400,7 +400,7 @@
         "summary": "एक तरफ फिल्म इंडस्ट्री में आठ घंटे वर्किंग शिफ्ट की बहस चल रही है। इस बीच अभिनेता ऋतिक रोशन ने एक मजेदार पोस्ट साझा किया है, इसमें भी आठ घंटे शिफ्ट का जिक्र है। हालांकि, बॉलीवुड के 'ग्रीक गॉड' ने यह किस संदर्भ में लिखा ह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/hrithik-roshan-hilarious-post-on-eight-hour-shift-amid-work-hours-debate-in-bollywood-industry-2026-12-19",
-        "time": "2026-12-19T20:17:50.121458+00:00",
+        "time": "2026-12-19T20:55:15.419528+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -408,7 +408,7 @@
         "summary": "'मुन्ना भाई एमबीबीएस' को दर्शकों ने बेहद प्यार दिया था। फिल्म के दो दशक से ज्यादा पूरे करने पर फिल्म के अभिनेता बोमन ईरानी ने सोशल मीडिया पर पोस्ट किया। इतना ही नहीं उन्होंने अपने किरदार डॉ. जे.सी. अस्थाना के बारे में भी",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/boman-irani-marked-23-years-of-munna-bhai-m-b-b-s-by-sharing-social-media-post-2026-12-19",
-        "time": "2026-12-19T20:17:50.121471+00:00",
+        "time": "2026-12-19T20:55:15.419548+00:00",
         "category": "मनोरंजन"
       }
     ],
@@ -418,7 +418,7 @@
         "summary": "ऊंची जीडीपी ग्रोथ और कॉर्पोरेट कमाई से भारतीय शेयर बाजार में विदेशी निवेशकों (FPI) की जोरदार वापसी हुई है। जानिए नवंबर के रिकॉर्ड निवेश, दिसंबर के ताजा आंकड़ों और 'AI ट्रेड' की सुस्ती का पूरा असर। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/foreign-investors-flock-back-to-india-on-strong-gdp-and-earnings-cooling-global-ai-trade-boosts-inflows-2026-12-19",
-        "time": "2026-12-19T20:17:50.457890+00:00",
+        "time": "2026-12-19T20:55:15.832602+00:00",
         "category": "बिजनेस"
       },
       {
@@ -426,7 +426,7 @@
         "summary": "मुंबई में आयोजित वर्ल्ड हिंदू एक्सपो 2026 में 100 से 200 करोड़ रुपये के कारोबार का अनुमान है। जानिए स्टार्टअप्स के 'लॉन्चपैड', महिलाओं की 20% से अधिक भागीदारी और आगे की योजनाओं के बारे में। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/world-hindu-expo-2026-in-mumbai-eyes-100-200-crore-business-women-led-organisations-account-for-over-20-2026-12-19",
-        "time": "2026-12-19T20:17:50.457921+00:00",
+        "time": "2026-12-19T20:55:15.832641+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,7 +434,7 @@
         "summary": "होर्मुज जलडमरूमध्य के संकट में भारत ने बिना किल्लत के तेल और रसोई गैस की सप्लाई कैसे जारी रखी, लेकिन क्यों चुकाने पड़े 41 अरब डॉलर अतिरिक्त? जानिए सरकार की रणनीति, आर्थिक असर और आगे की तैयारी। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/how-india-dodged-fuel-shortages-during-the-strait-of-hormuz-crisis-yet-paid-a-41-billion-price-2026-12-19",
-        "time": "2026-12-19T20:17:50.457934+00:00",
+        "time": "2026-12-19T20:55:15.832665+00:00",
         "category": "बिजनेस"
       },
       {
@@ -442,7 +442,7 @@
         "summary": "महाराष्ट्र: 'अगली पीढ़ी के लिए छोड़नी होगी मजबूत विरासत', एनएसई प्रमुख ने बताया- निवेश करना कितना महत्वपूर्ण Maharashtra: NSE chief Must leave a strong legacy for the next generation",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/maharashtra-nse-chief-must-leave-a-strong-legacy-for-the-next-generation-2026-12-19",
-        "time": "2026-12-19T20:17:50.457947+00:00",
+        "time": "2026-12-19T20:55:15.832683+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +450,7 @@
         "summary": "पतंजलि फूड्स ने शेयर की कीमत में गिरावट के बाद 965 करोड़ रुपये के बायबैक की शर्तों पर रोक लगा दी है। जानिए क्यों बदला फैसला, क्या कहते हैं कंपनी के वित्तीय नतीजे और निवेशकों के लिए आगे क्या है। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/patanjali-foods-puts-rs-965-crore-share-buyback-on-hold-amid-stock-decline-to-revisit-terms-2026-12-19",
-        "time": "2026-12-19T20:17:50.457960+00:00",
+        "time": "2026-12-19T20:55:15.832702+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +458,7 @@
         "summary": "Gold loans cross ₹9.69 lakh crore mark: Falling prices fuels crisis, banks and NBFCs growing concerned - ₹9.69 लाख करोड़ के पार पहुंचा गोल्ड लोन: घटती कीमतें बढ़ा रहीं संकट, बैंकों और एनबीएफसी की क्यों बढ़ी चिंता?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/gold-loans-cross-9-69-lakh-crore-mark-falling-prices-fuels-crisis-banks-and-nbfcs-growing-concerned-2026-12-19",
-        "time": "2026-12-19T20:17:50.457972+00:00",
+        "time": "2026-12-19T20:55:15.832720+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +466,7 @@
         "summary": "एक्सप्लेनर: आरबीआई मिनट्स की चेतावनी, रोजमर्रा के हर खर्च में घुल रही महंगाई, समझिए पूरा गणित Explainer RBI Minutes Warn How Inflation Is Affecting Everyday Expenses Understand the Full Impact",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/bonus/explainer-rbi-minutes-warn-how-inflation-is-affecting-everyday-expenses-understand-the-full-impact-2026-12-19",
-        "time": "2026-12-19T20:17:50.457980+00:00",
+        "time": "2026-12-19T20:55:15.832732+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,7 +474,7 @@
         "summary": "एयरपोर्ट पर पांच फीसदी स्लॉट नई एयरलाइंस के लिए: 13 साल बाद केंद्र का प्रस्ताव, इंडिगो-एअर इंडिया पर क्या असर? five percent airport slots reserved for new airlines at capacity constrained airports after 13 years",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/five-percent-airport-slots-reserved-for-new-airlines-at-capacity-constrained-airports-after-13-years-2026-12-19",
-        "time": "2026-12-19T20:17:50.457989+00:00",
+        "time": "2026-12-19T20:55:15.832747+00:00",
         "category": "बिजनेस"
       },
       {
@@ -482,7 +482,7 @@
         "summary": "दो हफ्तों की तेजी के बाद महंगाई, वैश्विक ब्याज दरों में सख्ती और टेक शेयरों की बिकवाली से बाजार गिरा। जानिए निफ्टी का सपोर्ट जोन और आने वाले हफ्तों की रणनीति अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/inflation-global-rate-hikes-and-tech-sell-off-weigh-on-indian-markets-experts-flag-cautious-outlook-ahead-2026-12-18",
-        "time": "2026-12-19T20:17:50.457999+00:00",
+        "time": "2026-12-19T20:55:15.832764+00:00",
         "category": "बिजनेस"
       },
       {
@@ -490,7 +490,7 @@
         "summary": "आरबीआई गवर्नर संजय मल्होत्रा ने स्पष्ट किया है कि महंगाई के चलते फिलहाल ब्याज दरों में कटौती नहीं होगी, लेकिन नीतिगत दरों का कोई तयशुदा रास्ता भी नहीं है। एमपीसी मिनट्स की पूरी खबर अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/rate-cuts-off-the-table-for-now-but-no-preset-path-amid-uncertainty-rbi-governor-sanjay-malhotra-2026-12-18",
-        "time": "2026-12-19T20:17:50.458009+00:00",
+        "time": "2026-12-19T20:55:15.832804+00:00",
         "category": "बिजनेस"
       }
     ],
