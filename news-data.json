@@ -1,46 +1,78 @@
 {
-  "updated": "2026-12-23T00:53:33.404966+05:30",
+  "updated": "2026-12-23T01:40:57.215191+05:30",
   "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
+        "title": "बंगाल खदान हादसा: ठेका देने की प्रक्रिया पर कांग्रेस ने उठाए सवाल, दावा- मजदूर संगठन ने पहले ही दी थी चेतावनी",
+        "summary": "बंगाल खदान हादसे पर कांग्रेस ने ठेका प्रक्रिया पर सवाल उठाए हैं और दावा किया है कि मजदूर संगठन ने पहले ही चेतावनी दी थी।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/congress-seeks-answers-from-govt-over-death-of-miners-in-bengal-2026-12-23",
+        "time": "2026-12-22T20:10:38.128092+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "आज का शब्द: उपत्यका और सूर्यकांत त्रिपाठी \"निराला\" की कविता- मरण को जिसने वरा है",
+        "summary": "आज के शब्द 'उपत्यका' के विशेष संदर्भ में, महान कवि सूर्यकांत त्रिपाठी 'निराला' की प्रसिद्ध कविता 'मरण को जिसने वरा है' के भावों और उसकी विशेषताओं पर प्रकाश डाला गया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/kavya/shabd-sangrah/aaj-ka-shabd-upatyaka-suryakant-tripathi-nirala-ki-kavita-maran-ko-jisne-vara-hai-2026-12-22",
+        "time": "2026-12-22T20:10:38.128176+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "फुटबॉल दिग्गज माराडोना की मौत का मामला: डॉक्टरों को 3-10 साल की जेल, क्या इलाज में हुई थी लापरवाही?",
+        "summary": "फुटबॉल के दिग्गज खिलाड़ी डिएगो माराडोना की मौत के मामले में उनकी देखभाल करने वाले डॉक्टरों को 3 से 10 साल तक की जेल हो सकती है। यह सजा इलाज के दौरान हुई गंभीर लापरवाही के चलते तय की गई है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/diego-maradona-s-doctors-and-caregivers-receive-3-10-years-in-prison-for-soccer-icon-s-death-2026-12-23",
+        "time": "2026-12-22T20:10:38.128220+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "जेन्सन हुआंग: चीन को एआई चिप्स की तस्करी रोकने के लिए एनवीडिया का नया प्लान, उत्तराधिकारी को लेकर भी खुलासा",
+        "summary": "एनवीडिया के सीईओ जेन्सन हुआंग ने चीन में एआई चिप्स की तस्करी रोकने के लिए नया सुरक्षा प्लान तैयार किया है। साथ ही, उन्होंने कंपनी के उत्तराधिकारी को लेकर भी बड़ा खुलासा किया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go-2026-12-23",
+        "time": "2026-12-22T20:10:38.128258+00:00",
+        "category": "होम"
+      },
+      {
         "title": "भारत आने की तैयारी में तारिक रहमान: 2027 में रिश्तों की नई शुरुआत के संकेत; क्या दूर होगी बांग्लादेश से तल्खी?",
-        "summary": "बांग्लादेशी नेता तारिक रहमान के जनवरी 2027 में भारत दौरे की तैयारी है, जिससे दोनों देशों के बीच तल्ख रिश्तों में सुधार की नई उम्मीद जगी है।",
+        "summary": "बांग्लादेशी नेता तारिक रहमान के जनवरी 2027 में भारत दौरे की तैयारी है, जिससे दोनों देशों के बीच तल्खी कम होने और कूटनीतिक रिश्तों में नई शुरुआत के संकेत मिल रहे हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladesh-pm-tarique-rahman-india-visit-talks-january-2027-sheikh-hasina-tensions-2026-12-22",
-        "time": "2026-12-22T19:23:12.771454+00:00",
+        "time": "2026-12-22T20:10:38.128328+00:00",
         "category": "होम"
       },
       {
         "title": "भारत ने श्रीलंका को हराकर बनाया विश्व रिकॉर्ड: अभिषेक और अक्षर ने मचाया धमाल; वैभव सूर्यवंशी ने भी रचा इतिहास",
-        "summary": "भारत ने श्रीलंका को पहले टी20 में हराकर एक नया विश्व रिकॉर्ड अपने नाम किया है। इस मुकाबले में अभिषेक, अक्षर और वैभव सूर्यवंशी ने शानदार प्रदर्शन कर इतिहास रचा।",
+        "summary": "भारत ने श्रीलंका को पहले टी20 में हराकर एक नया विश्व रिकॉर्ड अपने नाम किया है। इस मुकाबले में अभिषेक, अक्षर और वैभव सूर्यवंशी ने शानदार प्रदर्शन कर इतिहास रच दिया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/cricket/cricket-news/ind-vs-sl-1st-t20-highlights-2026-india-vs-sri-lanka-t20-today-match-scorecard-result-key-highlights-2026-12-22",
-        "time": "2026-12-22T19:23:12.771487+00:00",
+        "time": "2026-12-22T20:10:38.128364+00:00",
         "category": "होम"
       },
       {
         "title": "महुआ मोइत्रा: यूसुफ पठान ने ठोका मानहानि का मुकदमा, 48 घंटे में माफी मांगने की दी थी चेतावनी; क्या है विवाद?",
-        "summary": "क्रिकेटर से सांसद बने यूसुफ पठान ने तृणमूल कांग्रेस सांसद महुआ मोइत्रा के खिलाफ कथित अपमानजनक बयानों को लेकर दिल्ली हाईकोर्ट में मानहानि का मुकदमा दायर किया है। इससे पहले पठान ने उन्हें 48 घंटे में माफी मांगने की चेतावनी दी थी।",
+        "summary": "क्रिकेटर से सांसद बने यूसुफ पठान ने टीएमसी नेत्री महुआ मोइत्रा के खिलाफ अपमानजनक बयानों को लेकर दिल्ली हाईकोर्ट में मानहानि का मुकदमा दायर किया है। इससे पहले उन्होंने मोइत्रा को 48 घंटे में माफी मांगने की चेतावनी दी थी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/yusuf-pathan-files-defamation-case-against-mahua-moitra-delhi-high-court-2026-12-22",
-        "time": "2026-12-22T19:23:12.771501+00:00",
+        "time": "2026-12-22T20:10:38.128394+00:00",
         "category": "होम"
       },
       {
         "title": "'एक समय हम आगे थे': पाकिस्तान के भारत से पिछड़ने पर शहबाज शरीफ का कबूलनामा, क्यों बोले- फिर हम देखते रह गए?",
-        "summary": "पाकिस्तान के प्रधानमंत्री शहबाज शरीफ ने मस्कट में स्वीकार किया कि आर्थिक मोर्चे पर भारत पाकिस्तान से बहुत आगे निकल गया है और वे केवल देखते रह गए।",
+        "summary": "पाकिस्तान के प्रधानमंत्री शहबाज शरीफ ने स्वीकार किया है कि आर्थिक मोर्चे पर भारत पाकिस्तान से बहुत आगे निकल गया है और वे केवल देखते रह गए।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/pakistan-pm-shehbaz-sharif-admission-on-his-countrys-economic-slide-as-india-moved-forward-in-oman-muscat-news-2026-12-22",
-        "time": "2026-12-22T19:23:12.771514+00:00",
+        "time": "2026-12-22T20:10:38.128428+00:00",
         "category": "होम"
       },
       {
         "title": "बिहार में शराबबंदी पर छिड़ी बहस: मांझी बोले- कानून लागू नहीं हो पा रहा, खत्म करें; ललन सिंह ने क्या जवाब दिया?",
-        "summary": "बिहार में शराबबंदी कानून को खत्म करने की मांग पर सियासी सरगर्मी बढ़ गई है। पूर्व सीएम जीतन राम मांझी के बयान के बाद सत्ता पक्ष में इस पर बहस छिड़ गई है।",
+        "summary": "बिहार में शराबबंदी कानून को लेकर सत्ता पक्ष के नेताओं के अलग-अलग बयानों से सियासी सरगर्मी बढ़ गई है। पूर्व सीएम जीतन राम मांझी ने इसे खत्म करने की मांग की है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/bihar/bihar-prohibition-row-jitan-ram-manjhi-demands-scrapping-liquor-ban-lalan-singh-defends-nitish-kumar-s-polic-2026-12-22",
-        "time": "2026-12-22T19:23:12.771530+00:00",
+        "time": "2026-12-22T20:10:38.128472+00:00",
         "category": "होम"
       },
       {
@@ -48,57 +80,41 @@
         "summary": "पिछले 10 वर्षों में 11 एयरलाइंस के बंद होने और स्पाइसजेट के संकट पर संसदीय समिति ने उड्डयन मंत्रालय से कड़े सवाल किए हैं। समिति ने बढ़ते हवाई किराए और यात्री रिफंड के मुद्दों पर गहरी चिंता जताई है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/parliamentary-panel-grills-aviation-officials-over-11-airline-failures-in-a-decade-spicejet-crisis-2026-12-22",
-        "time": "2026-12-22T19:23:12.771587+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "दिल्ली का खौफनाक वीडियो: फोन के लिए सीवर में उतरने को मजबूर हुआ कर्मचारी, संगम विहार की बदहाल सड़क पर उठे सवाल",
-        "summary": "दक्षिण दिल्ली के संगम विहार में एक कर्मचारी मोटरसाइकिल से जाते समय मोबाइल सीवर में गिरने पर उसे निकालने के लिए मजबूर हुआ। इस खौफनाक घटना ने इलाके की बदहाल सड़कों और व्यवस्था पर गंभीर सवाल खड़े कर दिए हैं।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/delhi-ncr/delhi-sangam-vihar-open-sewer-bike-fall-worker-viral-video-2026-12-22",
-        "time": "2026-12-22T19:23:12.771616+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "दिल्ली: तीन साल में 2.43 लाख लोगों को हुई सांस संबंधित बीमारी, संसद में केंद्र सरकार ने दी जानकारी",
-        "summary": "संसद में दी गई जानकारी के अनुसार, पिछले तीन वर्षों में दिल्ली में 2.43 लाख से अधिक लोग सांस संबंधी गंभीर बीमारियों और इन्फ्लूएंजा की चपेट में आए हैं।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/delhi-ncr/delhi-243-lakh-respiratory-illness-cases-air-pollution-data-2026-12-22",
-        "time": "2026-12-22T19:23:12.771628+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "सबरीमाला मंदिर: श्रद्धालुओं की सुरक्षा पर मानवाधिकार आयोग सख्त, केरलम के मुख्य सचिव-DGP को क्या दिए निर्देश?",
-        "summary": "सबरीमाला मंदिर में भारी भीड़ और सुविधाओं की कमी पर NHRC सख्त हो गया है। आयोग ने मुख्य सचिव और DGP को श्रद्धालुओं के लिए सुरक्षा, पेयजल और शौचालय सुनिश्चित करने के निर्देश दिए हैं।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/nhrc-takes-action-over-pilgrim-safety-and-poor-facilities-at-kerala-s-sabarimala-temple-2026-12-22",
-        "time": "2026-12-22T19:23:12.771645+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "अक्षर पटेल ने टी20I में किया बड़ा कमाल: POTM अवॉर्ड के मामले में हार्दिक-बुमराह को छोड़ा पीछे, चार विकेट झटके",
-        "summary": "भारतीय ऑलराउंडर अक्षर पटेल ने टी20 अंतरराष्ट्रीय मैचों में शानदार प्रदर्शन करते हुए सबसे ज्यादा 'मैन ऑफ द मैच' अवॉर्ड जीतने के मामले में हार्दिक और बुमराह को पीछे छोड़ दिया है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/cricket/cricket-news/axar-patel-becomes-fourth-indian-with-most-player-of-the-match-awards-in-t20is-2026-12-22",
-        "time": "2026-12-22T19:23:12.771656+00:00",
+        "time": "2026-12-22T20:10:38.128517+00:00",
         "category": "होम"
       }
     ],
     "india": [
       {
+        "title": "बंगाल: इस्पात संयंत्र में दम घुटने से चार मजदूरों की मौत, कार्बन मोनोऑक्साइड गैस की चपेट में आए",
+        "summary": "पश्चिम बंगाल के एक इस्पात संयंत्र में कार्बन मोनोऑक्साइड गैस की चपेट में आने से चार मजदूरों की दम घुटकर दर्दनाक मौत हो गई।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/carbon-monoxide-exposure-at-steel-plant-in-west-bengal-2026-12-23",
+        "time": "2026-12-22T20:10:38.162040+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "बंगाल खदान हादसा: ठेका देने की प्रक्रिया पर कांग्रेस ने उठाए सवाल, दावा- मजदूर संगठन ने पहले ही दी थी चेतावनी",
+        "summary": "पश्चिम बंगाल खदान हादसे पर कांग्रेस ने ठेका प्रक्रिया पर सवाल उठाए हैं। पार्टी का दावा है कि मजदूर संगठन ने पहले ही खतरे की चेतावनी दी थी।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/congress-seeks-answers-from-govt-over-death-of-miners-in-bengal-2026-12-23",
+        "time": "2026-12-22T20:10:38.162080+00:00",
+        "category": "देश"
+      },
+      {
         "title": "पढ़ें 23 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
         "summary": "अमर उजाला पर 23 दिसंबर के मुख्य समाचारों का लाइव अपडेट पढ़ें। यहाँ देश, दुनिया, खेल और मनोरंजन समेत सभी क्षेत्रों की ताजा खबरें उपलब्ध हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-23",
-        "time": "2026-12-22T19:23:13.139423+00:00",
+        "time": "2026-12-22T20:10:38.162120+00:00",
         "category": "देश"
       },
       {
         "title": "संसद: 'विझिंजम पोर्ट प्रोजेक्ट किसने अदाणी को दिया?' सीतारमण ने कांग्रेस के दोहरे रवैये पर उठाए सवाल",
-        "summary": "वित्त मंत्री निर्मला सीतारमण ने संसद में कांग्रेस पर दोहरा रवैया अपनाने का आरोप लगाया। उन्होंने कहा कि विझिंजम पोर्ट प्रोजेक्ट खुद कांग्रेस सरकार ने अदाणी को दिया था।",
+        "summary": "वित्त मंत्री ने कहा कि कांग्रेस सरकार ने विझिंजम प्रोजेक्ट अदाणी समूह को दिया था, लेकिन विपक्षी दल लगातार केंद्र सरकार के अदाणी समूह के साथ जुड़ाव को निशाना बना रहे हैं। उन्होंने तेलंगाना और कर्नाटक में अदाणी समूह के प्र",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/nirmala-sitharaman-hits-back-at-opposition-over-adani-cites-congress-government-role-in-vizhinjam-port-2026-12-23",
-        "time": "2026-12-22T19:23:13.139445+00:00",
+        "time": "2026-12-22T20:10:38.162140+00:00",
         "category": "देश"
       },
       {
@@ -106,15 +122,15 @@
         "summary": "पश्चिम बंगाल के मंत्री ने एनसीपीआई को कूड़ेदान बताते हुए कहा है कि दागी नेताओं को भाजपा में कोई जगह नहीं मिलेगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/bengal-minister-likens-ncpi-to-dustbin-says-bjp-won-t-admit-tainted-leaders-from-breakaway-group-2026-12-22",
-        "time": "2026-12-22T19:23:13.139457+00:00",
+        "time": "2026-12-22T20:10:38.162200+00:00",
         "category": "देश"
       },
       {
         "title": "टिकट मशीनें लगाने में रेलवे की बड़ी लापरवाही: यात्रियों का डेटा होने पर भी नहीं किया आकलन; कहां हुई गड़बड़ी?",
-        "summary": "संसदीय समिति की रिपोर्ट में खुलासा हुआ है कि रेलवे ने ऑटोमैटिक टिकट मशीनें लगाते समय यात्रियों के उपलब्ध डेटा का आकलन नहीं किया, जिससे बड़ी लापरवाही सामने आई है।",
+        "summary": "संसदीय समिति की रिपोर्ट के अनुसार, रेलवे ने ऑटोमैटिक टिकट मशीनें लगाते समय उपलब्ध यात्री डेटा का सही आकलन नहीं किया, जिससे बड़ी खामियां सामने आई हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/parliamentary-panel-flags-railway-lapses-in-installation-of-automatic-ticket-vending-machines-2026-12-22",
-        "time": "2026-12-22T19:23:13.139470+00:00",
+        "time": "2026-12-22T20:10:38.162233+00:00",
         "category": "देश"
       },
       {
@@ -122,57 +138,49 @@
         "summary": "इस्राइल में बेंजामिन नेतन्याहू की सत्ता से विदाई के बाद सियासी घमासान बढ़ता जा रहा है। गादी आइजेनकोट की सरकार बने दो सप्ताह भी पूरे नहीं हुए हैं और हजारों प्रदर्शनकारी सड़कों पर उतर",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/video/india-news/political-crisis-in-israel-why-the-uproar-netanyahu-has-added-to-the-difficulties-for-the-eizenkot-governmen-2026-12-22",
-        "time": "2026-12-22T19:23:13.139480+00:00",
+        "time": "2026-12-22T20:10:38.162250+00:00",
         "category": "देश"
       },
       {
         "title": "राहुल गांधी के बयान से गरमाई सियासत: रिजिजू बोले- गैर-जिम्मेदाराना बातें करते हैं; निशिकांत दुबे ने क्या कहा?",
-        "summary": "राहुल गांधी के पीएम मोदी पर दिए गए बयान से सियासत गरमा गई है। किरेन रिजिजू और निशिकांत दुबे समेत कई भाजपा नेताओं ने उनके बयानों को गैर-जिम्मेदाराना बताकर तीखा हमला बोला है।",
+        "summary": "प्रधानमंत्री नरेंद्र मोदी पर राहुल गांधी की टिप्पणी को लेकर भाजपा नेताओं ने पलटवार किया। किरेन रिजिजू ने उनके बयानों को गैर-गंभीर बताया, जबकि निशिकांत दुबे और अनुराग ठाकुर ने कांग्रेस पर तीखे आरोप लगाए।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/bjp-leaders-target-rahul-gandhi-over-remarks-on-pm-modi-kiren-rijiju-calls-statements-frivolous-2026-12-22",
-        "time": "2026-12-22T19:23:13.139493+00:00",
+        "time": "2026-12-22T20:10:38.162271+00:00",
         "category": "देश"
       },
       {
         "title": "महुआ मोइत्रा: यूसुफ पठान ने ठोका मानहानि का मुकदमा, 48 घंटे में माफी मांगने की दी थी चेतावनी; क्या है विवाद?",
-        "summary": "क्रिकेटर से सांसद बने यूसुफ पठान ने तृणमूल कांग्रेस सांसद महुआ मोइत्रा के खिलाफ दिल्ली हाईकोर्ट में मानहानि का मुकदमा दायर किया है। यह कार्रवाई कथित अपमानजनक बयानों पर 48 घंटे में माफी न मांगने के बाद की गई है।",
+        "summary": "Yusuf pathan files defamation case against mahua moitra delhi high court क्रिकेट के मैदान से संसद पहुंचे यूसुफ पठान अब महुआ मोइत्रा के खिलाफ अदालत पहुंच गए हैं। कथित अपमानजनक बयानों पर पहले 48 घंटे में माफी मांगने का नोट",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/yusuf-pathan-files-defamation-case-against-mahua-moitra-delhi-high-court-2026-12-22",
-        "time": "2026-12-22T19:23:13.139502+00:00",
+        "time": "2026-12-22T20:10:38.162286+00:00",
         "category": "देश"
       },
       {
         "title": "दुर्लभ रोग: पांच नई बीमारियों के मरीजों की चमकी किस्मत, इलाज के लिए मिलेंगे ₹50 लाख; किसे मिलेगा फायदा?",
-        "summary": "Rare disease policy india five new diseases added 68 conditions rs 50 lakh treatment अब पांच और दुर्लभ बीमारियों से जूझ रहे मरीज सरकारी इलाज सहायता के दायरे में आएंगे। केंद्र सरकार ने बीमारी की सूची 63 से बढ़ाकर 68 कर दी",
+        "summary": "केंद्र सरकार ने दुर्लभ रोगों की सूची में 5 नई बीमारियां जोड़कर कुल संख्या 68 कर दी है, जिससे अब इन गंभीर रोगों से पीड़ित मरीजों को इलाज के लिए 50 लाख रुपये तक की आर्थिक सहायता मिलेगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rare-disease-policy-india-five-new-diseases-added-68-conditions-rs-50-lakh-treatment-2026-12-22",
-        "time": "2026-12-22T19:23:13.139515+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "सबरीमाला मंदिर: श्रद्धालुओं की सुरक्षा पर मानवाधिकार आयोग सख्त, केरलम के मुख्य सचिव-DGP को क्या दिए निर्देश?",
-        "summary": "केरलम के सबरीमाला मंदिर में श्रद्धालुओं की भीड़ और बुनियादी सुविधाओं की कमी पर राष्ट्रीय मानवाधिकार आयोग ने संज्ञान लिया है। NHRC ने राज्य के मुख्य सचिव और DGP को सुरक्षा, पेयजल और शौचालय जैसी सुविधाएं सुनिश्चित करने के ",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/nhrc-takes-action-over-pilgrim-safety-and-poor-facilities-at-kerala-s-sabarimala-temple-2026-12-22",
-        "time": "2026-12-22T19:23:13.139528+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "दिल्ली अतिक्रमण: झुग्गी-बस्तियों-अवैध कॉलोनियों को 2030 तक राहत, इस वजह से तोड़फोड़ पर लगी रोक",
-        "summary": "Delhi Unauthorised Colonies Slum Demolition Protection Extended Till 2030 Rajya Sabha Bill दिल्ली में झुग्गियों और अनधिकृत कॉलोनियों के लोगों को 2030 तक राहत मिल गई है। राज्यसभा से विधेयक पास होने के बाद चार साल तक पुनर्",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/delhi-unauthorised-colonies-slum-demolition-protection-extended-till-2030-rajya-sabha-bill-2026-12-22",
-        "time": "2026-12-22T19:23:13.139537+00:00",
+        "time": "2026-12-22T20:10:38.162308+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
+        "title": "जेन्सन हुआंग: चीन को एआई चिप्स की तस्करी रोकने के लिए एनवीडिया का नया प्लान, उत्तराधिकारी को लेकर भी खुलासा",
+        "summary": "एनवीडिया के सीईओ जेन्सन हुआंग ने चीन में अत्याधुनिक एआई चिप्स की अवैध तस्करी रोकने के लिए एक नया सुरक्षा प्लान तैयार किया है। साथ ही, उन्होंने कंपनी के उत्तराधिकारी को लेकर भी बड़ा खुलासा किया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go-2026-12-23",
+        "time": "2026-12-22T20:10:38.241107+00:00",
+        "category": "दुनिया"
+      },
+      {
         "title": "फुटबॉल दिग्गज माराडोना की मौत का मामला: डॉक्टरों को 3-10 साल की जेल, क्या इलाज में हुई थी लापरवाही?",
         "summary": "फुटबॉल दिग्गज माराडोना की मौत का मामला: डॉक्टरों को 3-10 साल की जेल, क्या इलाज में हुई थी लापरवाही? Diego Maradona''''s doctors and caregivers receive 3-10 years in prison for soccer icon's death",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/diego-maradona-s-doctors-and-caregivers-receive-3-10-years-in-prison-for-soccer-icon-s-death-2026-12-23",
-        "time": "2026-12-22T19:23:13.502583+00:00",
+        "time": "2026-12-22T20:10:38.241142+00:00",
         "category": "दुनिया"
       },
       {
@@ -180,7 +188,7 @@
         "summary": "विदेश मंत्रालय के प्रवक्ता रणधीर जायसवाल इस मामले में बार-बार कुरेदने पर भी कोई टिप्पणी नहीं करना चाहते। हालांकि केन्द्रीय गृह मंत्रालय, विदेश मंत्रालय और राष्ट्रीय सुरक्षा सलाहकार कायार्लय पूरे घटनाक्रम पर नजर बनाए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladesh-awami-league-sheikh-hasina-return-india-asylum-mea-news-updates-2026-12-22",
-        "time": "2026-12-22T19:23:13.502614+00:00",
+        "time": "2026-12-22T20:10:38.241199+00:00",
         "category": "दुनिया"
       },
       {
@@ -188,7 +196,7 @@
         "summary": "Bangladesh pm tarique rahman india visit talks january 2027 sheikh hasina tensions शेख हसीना के प्रत्यर्पण पर भारत-बांग्लादेश में खींचतान जारी है, लेकिन तारिक रहमान के भारत आने की तैयारी भी चल रही है। ढाका ने जनवरी 2027 ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladesh-pm-tarique-rahman-india-visit-talks-january-2027-sheikh-hasina-tensions-2026-12-22",
-        "time": "2026-12-22T19:23:13.502630+00:00",
+        "time": "2026-12-22T20:10:38.241226+00:00",
         "category": "दुनिया"
       },
       {
@@ -196,15 +204,15 @@
         "summary": "ओमान की राजधानी मस्कट में एक कार्यक्रम के दौरान शरीफ ने कहा कि भारत की अर्थव्यवस्था पाकिस्तान से काफी आगे हो गई है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/pakistan-pm-shehbaz-sharif-admission-on-his-countrys-economic-slide-as-india-moved-forward-in-oman-muscat-news-2026-12-22",
-        "time": "2026-12-22T19:23:13.502641+00:00",
+        "time": "2026-12-22T20:10:38.241245+00:00",
         "category": "दुनिया"
       },
       {
         "title": "एफपी-7 मिसाइल: यूक्रेन का रूस पर पहला सफल वार, क्रीमिया के पुलों पर हमले तेज, क्या बदल जाएगी जंग की तस्वीर?",
-        "summary": "Ukraine fp-7 ballistic missile first successful strike Russia Crimea bridge attack diplomatic reshuffle यूक्रेन ने अपनी एफपी-7 बैलिस्टिक मिसाइल से रूस के सैन्य ठिकाने पर पहला सफल हमला करने का दावा किया है। इसी बीच क्रीमि",
+        "summary": "यूक्रेन ने अपनी एफपी-7 बैलिस्टिक मिसाइल से रूसी ठिकानों पर पहला सफल हमला करने का दावा किया है। इस हमले के बाद क्रीमिया के पुलों पर कार्रवाई तेज हो गई है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/ukraine-fp-7-ballistic-missile-first-successful-strike-russia-crimea-bridge-attack-diplomatic-reshuffle-2026-12-22",
-        "time": "2026-12-22T19:23:13.502654+00:00",
+        "time": "2026-12-22T20:10:38.241267+00:00",
         "category": "दुनिया"
       },
       {
@@ -212,23 +220,23 @@
         "summary": "Drone attack on three Iranian advisors in Iraq All three killed an enraged Tehran threatens consequences",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/drone-attack-on-three-iranian-advisors-in-iraq-all-three-killed-an-enraged-tehran-threatens-consequences-2026-12-22",
-        "time": "2026-12-22T19:23:13.502668+00:00",
+        "time": "2026-12-22T20:10:38.241290+00:00",
         "category": "दुनिया"
       },
       {
         "title": "कनाडा: भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली",
-        "summary": "कनाडा पुलिस ने भेष बदलकर डकैती करने वाले एक गिरोह का भंडाफोड़ करते हुए छह लोगों को गिरफ्तार किया है। उनके कब्जे से करीब सात लाख डॉलर की लूटी गई संपत्ति बरामद हुई है।",
+        "summary": "कनाडा में भेष बदलकर डकैती डालने वाले एक गिरोह का पर्दाफाश हुआ है। पुलिस ने कार्रवाई करते हुए 6 आरोपियों को गिरफ्तार किया और करीब 7 लाख डॉलर की चोरी का सामान बरामद किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/canada-gang-that-carried-out-robberies-disguise-busted-six-arrested-700-000-worth-stolen-property-recovered-2026-12-22",
-        "time": "2026-12-22T19:23:13.502679+00:00",
+        "time": "2026-12-22T20:10:38.241307+00:00",
         "category": "दुनिया"
       },
       {
         "title": "एलन मस्क का तोहफा: अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर, ट्रंप ने क्रिसमस से पहले क्या अपील की?",
-        "summary": "एलन मस्क ने क्रिसमस पर",
+        "summary": "एलन मस्क ने अमेरिका के 92 लाख बच्चों को स्पेसएक्स के शेयर उपहार में दिए हैं। इस बीच, डोनाल्ड ट्रंप ने क्रिसमस से पहले देशवासियों से एक विशेष अपील की है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/elon-musk-gift-9-2-million-american-children-receive-spacex-shares-what-did-trump-appeal-ahead-of-christmas-2026-12-22",
-        "time": "2026-12-22T19:23:13.502694+00:00",
+        "time": "2026-12-22T20:10:38.241330+00:00",
         "category": "दुनिया"
       },
       {
@@ -236,15 +244,7 @@
         "summary": "Man drugged his wife facilitated exploitation recorded videos of acts in Britain court handed life sentence",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/man-drugged-his-wife-facilitated-exploitation-recorded-videos-of-acts-in-britain-court-handed-life-sentence-2026-12-22",
-        "time": "2026-12-22T19:23:13.502709+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "स्पेसएक्स की बड़ी सफलता: स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया, क्या हैं इसके मायने?",
-        "summary": "SpaceX Achieve Milestone Super Heavy Booster Successfully Caught in Launch Tower, Boosting Reusability Effort",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/spacex-achieve-milestone-super-heavy-booster-successfully-caught-in-launch-tower-boosting-reusability-effort-2026-12-22",
-        "time": "2026-12-22T19:23:13.502722+00:00",
+        "time": "2026-12-22T20:10:38.241385+00:00",
         "category": "दुनिया"
       }
     ],
@@ -254,7 +254,7 @@
         "summary": "Sports Ministry, MOC, Dipa Karmakar, Achanta Sharath Kamal ओलंपिक को होने में अभी करीब डेढ़ साल से अधिक का समय शेष है, लेकिन भारत ने इसकी तैयारियां शुरू कर दी हैं। इसी के तहत खेल मंत्रालय ने मिशन ओलंपिक सेल (एमओसी) का पु",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/sports-ministry-reconstituted-moc-with-an-eye-on-the-olympics-dipa-karmakar-and-achanta-sharath-kamal-included-2026-12-22",
-        "time": "2026-12-22T19:23:13.903937+00:00",
+        "time": "2026-12-22T20:10:38.532371+00:00",
         "category": "खेल"
       },
       {
@@ -262,7 +262,7 @@
         "summary": "PV Sindhu Celebrates 2nd Wedding Anniversary With Husband Venkata Datta Sai, Shares Heartfelt Post पीवी सिंधू की शादी की दूसरी सालगिरह: पति के लिए लिखा खास मैसेज, कहा- हर दुनिया में मैं तुम्हें ही चुनूंगी Read latest hin",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/sports/pv-sindhu-celebrates-2nd-wedding-anniversary-with-husband-venkata-datta-sai-shares-heartfelt-post-2026-12-22",
-        "time": "2026-12-22T19:23:13.903968+00:00",
+        "time": "2026-12-22T20:10:38.532414+00:00",
         "category": "खेल"
       },
       {
@@ -270,7 +270,7 @@
         "summary": "Fencing World Cup, Russian athletes, IOC रूसी और बेलारूसी खिलाड़ियों को राष्ट्रीय ध्वज, जर्सी और राष्ट्रगान के साथ खेलने की अनुमति देने के अंतरराष्ट्रीय फेंसिंग महासंघ के फैसले के बाद फ्रांस ने पेरिस फेंसिंग विश्व कप रद्",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/fencing-world-cup-in-france-was-canceled-over-russian-athletes-participation-all-you-need-to-know-2026-12-22",
-        "time": "2026-12-22T19:23:13.903983+00:00",
+        "time": "2026-12-22T20:10:38.532444+00:00",
         "category": "खेल"
       },
       {
@@ -278,7 +278,7 @@
         "summary": "Year Ender 2026, Mirabai Chanu, Asiad, Indian weightlifting भारत की स्टार भारोत्तोलक मीराबाई चानू के लिए साल 2026 यादगार रहा। मीराबाई ने इस साल राष्ट्रमंडल खेलों में स्वर्ण पदक की हैट्रिक पूरी की, जबकि एशियन गेम्स में पद",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/sports/year-ender-2026-mirabai-chanu-asiad-breakthrough-highlight-of-indian-weightlifting-doping-woes-persist-2026-12-22",
-        "time": "2026-12-22T19:23:13.903997+00:00",
+        "time": "2026-12-22T20:10:38.532469+00:00",
         "category": "खेल"
       },
       {
@@ -286,7 +286,7 @@
         "summary": "Nasser hussain elected rugby india president replaces rahul bose भारतीय रग्बी को मिला नया अध्यक्ष: पूर्व कप्तान नासिर हुसैन संभालेंगे कमान, राहुल बोस की लेंगे जगह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/nasser-hussain-elected-rugby-india-president-replaces-rahul-bose-2026-12-22",
-        "time": "2026-12-22T19:23:13.904007+00:00",
+        "time": "2026-12-22T20:10:38.532485+00:00",
         "category": "खेल"
       },
       {
@@ -294,7 +294,7 @@
         "summary": "Wrestling Federation of India, WFI, Age Fraud in Wrestling, Indian Wrestling, Vinod Tomar, Junior Wrestling, Senior Wrestling, Wrestling National Championships, Doping in Wrestling, Banaras Hindu University, Aadhaar Veri",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/wfi-cracks-down-on-age-fraud-changes-licences-of-35-40-wrestlers-from-junior-to-senior-category-2026-12-22",
-        "time": "2026-12-22T19:23:13.904022+00:00",
+        "time": "2026-12-22T20:10:38.532508+00:00",
         "category": "खेल"
       },
       {
@@ -302,7 +302,7 @@
         "summary": "Neymar, Brazilian star, Santos Football Club ब्राजील के स्टार फुटबॉल खिलाड़ी नेमार जूनियर ने सैंटोस क्लब के साथ अपना करार बढ़ा लिया है। नेमार अब इस क्लब के साथ 2027 तक बने रहेंगे।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/neymar-extends-contract-brazilian-star-to-remain-with-santos-until-2027-know-all-details-2026-12-22",
-        "time": "2026-12-22T19:23:13.904033+00:00",
+        "time": "2026-12-22T20:10:38.532525+00:00",
         "category": "खेल"
       },
       {
@@ -310,7 +310,7 @@
         "summary": "Mexican Football Federation, 10 players suspended मेक्सिको फुटबॉल महासंघ ने सट्टेबाजी और मैच फिक्सिंग के आरोप में 10 खिलाड़ियों के खिलाफ कड़ी कार्रवाई की है। महासंघ ने इन खिलाड़ियों को कुल 100 साल के लिए निलंबित किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/major-decision-by-the-mexican-football-federation-10-players-suspended-for-a-combined-total-of-100-years-2026-12-22",
-        "time": "2026-12-22T19:23:13.904045+00:00",
+        "time": "2026-12-22T20:10:38.532543+00:00",
         "category": "खेल"
       },
       {
@@ -318,7 +318,7 @@
         "summary": "Kerala HC, SIT, Kerala Ex-Sports Minister, V Abdurahiman, Lionel Messi event केरल के पूर्व खेल मंत्री वी. अब्दुरहीमन को हाईकोर्ट से राहत मिली है। केरल हाईकोर्ट ने लियोनल मेसी के इवेंट से जुड़े मामले में अब्दुरहीमन की गिर",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/kerala-hc-directs-sit-not-to-arrest-ex-sports-minister-v-abdurahiman-in-case-related-to-lionel-messi-event-2026-12-21",
-        "time": "2026-12-22T19:23:13.904057+00:00",
+        "time": "2026-12-22T20:10:38.532561+00:00",
         "category": "खेल"
       },
       {
@@ -326,7 +326,7 @@
         "summary": "बैडमिंटन कोर्ट पर पहली बार इंसान और AI रोबोट के बीच ऐसी जंग देखने को मिली, जिसने सबको हैरान कर दिया। वर्ल्ड चैंपियन शि युकी पहला गेम 4-21 से बुरी तरह हार गए। आखिर चार पहियों वाले इस अनोखे रोबोट ने चैंपियन के पसीने कैसे छ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/badminton/world-badminton-champion-shi-yuqi-narrowly-outlasts-ai-robot-in-thrilling-real-world-showdown-2026-12-21",
-        "time": "2026-12-22T19:23:13.904072+00:00",
+        "time": "2026-12-22T20:10:38.532584+00:00",
         "category": "खेल"
       }
     ],
@@ -336,7 +336,7 @@
         "summary": "शाहरुख खान की 'किंग' 24 दिसंबर को रिलीज होने जा रही है। किंग खान के फैंस के बीच जबर्दस्त उत्साह है। इस बीच कुछ ऐसा भी होने जा रहा है, जो 54 साल में पहली बार होगा। जानिए",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/shah-rukh-khan-upcoming-action-thriller-film-king-historic-5-30-am-screening-at-gaiety-theatre-mumbai-2026-12-22",
-        "time": "2026-12-22T19:23:14.273873+00:00",
+        "time": "2026-12-22T20:10:38.844746+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,7 +344,7 @@
         "summary": "शाहरुख खान की फिल्म 'किंग' की रिलीज को सिर्फ दो दिन बाकी हैं। इस बीच मिथुन चक्रवर्ती को शाहरुख के फैंस की नाराजगी झेलनी पड़ गई। ऐसा क्यों हुआ? इस बारे में दादा ने चुप्पी तोड़ी है। जानिए पूरा मामला",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/mithun-chakraborty-break-silence-on-king-controversy-spoke-with-srk-by-phone-amid-shah-rukh-khan-fans-backlash-2026-12-22",
-        "time": "2026-12-22T19:23:14.273907+00:00",
+        "time": "2026-12-22T20:10:38.844819+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -352,7 +352,7 @@
         "summary": "रैपर एमसी स्टैन 'बिग बॉस 16' के विजेता रहे। सोशल मीडिया पर उन्होंने एक ऐसी तस्वीर शेयर की है, जिसने यूजर्स का ध्यान खींचा है। एमसी स्टैन ने अपनी बिग बॉस की ट्रॉफी टॉयलेट में फेंक दी है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/ex-bigg-boss-winner-rapper-mc-stan-throws-show-trophy-into-toilet-deletes-photos-after-salman-khan-remark-2026-12-22",
-        "time": "2026-12-22T19:23:14.273923+00:00",
+        "time": "2026-12-22T20:10:38.844874+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +360,7 @@
         "summary": "शाहरुख खान की फिल्म 'किंग' 24 दिसंबर को रिलीज होने वाली है। इससे पहले फिल्म की चर्चा इसमें इस्तेमाल हुए एक पाकिस्तानी गाने को लेकर हो रही है। इस बीच 'किंग' का एक गाना सुनकर लोगों को रणवीर सिंह की 'धुरंधर' याद आ गई है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/shah-rukh-khan-film-king-controversy-pakistani-singer-nusrat-fateh-ali-khan-song-used-know-netizens-reaction-2026-12-22",
-        "time": "2026-12-22T19:23:14.273939+00:00",
+        "time": "2026-12-22T20:10:38.844931+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,7 +368,7 @@
         "summary": "हॉलीवुड की दो फिल्में इन दिनों भारतीय सिनेमाघरों में लगी हुई हैं। 'एवेंजर्स डूम्सडे' की रिलीज को आज मंगलवार को छह दिन पूरे हो गए हैं। अब तक इसने शानदार प्रदर्शन किया है। इसके अलावा 'ड्यून पार्ट 3' भी लगी हुई है। जानिए दो",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/box-office-collection-avengers-doomsday-day-6-and-dune-part-three-day-5-latest-earning-2026-12-22",
-        "time": "2026-12-22T19:23:14.273955+00:00",
+        "time": "2026-12-22T20:10:38.844991+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -376,7 +376,7 @@
         "summary": "सिमी गरेवाल ने अपनी ऑटोबायोग्राफी में एक बार फिर मंसूर अली खान पटौदी को लेकर बात की है। अभिनेत्री ने बताया कि दोनों का रिश्ता मुश्किल से दो साल चला था। एक दिन मंसूर खुद सिमी से मिलने गए और अपना रिश्ता खत्म करने की बात कह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/simi-garewal-autobiography-actress-addressed-her-relationship-with-mansoor-ali-khan-pataudi-2026-12-22",
-        "time": "2026-12-22T19:23:14.273971+00:00",
+        "time": "2026-12-22T20:10:38.845046+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -384,23 +384,23 @@
         "summary": "उदित नारायण का सोशल मीडिया पर एक वीडियो वायरल हो रहा है। इसमें चर्चित सिंगर पाकिस्तानी अभिनेत्री फिजा अली से मुलाकात करते दिख रहे हैं। मगर, उन्होंने कुछ ऐसी 'हरकत' कर डाली कि नेटिजंस आलोचना कर रहे हैं। जानिए क्या हुआ?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/udit-narayan-london-concert-controversy-singer-getting-troll-for-holding-hands-of-pakistani-actress-fiza-ali-2026-12-22",
-        "time": "2026-12-22T19:23:14.273986+00:00",
+        "time": "2026-12-22T20:10:38.845095+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "फर्जी सोशल मीडिया अकाउंट को लेकर रोहित शेट्टी की चेतावनी: कहा- मैं सिर्फ इंस्टाग्राम पर हूं, फैंस को किया आगाह",
-        "summary": "इंटरनेट और सोशल मीडिया के दौर में फर्जी अकाउंट एक बड़ी समस्या बन गए हैं। इसे लेकर फिल्ममेकर रोहित शेट्टी ने अपने फैंस को चेताया है। उन्होंने एक पोस्ट शेयर किया है और बताया है कि एक्स और फेसबुक पर वे सक्रिय नहीं हैं।",
+        "summary": "प्रसिद्ध फिल्ममेकर रोहित शेट्टी ने सोशल मीडिया पर सक्रिय फर्जी अकाउंट्स को लेकर फैंस को आगाह किया है। उन्होंने स्पष्ट किया है कि वे केवल इंस्टाग्राम पर हैं और एक्स या फेसबुक पर नहीं हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/filmmaker-rohit-shetty-warns-online-users-against-fake-social-media-accounts-request-everyone-to-not-engage-2026-12-22",
-        "time": "2026-12-22T19:23:14.274000+00:00",
+        "time": "2026-12-22T20:10:38.845140+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "‘धुरंधर’ विवाद: ‘उन्हें ऑफर की किसने?’, नसीरुद्दीन शाह के बयान पर राकेश बेदी का पलटवार; भंडारकार ने कही यह बात",
-        "summary": "नसीरुद्दीन शाह के हालिया बयान पर मधुर भंडारकर ने नाराजगी जाहिर की है। दरअसल, शाह ने कहा था कि अगर कोई उनके पास 'धुरंधर' जैसी फिल्म लेकर आता तो वह उसे घर से निकाल देते। मधुर भंडारकर ने कहा है कि इस तरह का स्टेटमेंट देना ब",
+        "summary": "अभिनेता नसीरुद्दीन शाह के फिल्म 'धुरंधर' पर दिए विवादित बयान पर राकेश बेदी और मधुर भंडारकर ने पलटवार किया है। भंडारकर ने इसे अनावश्यक बयानबाजी बताया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/madhur-bhandarkar-react-on-naseeruddin-shah-statement-on-aditya-dhar-dhurandhar-2026-12-22",
-        "time": "2026-12-22T19:23:14.274016+00:00",
+        "time": "2026-12-22T20:10:38.845221+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -408,7 +408,7 @@
         "summary": "बिग बॉस सीजन 20 की ट्रॉफी पर यंग डीएसए ने कब्जा जमाया है। उनके समर्थकों में काफी उत्साह और खुशी है। मगर, जश्न मनाना कुछ फैंस को भारी पड़ गया है। पुणे में केस दर्ज किया गया है। पुलिस सीसीटीवी फुटेज की जांच कर रही है। जानि",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/case-registered-against-bigg-boss-20-winner-yung-dsa-supporters-after-unruly-celebrations-in-pune-2026-12-22",
-        "time": "2026-12-22T19:23:14.274030+00:00",
+        "time": "2026-12-22T20:10:38.845271+00:00",
         "category": "मनोरंजन"
       }
     ],
@@ -418,7 +418,7 @@
         "summary": "दिल्ली की एक अदालत ने एक खाद्य कंपनी के घाना स्थित दो प्रमोटरों को 'भगोड़ा आर्थिक अपराधी' घोषित किया है। यह मामला 820 करोड़ रुपये के कथित बैंक लोन धोखाधड़ी और उससे जुड़े मनी",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/business-news-updates-ghana-based-promoters-of-food-company-declared-fugitive-economic-offenders-2026-12-23",
-        "time": "2026-12-22T19:23:14.643934+00:00",
+        "time": "2026-12-22T20:10:38.904967+00:00",
         "category": "बिजनेस"
       },
       {
@@ -426,7 +426,7 @@
         "summary": "सरकार ने लोकसभा में बताया कि बैंकों ने 30 नवंबर तक साइबर ठगी के 13,485 करोड़ रुपये होल्ड किए और सस्पेक्ट रजिस्ट्री से 38,822 करोड़ के लेनदेन रोके। जानिए अटका पैसा वापस पाने के पोर्टल और पूरी कार्रवाई- पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/banks-hold-over-rs-13-485-crore-in-cyber-fraud-money-decline-rs-38-822-crore-in-suspect-transactions-2026-12-22",
-        "time": "2026-12-22T19:23:14.643968+00:00",
+        "time": "2026-12-22T20:10:38.905015+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,15 +434,15 @@
         "summary": "पिछले 10 साल में 11 एयरलाइंस बंद होने और स्पाइसजेट संकट के बीच संसदीय समिति ने उड्डयन मंत्रालय व DGCA से पूछे कड़े सवाल। जानिए हवाई किराए, यात्री रिफंड और सेक्टर पर असर की पूरी रिपोर्ट- अभी पढ़ें!",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/parliamentary-panel-grills-aviation-officials-over-11-airline-failures-in-a-decade-spicejet-crisis-2026-12-22",
-        "time": "2026-12-22T19:23:14.643984+00:00",
+        "time": "2026-12-22T20:10:38.905047+00:00",
         "category": "बिजनेस"
       },
       {
         "title": "बिजनेस अपडेट्स: बीपीसीएल पेट्रोल-डीजल की बिक्री पर 3306 करोड़ रुपये के जुर्माने को चुनौती देगी, जानें सबकुछ",
-        "summary": "बिजनेस अपडेट्स: बीपीसीएल पेट्रोल-डीजल की बिक्री पर 3306 करोड़ रुपये के जुर्माने को चुनौती देगी, जानें सबकुछ",
+        "summary": "सार्वजनिक क्षेत्र की कंपनी बीपीसीएल पेट्रोल-डीजल की बिक्री से जुड़े 3,306 करोड़ रुपये के भारी-भरकम जुर्माने के आदेश को कानूनी रूप से चुनौती देगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/business-updates-business-news-updates-market-news-government-policy-news-and-others-2026-12-22",
-        "time": "2026-12-22T19:23:14.643995+00:00",
+        "time": "2026-12-22T20:10:38.905078+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +450,7 @@
         "summary": "वित्त मंत्रालय के राजस्व विभाग ने चीन से आने वाले हाइड्रोफ्लोरोकार्बन (एचएफसी) कंपोनेंट आर-125 के आयात पर 5 साल के लिए एंटी-डंपिंग ड्यूटी लगा दी है। जानिए गजट अधिसूचना की पूरी जानकारी और भुगतान के नियम- पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/india-imposes-5-year-anti-dumping-duty-on-imports-of-hydrofluorocarbon-hfc-component-r-125-from-china-2026-12-22",
-        "time": "2026-12-22T19:23:14.644010+00:00",
+        "time": "2026-12-22T20:10:38.905107+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +458,7 @@
         "summary": "दिल्ली सर्राफा बाजार में चांदी 5,000 रुपये टूटकर 14 महीने के निचले स्तर 1.49 लाख रुपये/किलो पर आई, सोना भी 1,200 रुपये सस्ता होकर 1,27,600 रुपये/10 ग्राम पर। जानिए गिरावट की असली वजह और आगे का आउटलुक- पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/gold-silver-price-sone-chandi-ka-bhav-aaj-ke-sone-chandi-ka-bhav-bullion-market-price-2026-12-22",
-        "time": "2026-12-22T19:23:14.644025+00:00",
+        "time": "2026-12-22T20:10:38.905135+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +466,7 @@
         "summary": "सेबी बोर्ड ने एसएमई आईपीओ का न्यूनतम निवेश दो लाख से घटाकर 1 लाख रुपये किया, एफपीआई के अतिरिक्त डिस्क्लोजर खत्म किए और एक्सचेंज MD के कार्यकाल नियम सख्त किए। जानिए चारों बड़े फैसलों का पूरा असर-पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/sebi-cuts-sme-ipo-minimum-application-size-to-rs-1-lakh-eases-fpi-norms-and-tightens-exchange-md-tenure-rules-2026-12-22",
-        "time": "2026-12-22T19:23:14.644040+00:00",
+        "time": "2026-12-22T20:10:38.905198+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,7 +474,7 @@
         "summary": "संसद में पेश आंकड़ों के मुताबिक FY26 में पेट्रोलियम उत्पादों से एक्साइज कमाई 14% बढ़कर 3.33 लाख करोड़ रुपये रही, जबकि कच्चा तेल 100 डॉलर के पार पहुंचा। जानिए पेट्रोल-डीजल टैक्स और LPG GST का पूरा हिसाब- पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/centre-s-fuel-excise-collection-surges-14-to-rs-3-33-lakh-crore-in-fy26-even-as-crude-prices-dipped-2026-12-22",
-        "time": "2026-12-22T19:23:14.644055+00:00",
+        "time": "2026-12-22T20:10:38.905227+00:00",
         "category": "बिजनेस"
       },
       {
@@ -482,7 +482,7 @@
         "summary": "रुपया 39 पैसे गिरकर 92.79 पर बंद और सेंसेक्स 471 अंक फिसला। बढ़ती बॉन्ड यील्ड से सैंटा रैली की उम्मीदों को झटका।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/sensex-closing-bell-share-market-closing-sensex-nifty-share-market-news-and-updates-2026-12-22",
-        "time": "2026-12-22T19:23:14.644066+00:00",
+        "time": "2026-12-22T20:10:38.905246+00:00",
         "category": "बिजनेस"
       },
       {
@@ -490,25 +490,25 @@
         "summary": "वाणिज्य मंत्री पीयूष गोयल ने लोकसभा में बताया कि भारत ने 6 साल में 10 ट्रेड डील फाइनल की हैं। जानिए अमेरिका से जीरो अतिरिक्त टैरिफ, किसानों की सुरक्षा और छात्रों-प्रोफेशनल्स के लिए इसके मायने- पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/india-finalises-10-trade-deals-in-six-years-zero-additional-us-tariffs-for-key-sectors-2026-12-22",
-        "time": "2026-12-22T19:23:14.644079+00:00",
+        "time": "2026-12-22T20:10:38.905267+00:00",
         "category": "बिजनेस"
       }
     ],
     "tech": [
-      {
-        "title": "नये साल से बढ़ जाएंगे गूगल पिक्सल 11 सीरीज के दाम: 15000 रुपये तक महंगे होंगे फोन, क्या है वजह?",
-        "summary": "नये साल से बढ़ जाएंगे गूगल पिक्सल 11 सीरीज के दाम: 15000 रुपये तक महंगे होंगे फोन, क्या है वजह? Amar Ujala Google Pixel 11 पर मिल रहा ₹17,000 का डिस्काउंट, Flipkart पर सस्ते में खरीदने का मौका Gadgets 360 Google Pixel 11",
-        "source": "Amar Ujala",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbklaQVA2aURKTHF2RlJzb2s2cUJhWHI4dzB1ZjEwcmNVeWMzNTRYRF9nTmpLQmFqa2JhanlIdFlZR1F6ekVpbUE1OVlkYWQwaFBXd2dWeHpVb2RoYzVOS0E0dUd6ZHhhdDB3bEVQUmZ4QUN3OXpmQ0NtSXU1M21CbGduVkRPM1lIZFBtWUFBVnYxOUpobmZnRWdiNGYzSVhWdXNrR29Fc3R2dw?oc=5",
-        "time": "2026-12-22T11:08:02+00:00",
-        "category": "टेक्नोलॉजी"
-      },
       {
         "title": "13999 रुपये में लॉन्च हुआ Lava Shark 3 5G, मिलेगी 6000mAh की दमदार बैटरी",
         "summary": "13999 रुपये में लॉन्च हुआ Lava Shark 3 5G, मिलेगी 6000mAh की दमदार बैटरी India TV Hindi Samsung और Redmi को टक्कर देने आया Lava का नया फोन, कीमत 14 हजार से कम AajTak Lava Shark 3 5G इंडिया में लॉन्च, 6000mAh बैटरी के साथ",
         "source": "India TV Hindi",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzNDM3VZa3FCamdzVlJSUE42WWtLYUVYd29IOUNuZW1pTnZpUFZBa2hsMlRZdGY5YnZCdE42Mi13WGpadFhTOUxFUVVBQWd0WUVqNkdQRnFYRkl0WXE2WTdKQXpRek05Y0xNQWNYRW05YnJWS3UzN2lKejZTR1Q3QjJHZFRnVHUxaENzSzBfYVZlUk1DUDdtUThZTUx3WHc3S1cwOVlWVHNLWlVYTGh0VFgxdGN4QdIBuwFBVV95cUxOLTVtbXBuTlQzSF9uSXgwSDd5YXV2c1A3ZnduQVFyLVo2MmZmekliREFVWHpBcEphYVBocXd2V25wRE5RSEtQaWNCYUM2cW95SlZ6WjFhanUxM3p6SzZTV3RJRUt1QW1IOUNGY2ZIcmpCQ1BtSTdSRGxSeG5RV2sySW9YSzN5aEhQQkRIZ3ZDQUtsRThPWW1EMHJCN3JNc2RocUJ6NjJyelp6Slk3UzVzMnVZdlhDYkhBOGFR?oc=5",
         "time": "2026-12-21T10:38:29+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "नये साल से बढ़ जाएंगे गूगल पिक्सल 11 सीरीज के दाम: 15000 रुपये तक महंगे होंगे फोन, क्या है वजह?",
+        "summary": "नये साल से बढ़ जाएंगे गूगल पिक्सल 11 सीरीज के दाम: 15000 रुपये तक महंगे होंगे फोन, क्या है वजह? Amar Ujala Google Pixel 11 पर मिल रहा ₹17,000 का डिस्काउंट, Flipkart पर सस्ते में खरीदने का मौका Gadgets 360 Google Pixel 11",
+        "source": "Amar Ujala",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbklaQVA2aURKTHF2RlJzb2s2cUJhWHI4dzB1ZjEwcmNVeWMzNTRYRF9nTmpLQmFqa2JhanlIdFlZR1F6ekVpbUE1OVlkYWQwaFBXd2dWeHpVb2RoYzVOS0E0dUd6ZHhhdDB3bEVQUmZ4QUN3OXpmQ0NtSXU1M21CbGduVkRPM1lIZFBtWUFBVnYxOUpobmZnRWdiNGYzSVhWdXNrR29Fc3R2dw?oc=5",
+        "time": "2026-12-22T11:08:02+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -528,6 +528,14 @@
         "category": "टेक्नोलॉजी"
       },
       {
+        "title": "क्या आईफोन डुओ के समान डिजाइन वाले कोई एंड्रॉइड स्मार्टफोन उपलब्ध हैं?",
+        "summary": "क्या आईफोन डुओ के समान डिजाइन वाले कोई एंड्रॉइड स्मार्टफोन उपलब्ध हैं? Vietnam.vn आईफोन डुओ से वीवो एक्स फोल्ड6 तक: 2026 में इन पांच फोल्डेबल फोन ने मचाया गदर, देखें पूरी लिस्ट Amar Ujala लोकप्रिय टेक यूट्यूबर ने साल के ",
+        "source": "Vietnam.vn",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS3BfbmFBOXdFQnlpRlYxZ1NmVnZfYncybGdPTDNIdmVBQkl6N1V4Y3RVT2puWFVUMDYtQ0I3R0RjUFd2XzFXdHJ4LThocVVaZ3NlZXBfbTJZRThSTWd5M2h5VzBGR2lmQkhsQmo0bG0tb2EzYUpGa0xWaktIcWtOUWU5eXFHZXphMVY0?oc=5",
+        "time": "2026-12-22T17:50:05+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
         "title": "OPPO A7 Ultra 5G फोन 12000mAh बैटरी के साथ 24 दिसंबर को होगा चीन में लॉन्च",
         "summary": "OPPO A7 Ultra 5G फोन 12000mAh बैटरी के साथ 24 दिसंबर को होगा चीन में लॉन्च 91Mobiles OPPO के नए फोन में मिलेगी 12,000mAh की बैटरी, 24 दिसंबर को लॉन्च AajTak OPPO A7 Ultra 24 दिसंबर को होगा लॉन्च, मिलेगी 12000mAh बैटरी, 7",
         "source": "91Mobiles",
@@ -537,18 +545,18 @@
       },
       {
         "title": "5 जनवरी को भारत में लॉन्च होगा Redmi Note 17 Aura Edition, कीमत भी हुई लीक",
-        "summary": "5 जनवरी को भारत में लॉन्च होगा Redmi Note 17 Aura Edition, कीमत भी हुई लीक India TV Hindi रेडमी ने इंडिया में टीज़ किया नया स्मार्टफोन, Redmi Note 17 5G Aura Edition नाम से हो सकता है लॉन्च 91Mobiles Redmi का कर्व्ड AMOL",
+        "summary": "रेडमी अपना नया स्मार्टफोन 'Redmi Note 17 Aura Edition' आगामी 5 जनवरी को भारत में लॉन्च करने जा रहा है। लॉन्च से पहले ही इस फोन की कीमत और स्पेसिफिकेशन्स लीक हो गए हैं।",
         "source": "India TV Hindi",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGhjX1BQNDZtZkNjS2FNb3NMSjFRMlVwa1ZaX01UOU9kUHZKaGhkZjhOb3pLYjFUNk5kZnk5QzhVMl81RDlZd3g0dHRyenF0MGtxdzhPNW1WeGxLVUx4SHRLbUxWLWttS29JVExxaGNrSUlPV2JlTVhveGJ6bk1WamF0MXJreFFqUEhzaU1BYXhUajlZOFRLbzhVMWI4XzVFRGZDNHg0SE96cEVLVkdtM3FnS0MzY1Fnb1FnTXgzVkpMeVHSAcgBQVVfeXFMTTFaSlBhUE1WWFU2SVZqOGxCVGtoOWl1OHNubHNzNFh6WnNMTTJhcUd5LXRhRFBaWkpXS3NHNFNXZXQtLXN0UjlIekNHTkVJNzNhOUd2LWEwTjh5RDlpSWFMU295OURndnVNN3VyX2FyRHJlWFo2aFlDYWsyVExCdmoyczEyTmRzSi1veDZNd1B3cTUzTVJPZGhzX0lJbXRNeDRIaG1HS0s5cm1ZNWVyQTVzUlVtNEh6SWJLTGhRLWtSUG9oenlCMjk?oc=5",
         "time": "2026-12-22T10:06:24+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
-        "title": "सैमसंग और एप्पल ने अचानक फोल्डेबल फोन को लेकर अपनी महत्वाकांक्षाओं को क्यों कम कर दिया है?",
-        "summary": "सैमसंग और एप्पल ने अचानक फोल्डेबल फोन को लेकर अपनी महत्वाकांक्षाओं को क्यों कम कर दिया है? Vietnam.vn",
-        "source": "Vietnam.vn",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkdUcjVsRE1uclFNbGkyQXpuS25KeXQtNWNVWTVtZU5oMk93YU9pelJ3ZWNiVElBemNaQVlOcUZqdkFIbzdrRks0VHoxSjRIcV84eEdnamthX09xZzJ5Z0dwdGFaQjlOd0dUTDFBYXJuem5CYTNUOW14QWhFQUlGZDBFb3hZWl9keTFGbmxEaGF0aW5rTHc?oc=5",
-        "time": "2026-12-22T13:15:30+00:00",
+        "title": "Phone Shipment : महंगे होंगे फोल्डेबल फोन? Samsung-Apple ने घटाया 2027 का टारगेट",
+        "summary": "Phone Shipment : महंगे होंगे फोल्डेबल फोन? Samsung-Apple ने घटाया 2027 का टारगेट ABP News",
+        "source": "ABP News",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFhfaTgzYmFIYi1rb09HTWNydkJiU3BfMXRDT1ZRWFNERmt1d1IybEZncF9GQW5WamVZR2VuMDh5dXlrQnE3SGhCdFdGTE5WZ0RkbkIxZ2tfOWNYZ1JCY2lpMi1lN3BjOFJUejdlV3kxV1RuNnNFdmQ2aTcwV1U0Qnp6aW90bHBXQlF3d3JJZURVMzhhT2pFbGxHV0w2d2N4R2FianJSXzFiMDdhOTNvQjJyUnFKeEnSAbwBQVVfeXFMUE1WWkdXVzYzckh6NHFyemhkQ2NhZzdnZnp4YlBYeTlFR1FrQ08yMm1jYlNTRktDWnN0Z0ttY2YtYlNWMUNLTVlLc09sTEx2WFhMVUlkS29IMWFHY3pPYXg4OEZKWDJFN1M5WEQ2X2ZoUWs4dnpFcS13bGlKaGFMRjVGTDFpMjc2ZkZFeWlLOVRvTE9QMkNFZWVHWWN5SDkyMU4zaDVKWXFuMlc5VGR0TXR4Sm80UUY1LXZXQWw?oc=5",
+        "time": "2026-12-22T13:51:28+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -565,14 +573,6 @@
         "source": "91Mobiles",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejlSa0RlMHFhUmsxZzZBSUV2NlBJeUxYVjBlREw0RTNzYUZIYTZZb283VUhmYTRva01nRloxMVZ1SzVnS2pZa05WT3UyTnJIUjAyX3lCUVh5SWEtREkzek5pQmJTNWw2MHdMQUNzMHFpdTlMcEw4REtQLXcwdXFBbXhNMHFhVl9pUEVSNWpuekhiVWJyUWtZdXR0UV9EQklmQWtqaWNuN0tGZ9IBrwFBVV95cUxQQURkWEpobzk5VEtkd3dmbjJBTWFWZUkteHJ5aG1qMmZtOHFPTHNwLU9GZVQ3RXpNR0U4MHBtTVhXSnVNeHViZWVYUnhKRXVQRWRSRjhCWVpHaHNackFVNVVsWElhMFNJVFdzUVMxTGc5Y2ppZFAybWgwY0JIbDhHRDdYN0NNeUkzbm1nZFZuMUt5SUE1Sl9fejNNN3NUWVRQVlNfdFpzazI2eUZHSkZF?oc=5",
         "time": "2026-12-22T07:06:20+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "Google Fitbit Air क्यों है चर्चा में? बिना स्क्रीन के करता है हार्ट रेट और नींद की निगरानी, जानिए कीमत",
-        "summary": "Google Fitbit Air क्यों है चर्चा में? बिना स्क्रीन के करता है हार्ट रेट और नींद की निगरानी, जानिए कीमत Webdunia",
-        "source": "Webdunia",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQWF0bk9CMVJxU1liaDBzeVRZaGdMXzZzUE45T09naEFsOXhXRnhWRTB3Uk5RQlRzbGJPZGNQQUVucEFFdDFaNXd2N29MdF9DSUlpYzJzVUMtWUhyMXVqVHFIdmpmUlEtOWFzTzBMTHMwcWdWN0JmZ1h5c1czWVVJeHcxSzYwUTVBUmwtU0tHM2MwUWJobjJKZG1jaWIxeUJlbFI2S0hNdjNObzNLX05rUFV1WdIBuwFBVV95cUxPMnM4MHlOUGtQVmFiWWpXLUdsd1ZzcjhyV1pIQnpwV3VvclRBZlBOYVVaanNvUzAtb3UzOGlwMm5uUWxlMWlKSXlNUUVMSVlWYi02ZjhKeXJQQ2EtZ3NYREpNX0M4Z0ZhaUdYX0JnUEJMY0daS1lTeFVSVHdneHJ3SEdvMDBTX1pwaXd3U25pNVRWdUpIVGNhQ1FsZURUdnhjeFg5NDJKdzdTQXpSdTBrOVgzc2d6aHAwYnpv?oc=5",
-        "time": "2026-12-22T10:45:00+00:00",
         "category": "टेक्नोलॉजी"
       }
     ]
