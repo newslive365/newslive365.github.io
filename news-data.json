@@ -1,22 +1,62 @@
 {
-  "updated": "2026-12-23T23:34:04.433602+05:30",
+  "updated": "2026-12-24T00:53:09.044829+05:30",
   "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
+        "title": "बंगाल: पत्थर कारोबारी तुलु मंडल दिल्ली से गिरफ्तार, रिश्तेदार के घर से मिले 28.5 करोड़ रुपये और 15 किलो सोना",
+        "summary": "बंगाल पुलिस ने फरार चल रहे पत्थर कारोबारी तुलु मंडल को दिल्ली से गिरफ्तार कर लिया है। उसके रिश्तेदार के घर से 28.5 करोड़ रुपये नकद और 15 किलो सोना बरामद हुआ है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/west-bengal-birbhum-stone-trader-tulu-mondal-arrested-in-delhi-2026-12-24",
+        "time": "2026-12-23T19:22:48.304033+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "रिपोर्ट: 26 दिसंबर को जमीन के रास्ते बांग्लादेश लौटेंगी शेख हसीना, अवामी लीग के नेताओं ने भी बुक कराई फ्लाइट",
+        "summary": "रिपोर्ट के मुताबिक, शेख हसीना 26 दिसंबर को सड़क मार्ग से बांग्लादेश लौट सकती हैं, जिसके स्वागत में दो लाख समर्थकों के जुटने का दावा किया गया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/sheikh-hasina-s-bangladesh-return-two-million-supporters-expected-to-welcome-her-aide-claims-2026-12-23",
+        "time": "2026-12-23T19:22:48.304076+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "दिल्ली-एनसीआर में घना कोहरा: 33 उड़ानें रद्द, 167 में देरी, आईजीआई एयरपोर्ट पर विमानों का परिचालन प्रभावित",
+        "summary": "दिल्ली-एन",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/delhi-ncr/33-flights-cancelled-167-delayed-in-delhi-due-to-fog-2026-12-23",
+        "time": "2026-12-23T19:22:48.304094+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "अमर उजाला से विशेष बातचीत में मंत्री संजय निषाद बोले: अभी तक भाजपा के साथ, धोखा दिया तो नुकसान उठाना पड़ेगा",
+        "summary": "अमर उजाला से बातचीत में मंत्री संजय निषाद ने कहा कि वे फिलहाल भाजपा के साथ हैं, लेकिन समाज के हितों की अनदेखी करने पर भाजपा को इसका भारी नुकसान उठाना पड़ेगा।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/delhi-ncr/noida/amar-ujala-exclusive-interview-nishad-party-president-sanjay-nishad-shared-his-candid-views-2026-12-23",
+        "time": "2026-12-23T19:22:48.304110+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "पीएम मोदी से मिले कैप्टन स्मित मच्छार: प्रधानमंत्री बोले- इनके साहस की कोई ऊंचाई नहीं; तारीफ में और क्या कहा?",
+        "summary": "प्रधानमंत्री मोदी ने कैप्टन स्मित मच्छार से मुलाकात कर उनके अदम्य साहस की सराहना की है। घायल होने के बावजूद उन्होंने सूझबूझ से 174 यात्रियों की जान बचाई थी।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/pm-narendra-modi-calls-captain-smit-machchhar-a-hero-praises-his-courage-2026-12-23",
+        "time": "2026-12-23T19:22:48.304127+00:00",
+        "category": "होम"
+      },
+      {
         "title": "बंगाल: चिनाकुड़ी खदान हादसे पर राहुल गांधी के बयान को शुभेंदु अधिकारी ने बताया भ्रामक, मुआवजे पर क्या कहा?",
-        "summary": "पश्चिम बंगाल के चिनाकुड़ी खदान हादसे पर राहुल गांधी के बयान को शुभेंदु अधिकारी ने भ्रामक बताया है। उन्होंने हादसे के बाद दिए गए मुआवजे के दावों का खंडन किया है।",
+        "summary": "भाजपा नेता शुभेंदु अधिकारी ने राहुल गांधी के चिनाकुड़ी खदान हादसे पर दिए गए मुआवजे के बयान को भ्रामक और गलत बताया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/suvendu-adhikari-calls-rahul-gandhi-claims-on-chinakuri-mine-blast-compensation-misleading-2026-12-23",
-        "time": "2026-12-23T18:03:40.837876+00:00",
+        "time": "2026-12-23T19:22:48.304143+00:00",
         "category": "होम"
       },
       {
         "title": "नगर निगम चुनाव: चंडीगढ़ में रिकॉर्डतोड़ वोटिंग, युवा, महिला और बुजुर्गों ने रच दिया इतिहास",
-        "summary": "चंडीगढ़ नगर निगम चुनाव में इस बार रिकॉर्डतोड़ मतदान हुआ है, जिसमें युवा, महिला और बुजुर्ग मतदाताओं ने बढ़-चढ़कर हिस्सा लेकर नया इतिहास रच दिया है।",
+        "summary": "चंडीगढ़ नगर निगम चुनाव में इस बार रिकॉर्डतोड़ मतदान हुआ है, जिसमें युवा, महिला और बुजुर्गों ने बढ़-चढ़कर हिस्सा लेकर नया इतिहास रच दिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/punjab/chandigarh-punjab/30-year-record-broken-in-chandigarh-municipal-corporation-elections-2026-12-23",
-        "time": "2026-12-23T18:03:40.837924+00:00",
+        "time": "2026-12-23T19:22:48.304156+00:00",
         "category": "होम"
       },
       {
@@ -24,155 +64,123 @@
         "summary": "उत्तर प्रदेश में बेसिक शिक्षा परिषद ने परिषदीय विद्यालयों की वार्षिक परीक्षाओं का कार्यक्रम जारी कर दिया है, जो 19 फरवरी से शुरू होंगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/lucknow/up-annual-examinations-for-council-schools-to-begin-on-february-19-basic-education-council-releases-schedule-2026-12-23",
-        "time": "2026-12-23T18:03:40.837949+00:00",
+        "time": "2026-12-23T19:22:48.304170+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "बीएस-7 लागू करने के लिए ऑटो कंपनियों ने मांगा और वक्त: अप्रैल 2029 से पैसेंजर वाहनों की शुरुआत का प्रस्ताव",
+        "summary": "ऑटोमोबाइल कंपनियों ने देश में बीएस-7 उत्सर्जन मानक लागू करने के लिए और समय की मांग की है। इसके तहत पैसेंजर वाहनों में इन्हें अप्रैल 2029 से शुरू करने का प्रस्ताव दिया गया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/automobiles/auto-companies-seek-more-time-for-bs-vii-transition-passenger-vehicle-rollout-planned-from-april-2029-2026-12-23",
+        "time": "2026-12-23T19:22:48.304191+00:00",
         "category": "होम"
       },
       {
         "title": "नसीरुद्दीन शाह: 'धुरंधर' पर बयान देकर घिरे एक्टर, रजा मुराद और गजेंद्र चौहान ने जाहिर की नाराजगी; कही बड़ी बात",
-        "summary": "अभिनेता नसीरुद्दीन शाह द्वारा फिल्म",
+        "summary": "अभिनेता नसीरुद्दीन शाह द्वारा 'धुरंधर' फिल्म पर दिए गए बयान के बाद विवाद बढ़ गया है। रजा मुराद और गजेंद्र चौहान समेत कई कलाकारों ने उनकी टिप्पणी पर कड़ी नाराजगी जताई है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/naseeruddin-shah-faces-criticism-over-dhurandhar-remarks-raza-murad-and-gajendra-chauhan-react-2026-12-23",
-        "time": "2026-12-23T18:03:40.837974+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "पीएम मोदी और शमी की मुलाकात: भारतीय तेज गेंदबाज ने जताया प्रधानमंत्री का आभार, हापुड़ रैली में हुए थे शामिल",
-        "summary": "भारतीय तेज गेंदबाज मोहम्मद शमी ने हापुड़ रैली के दौरान पीएम नरेंद्र मोदी से मुलाकात की और उनके प्रोत्साहन के लिए आभार जताया।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/cricket/cricket-news/indian-cricketer-mohammed-shami-reaction-on-meeting-pm-narendra-modi-in-hapur-share-social-media-post-2026-12-23",
-        "time": "2026-12-23T18:03:40.837992+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "Year Ender: 2026 में रहा उतार-चढ़ाव वाला माहौल, क्या नए साल में मिलेगा मजबूत रिटर्न; जानिए बाजार का पूरा गणित",
-        "summary": "साल 2026 के उतार-चढ़ाव के बाद, विशेषज्ञों का अनुमान है कि 2027 में शेयर बाजार 12-16% तक का मजबूत रिटर्न दे सकता है और निफ्टी 29,500 तक पहुंच सकता है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/business/business-diary/year-ender-2026-nifty-could-surge-15-to-29-500-on-corporate-earnings-experts-forecast-12-16-returns-2026-12-23",
-        "time": "2026-12-23T18:03:40.838012+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "चौधरी चरण सिंह: बेटे अजीत को राजनीति में उतारने के थे खिलाफ, अब तीसरी पीढ़ी सियासत में; परिवार में और कौन-कौन?",
-        "summary": "चौधरी चरण सिंह अपने बेटे अजीत सिंह को राजनीति में लाने के खिलाफ थे, लेकिन आज",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/chaudhary-charan-singh-family-tree-ajit-singh-jayant-singh-bkd-rld-political-history-explainer-news-2026-12-23",
-        "time": "2026-12-23T18:03:40.838026+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "रामपुर: ओवैसी पर भड़के आजम खां, बोले- सूदखोरी के कारोबार पर लगाएं ताला, अल्लाह और जनता से मांगें माफी",
-        "summary": "सपा नेता आजम खान ने असदुद्दीन ओवैसी के बयान पर तीखा हमला बोला है। उन्होंने ओवैसी को सूदखोरी का कारोबार बंद कर अल्लाह और जनता से माफी मांगने की सलाह दी है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/uttar-pradesh/moradabad/rampur-azam-lashes-out-at-owaisi-says-shut-down-usury-business-seek-forgiveness-from-allah-and-public-2026-12-23",
-        "time": "2026-12-23T18:03:40.838045+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "यूपी चुनाव: सपा-कांग्रेस गठबंधन के सवाल पर अखिलेश बोले- जल्द होगा फैसला; किसानों के मुद्दे पर भाजपा को घेरा",
-        "summary": "सपा प्रमुख अखिलेश यादव ने कहा है कि कांग्रेस के साथ गठबंधन पर फैसला जल्द होगा। साथ ही, उन्होंने किसानों के मुद्दों को लेकर भाजपा सरकार को आड़े हाथों लिया।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/delhi-ncr/ghaziabad/on-question-of-an-sp-congress-alliance-akhilesh-said-a-decision-will-be-taken-soon-2026-12-23",
-        "time": "2026-12-23T18:03:40.838058+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "बॉक्स ऑफिस: 500 करोड़ की दहलीज पर 'एवेंजर्स डूम्सडे', 'ड्यून पार्ट 3' की हालत सुस्त; जानें बुधवार की कमाई",
-        "summary": "सिनेमाघरों में रिलीज के एक हफ्ते बाद 'एवेंजर्स डूम्सडे' 500 करोड़ की कमाई के करीब पहुंच गई है, जबकि 'ड्यून पार्ट 3' का प्रदर्शन सुस्त बना हुआ है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/entertainment/hollywood/box-office-collection-avengers-doomsday-nears-500-crore-in-india-dune-part-3-struggles-on-wednesday-2026-12-23",
-        "time": "2026-12-23T18:03:40.838076+00:00",
+        "time": "2026-12-23T19:22:48.304210+00:00",
         "category": "होम"
       }
     ],
     "india": [
       {
-        "title": "महाराष्ट्र: भिवंडी में अवैध रूप से रह रहे 10 बांग्लादेशी पकड़े गए, गांजा-जहरीला घोल भी बरामद; क्या बोली पुलिस?",
-        "summary": "महाराष्ट्र के भिवंडी में पुलिस ने अवैध रूप से रह रहे 10 बांग्लादेशी नागरिकों को गिरफ्तार किया है। उनके पास से 1.42 लाख रुपये मूल्य का गांजा और नशीला घोल भी बरामद हुआ है।",
+        "title": "बंगाल: पत्थर कारोबारी तुलु मंडल दिल्ली से गिरफ्तार, रिश्तेदार के घर से मिले 28.5 करोड़ रुपये और 15 किलो सोना",
+        "summary": "बंगाल पुलिस ने फरार पत्थर कारोबारी तुलु मंडल को दिल्ली से गिरफ्तार कर लिया है। उसके एक रिश्तेदार के घर से 28.5 करोड़ रुपये नकद और 15 किलो सोना बरामद हुआ है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/west-bengal-birbhum-stone-trader-tulu-mondal-arrested-in-delhi-2026-12-24",
+        "time": "2026-12-23T19:22:48.658878+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "पढ़ें 24 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
+        "summary": "24 दिसंबर के मुख्य समाचारों में देश, दुनिया, खेल और मनोरंजन समेत सभी प्रमुख क्षेत्रों की ताजा और ब्रेकिंग खबरें लाइव अपडेट के साथ यहाँ पढ़ें।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-24",
+        "time": "2026-12-23T19:22:48.658912+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "महाराष्ट्र: भिवंडी में अवैध रूप से रह रहे 10 बांग्लादेशी पकड़े गए, गांजा-ज्वलनशील घोल बरामद; क्या बोली पुलिस?",
+        "summary": "महाराष्ट्र के भिवंडी में पुलिस ने अवैध रूप से रह रहे 10 बांग्लादेशी नागरिकों को गिरफ्तार किया है। आरोपियों के पास से 1.42 लाख रुपये का गांजा और ज्वलनशील घोल भी बरामद किया गया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/10-bangladeshi-nationals-held-in-maharashtra-s-bhiwandi-city-drugs-worth-rs-1-42-lakh-seized-2026-12-23",
-        "time": "2026-12-23T18:03:41.121448+00:00",
+        "time": "2026-12-23T19:22:48.658931+00:00",
         "category": "देश"
       },
       {
         "title": "'दूसरों को बच्चे पैदा करने की सलाह क्यों?': राज ठाकरे ने आरएसएस प्रमुख को घेरा, जनसंख्या नियंत्रण पर उठाए सवाल",
-        "summary": "राज ठाकरे ने आरएसएस प्रमुख मोहन भागवत के तीन बच्चे पैदा करने वाले बयान पर तीखा पलटवार किया है। उन्होंने देश में जनसंख्या नियंत्रण और परिसीमन के मुद्दों को लेकर सवाल उठाए हैं।",
+        "summary": "मनसे प्रमुख राज ठाकरे ने आरएसएस प्रमुख मोहन भागवत के तीन बच्चे पैदा करने के बयान पर कड़ा पलटवार करते हुए जनसंख्या नियंत्रण और परिसीमन के मुद्दों पर तीखे सवाल उठाए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/raj-thackeray-slams-mohan-bhagwat-three-child-advice-questions-population-control-policy-2026-12-23",
-        "time": "2026-12-23T18:03:41.121519+00:00",
+        "time": "2026-12-23T19:22:48.658947+00:00",
         "category": "देश"
       },
       {
         "title": "महिला सशक्तीकरण: प्रियांक खरगे बोले- चार बार पत्नी का नाम छिपाया, मोदी किस मुंह से देंगे सीख, विवाद क्यों?",
-        "summary": "कांग्रेस मंत्री प्रियांक खरगे ने पीएम मोदी द्वारा चुनावी हलफनामों में पत्नी का नाम छिपाए जाने पर सवाल उठाते हुए महिला सशक्तीकरण के मुद्दे पर तीखा हमला बोला है।",
+        "summary": "कांग्रेस नेता प्रियांक खरगे ने पीएम मोदी द्वारा चुनावी हलफनामों में पत्नी का नाम छिपाए जाने पर सवाल उठाते हुए महिला सशक्तीकरण के मुद्दे पर तीखा हमला बोला है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/priyank-kharge-attacks-pm-modi-over-womens-empowerment-wife-name-in-election-affidavits-2026-12-23",
-        "time": "2026-12-23T18:03:41.121541+00:00",
+        "time": "2026-12-23T19:22:48.658962+00:00",
         "category": "देश"
       },
       {
         "title": "थरूर ने केंद्र पर साधा निशाना: दिमागी नक्सल शब्द पर भड़के; राहुल के दौरे के बाद गंगाजल छिड़कने पर क्या कहा?",
-        "summary": "शशि थरूर ने केंद्र सरकार पर फैसलों में देरी का आरोप लगाया और 'दिमागी नक्सल' शब्द पर तीखी आपत्ति जताई। साथ ही, उन्होंने राहुल गांधी के दौरे के बाद गंगाजल छिड़कने की घटना पर भी अपनी प्रतिक्रिया दी।",
+        "summary": "कांग्रेस सांसद शशि थरूर ने केंद्र सरकार पर फैसलों में देरी का आरोप लगाते हुए 'दिमागी नक्सल' टिप्पणी पर नाराजगी जताई और विभिन्न विकास मुद्दों पर अपनी बात रखी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/shashi-tharoor-targets-nda-government-over-delayed-decisions-aiims-demand-and-tribal-issues-2026-12-23",
-        "time": "2026-12-23T18:03:41.121561+00:00",
+        "time": "2026-12-23T19:22:48.658976+00:00",
         "category": "देश"
       },
       {
         "title": "आसनसोल खदान हादसा: हर प्रभावित परिवार को मिलेंगे 99 लाख रुपये, राहुल गांधी के आरोपों पर कोयला मंत्री का जवाब",
-        "summary": "आसनसोल खदान हादसे पर राजनीति तेज होने के बीच, कोयला मंत्री जी. किशन रेड्डी ने हर प्रभावित परिवार को 99 लाख रुपये मुआवजा और स्थायी नौकरी देने का एलान किया है।",
+        "summary": "आसनसोल खदान हादसे पर राजनीति के बीच, कोयला मंत्री जी. किशन रेड्डी ने प्रत्येक प्रभावित परिवार को 99 लाख रुपये की सहायता और स्थायी रोजगार देने का ऐलान किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/every-affected-family-to-get-rs-99-lakh-and-permanent-jobs-says-minister-2026-12-23",
-        "time": "2026-12-23T18:03:41.121582+00:00",
+        "time": "2026-12-23T19:22:48.658992+00:00",
         "category": "देश"
       },
       {
         "title": "'यह घिनौनी आक्रामकता, शांति के लिए खतरा': हमले के बाद पाकिस्तान पर बरसा भारत; अफगानिस्तान के लिए उठाई आवाज",
-        "summary": "भारत ने पाकिस्तान द्वारा अफगानिस्तान में किए गए हवाई हमलों की कड़ी निंदा की है, जिसमें महिलाओं और बच्चों समेत कई मासूमों की जान चली गई है। भारत ने इसे घिनौनी आक्रामकता बताते हुए वैश्विक शांति के लिए बड़ा खतरा करार दिया है।",
+        "summary": "Pakistan Airstrikes Afghanistan India Condemns Civilian Deaths पाकिस्तान के बम अफगानिस्तान के घरों पर गिरे और जान गई महिलाओं-बच्चों समेत मासूमों की। संयुक्त राष्ट्र ने आठ मौतों की पुष्टि की, तालिबान ने 12 लोगों के मारे ज",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/pakistan-airstrikes-afghanistan-india-condemns-civilian-deaths-2026-12-23",
-        "time": "2026-12-23T18:03:41.121598+00:00",
+        "time": "2026-12-23T19:22:48.659005+00:00",
         "category": "देश"
       },
       {
         "title": "चौधरी चरण सिंह: बेटे अजीत को राजनीति में उतारने के थे खिलाफ, अब तीसरी पीढ़ी सियासत में; परिवार में और कौन-कौन?",
-        "summary": "चौधरी चरण सिंह अपने बेटे अजीत सिंह को राजनीति में लाने के खिलाफ थे, लेकिन आज उनके परिवार की तीसरी पीढ़ी भी सियासत में सक्रिय है।",
+        "summary": "बटाईदार किसान के घर से देश की सबसे बड़ी पंचायत तक: पढ़ें चौधरी चरण सिंह की 3 पीढ़ियों की पूरी कहानी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/chaudhary-charan-singh-family-tree-ajit-singh-jayant-singh-bkd-rld-political-history-explainer-news-2026-12-23",
-        "time": "2026-12-23T18:03:41.121612+00:00",
+        "time": "2026-12-23T19:22:48.659017+00:00",
         "category": "देश"
       },
       {
         "title": "फास्ट ट्रैक इमिग्रेशन: 14 हवाई अड्डों पर आव्रजन मंजूरी का औसत समय घटा, पहले ढाई-तीन मिनट तो अब लग रहे 30 सेकंड",
-        "summary": "फास्ट ट्रैक इमिग्रेशन योजना से देश के 14 हवाई अड्डों पर आव्रजन मंजूरी का समय ढाई-तीन मिनट से घटकर मात्र 30 सेकंड रह गया है। इस सुविधा का अब तक 12.74 लाख से अधिक यात्री लाभ उठा चुके हैं।",
+        "summary": "14 एयरपोर्ट पर लागू एफटीआई-टीटीपी ने अंतरराष्ट्रीय यात्रियों की इमिग्रेशन क्लीयरेंस तेज कर दी है। गृह मंत्रालय के अनुसार, समय तीन मिनट से घटकर 30 सेकंड हुआ और 12.74 लाख से अधिक लोगों ने पंजीकरण कराया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/fast-track-immigration-cuts-clearance-time-from-2-5-minutes-to-30-seconds-at-14-airports-2026-12-23",
-        "time": "2026-12-23T18:03:41.121630+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "जनगणना 2027: अब 21 तरह की दिव्यांगताओं की होगी गिनती, थैलेसीमिया-सिकल सेल भी शामिल; क्या-क्या बदला?",
-        "summary": "वर्ष 2027 की जनगणना में दिव्यांगता का दायरा बढ़ाया जाएगा। अब इसमें 9 श्रेणियों के तहत थैलेसीमिया और सिकल सेल समेत 21 प्रकार की दिव्यांगताओं को शामिल किया गया है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/census-2027-to-cover-21-disabilities-under-nine-categories-including-thalassemia-haemophilia-and-sickle-cell-d-2026-12-23",
-        "time": "2026-12-23T18:03:41.121648+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "पीएम मोदी से मिले कैप्टन स्मित मच्छार: प्रधानमंत्री बोले- इनके साहस की कोई ऊंचाई नहीं; तारीफ में और क्या कहा?",
-        "summary": "पीएम मोदी ने फ्लाइट में चाकू से हमले के बावजूद जान की परवाह न कर 174 यात्रियों की जान बचाने वाले साहसी पायलट कैप्टन स्मित मच्छार से मुलाकात कर उनकी जमकर सराहना की।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/pm-narendra-modi-calls-captain-smit-machchhar-a-hero-praises-his-courage-2026-12-23",
-        "time": "2026-12-23T18:03:41.121665+00:00",
+        "time": "2026-12-23T19:22:48.659032+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
+        "title": "रिपोर्ट: 26 दिसंबर को जमीन के रास्ते बांग्लादेश लौटेंगी शेख हसीना, अवामी लीग के नेताओं ने भी बुक कराई फ्लाइट",
+        "summary": "Sheikh Hasina's Bangladesh Return: Two Million Supporters Expected to Welcome Her, Aide Claims",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/sheikh-hasina-s-bangladesh-return-two-million-supporters-expected-to-welcome-her-aide-claims-2026-12-23",
+        "time": "2026-12-23T19:22:49.005427+00:00",
+        "category": "दुनिया"
+      },
+      {
         "title": "यूक्रेन पर रूस का बड़ा हमला जारी: 30 मिसाइलें और 140 से ज्यादा ड्रोन हमले, अब तक नौ लोगों की मौत",
         "summary": "रूस ने यूक्रेन के शहरों, ऊर्जा और परिवहन ढांचे पर लगातार हमले किए। विदेश मंत्रालय के अनुसार जापोरिज्जिया में सात और कीव में दो लोगों की जान गई, जबकि 20 से अधिक आवासीय इमारतें क्षतिग्रस्त हुईं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/russia-s-massive-assault-on-ukraine-continues-killing-nine-in-missile-and-drone-strikes-2026-12-23",
-        "time": "2026-12-23T18:03:41.456872+00:00",
+        "time": "2026-12-23T19:22:49.005461+00:00",
         "category": "दुनिया"
       },
       {
@@ -180,15 +188,15 @@
         "summary": "बांग्लादेश में हिंसा के बीच प्रधानमंत्री तारिक रहमान ने राष्ट्रीय सुरक्षा पर कोई समझौता न करने की बात कही। सरकार ने शेख हसीना और अवामी लीग पर हिंसा भड़काने के आरोप लगाए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladesh-pm-tarique-rahman-says-no-compromise-on-national-security-amid-deadly-unrest-2026-12-23",
-        "time": "2026-12-23T18:03:41.456912+00:00",
+        "time": "2026-12-23T19:22:49.005478+00:00",
         "category": "दुनिया"
       },
       {
         "title": "पश्चिम एशिया तनाव: होर्मुज स्ट्रेट में बारूदी सुरंगों से टकराए दो तेल टैंकर, धमाकों के बाद लगी आग",
-        "summary": "पश्चिम एशिया में तनाव बढ़ गया है जब होर्मुज स्ट्रेट में बारूदी सुरंगों से टकराकर दो तेल टैंकरों में भीषण धमाके और आग लग गई। आईआरजीसी ने जहाजों पर नियमों के उल्लंघन का आरोप लगाया है।",
+        "summary": "ईरान के होर्मुज स्ट्रेट में बारूदी सुरंगों से टकराकर दो तेल टैंकरों में धमाके और आग लग गई। आईआरजीसी ने अमेरिकी सुरक्षा में चल रहे जहाजों पर नियम उल्लंघन का आरोप लगाते हुए समुद्री यातायात केंद्र से समन्वय की अपील की।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/two-oil-tankers-hit-sea-mines-in-strait-of-hormuz-catch-fire-after-explosions-2026-12-23",
-        "time": "2026-12-23T18:03:41.456936+00:00",
+        "time": "2026-12-23T19:22:49.005495+00:00",
         "category": "दुनिया"
       },
       {
@@ -196,7 +204,7 @@
         "summary": "पाकिस्तान की गीदड़भभकी: ख्वाजा आसिफ बोले- भारत के खिलाफ हमले का विकल्प खुला, विदेश मंत्रालय ने दिया करारा जवाब",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/pakistan-defence-minister-khawaja-asif-threatens-military-action-against-india-over-reko-diq-attack-2026-12-23",
-        "time": "2026-12-23T18:03:41.456949+00:00",
+        "time": "2026-12-23T19:22:49.005506+00:00",
         "category": "दुनिया"
       },
       {
@@ -204,7 +212,7 @@
         "summary": "North Korea lashes out Japan new defense policy, threatens target entire archipelago; what is the reason?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/north-korea-lashes-out-japan-new-defense-policy-threatens-target-entire-archipelago-what-is-the-reason-2026-12-23",
-        "time": "2026-12-23T18:03:41.456962+00:00",
+        "time": "2026-12-23T19:22:49.005517+00:00",
         "category": "दुनिया"
       },
       {
@@ -212,7 +220,7 @@
         "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप और इस्राइल के नए प्रधानमंत्री गादी आइजेनकोट की मार-ए-लागो में हुई मुलाकात पर पूरी दुनिया की नजरें टिकी थीं",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/video/world/major-decision-on-iran-during-trump-eisenkot-meeting-a-setback-for-netanyahu-2026-12-23",
-        "time": "2026-12-23T18:03:41.456977+00:00",
+        "time": "2026-12-23T19:22:49.005530+00:00",
         "category": "दुनिया"
       },
       {
@@ -220,7 +228,7 @@
         "summary": "Sheikh Hasina Bangladesh return Updates Tarique Rahman close Rashed Khan claim former PM return from border",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/sheikh-hasina-bangladesh-return-updates-tarique-rahman-close-rashed-khan-claim-former-pm-return-from-border-2026-12-23",
-        "time": "2026-12-23T18:03:41.456993+00:00",
+        "time": "2026-12-23T19:22:49.005542+00:00",
         "category": "दुनिया"
       },
       {
@@ -228,7 +236,7 @@
         "summary": "Pakistan Airstrikes on Afghanistan many Killed Including Women and Children Why Tensions Rising",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/pakistan-airstrikes-on-afghanistan-many-killed-including-women-and-children-why-tensions-rising-2026-12-23",
-        "time": "2026-12-23T18:03:41.457007+00:00",
+        "time": "2026-12-23T19:22:49.005554+00:00",
         "category": "दुनिया"
       },
       {
@@ -236,15 +244,7 @@
         "summary": "US-China AI Chip War Who Will Gain Upper Hand US Tightens Export Rules, China Warns of Retaliation",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/us-china-ai-chip-war-who-will-gain-upper-hand-us-tightens-export-rules-china-warns-of-retaliation-2026-12-23",
-        "time": "2026-12-23T18:03:41.457021+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "ट्रंप-आइजेनकोट मुलाकात: ईरान पर सैन्य कार्रवाई को लेकर क्या बड़े संकेत? गाजा से लेकर सीरिया तक हुई चर्चा",
-        "summary": "Trump-Eisenkot Meeting: What Are the Key Signals on Military Action Against Iran? Talks to Cover Gaza to Syria",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/trump-eisenkot-meeting-what-are-the-key-signals-on-military-action-against-iran-talks-to-cover-gaza-to-syria-2026-12-23",
-        "time": "2026-12-23T18:03:41.457035+00:00",
+        "time": "2026-12-23T19:22:49.005565+00:00",
         "category": "दुनिया"
       }
     ],
@@ -254,15 +254,15 @@
         "summary": "Rajya Sabha, National Anti-Doping Amendment Bill 2026, Doping राज्यसभा ने राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 को ध्वनिमत से पारित कर दिया। विधेयक को प्रवर समिति के पास भेजने का विपक्ष का प्रस्ताव खारिज हो गया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/rajya-sabha-passes-the-national-anti-doping-amendment-bill-2026-by-voice-vote-know-all-details-2026-12-23",
-        "time": "2026-12-23T18:03:41.505823+00:00",
+        "time": "2026-12-23T19:22:49.382211+00:00",
         "category": "खेल"
       },
       {
         "title": "निशानेबाजी चैंपियनशिप: मेघना ने मेहुली को हराकर 10 मीटर एयर राइफल में जीता स्वर्ण, महज 0.2 अंक का रहा फासला",
-        "summary": "रेलवे की मेघना एम. सज्जनार ने राष्ट्रीय निशानेबाजी चैंपियनशिप की 10 मीटर एयर राइफल स्पर्धा में अपनी साथी मेहुली घोष को 0.2 अंकों से हराकर स्वर्ण पदक अपने नाम किया।",
+        "summary": "Meghana M Sajjanar, Mehuli Ghosh, National Shooting Championship रेलवे की मेघना एम. सज्जनार ने राष्ट्रीय निशानेबाजी चैंपियनशिप में महिला 10 मीटर एयर राइफल का स्वर्ण पदक जीता। उन्होंने टीम साथी मेहुली घोष को 0.2 अंक से हर",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/meghana-m-sajjanar-beat-mehuli-ghosh-to-win-the-women-s-10m-air-rifle-gold-at-national-shooting-championship-2026-12-23",
-        "time": "2026-12-23T18:03:41.505858+00:00",
+        "time": "2026-12-23T19:22:49.382245+00:00",
         "category": "खेल"
       },
       {
@@ -270,7 +270,7 @@
         "summary": "Sunil Kumar, Nitesh Siwach, National Wrestling Championships सुनील कुमार और नितेश सिवाच ने राष्ट्रीय कुश्ती चैंपियनशिप में दमदार प्रदर्शन किया। सुनील कुमार ने ग्रीको-रोमन कुश्ती में 87 किग्रा वर्ग में स्वर्ण पदक जीता। वह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/sunil-kumar-wins-10th-national-gold-nitesh-siwach-clinches-fourth-title-at-national-wrestling-championships-2026-12-23",
-        "time": "2026-12-23T18:03:41.505879+00:00",
+        "time": "2026-12-23T19:22:49.382264+00:00",
         "category": "खेल"
       },
       {
@@ -278,7 +278,7 @@
         "summary": "Lodenga Ramu, Khelo India Youth Games 2026, Athletics, Telangana, 400m Race, 200m Race, 4x400m Relay, Indian Athletics, Youth Athletics, Asian Athletics Championships, Commonwealth Games 2030 मजदूर मां के संघर्ष और परिवा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/from-hardship-to-glory-ramu-wins-two-gold-medals-and-a-silver-at-khelo-india-youth-games-2026-2026-12-23",
-        "time": "2026-12-23T18:03:41.505900+00:00",
+        "time": "2026-12-23T19:22:49.382318+00:00",
         "category": "खेल"
       },
       {
@@ -286,7 +286,7 @@
         "summary": "Sports Ministry, MOC, Dipa Karmakar, Achanta Sharath Kamal ओलंपिक को होने में अभी करीब डेढ़ साल से अधिक का समय शेष है, लेकिन भारत ने इसकी तैयारियां शुरू कर दी हैं। इसी के तहत खेल मंत्रालय ने मिशन ओलंपिक सेल (एमओसी) का पु",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/sports-ministry-reconstituted-moc-with-an-eye-on-the-olympics-dipa-karmakar-and-achanta-sharath-kamal-included-2026-12-22",
-        "time": "2026-12-23T18:03:41.505920+00:00",
+        "time": "2026-12-23T19:22:49.382338+00:00",
         "category": "खेल"
       },
       {
@@ -294,15 +294,15 @@
         "summary": "PV Sindhu Celebrates 2nd Wedding Anniversary With Husband Venkata Datta Sai, Shares Heartfelt Post पीवी सिंधू की शादी की दूसरी सालगिरह: पति के लिए लिखा खास मैसेज, कहा- हर दुनिया में मैं तुम्हें ही चुनूंगी Read latest hin",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/sports/pv-sindhu-celebrates-2nd-wedding-anniversary-with-husband-venkata-datta-sai-shares-heartfelt-post-2026-12-22",
-        "time": "2026-12-23T18:03:41.505934+00:00",
+        "time": "2026-12-23T19:22:49.382351+00:00",
         "category": "खेल"
       },
       {
         "title": "रूसी खिलाड़ियों की भागीदारी पर विवाद: पेरिस में होने वाला फेंसिंग विश्व कप हुआ रद्द, महासंघ ने क्या कहा?",
-        "summary": "Fencing World Cup, Russian athletes, IOC रूसी और बेलारूसी खिलाड़ियों को राष्ट्रीय ध्वज, जर्सी और राष्ट्रगान के साथ खेलने की अनुमति देने के अंतरराष्ट्रीय फेंसिंग महासंघ के फैसले के बाद फ्रांस ने पेरिस फेंसिंग विश्व कप रद्",
+        "summary": "रूसी खिलाड़ियों की भागीदारी पर विवाद के चलते पेरिस में होने वाला फेंसिंग विश्व कप रद्द कर दिया गया है। यह फैसला अंतरराष्ट्रीय महासंघ द्वारा रूस और बेलारूस के एथलीटों को अनुमति दिए जाने के बाद लिया गया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/fencing-world-cup-in-france-was-canceled-over-russian-athletes-participation-all-you-need-to-know-2026-12-22",
-        "time": "2026-12-23T18:03:41.505951+00:00",
+        "time": "2026-12-23T19:22:49.382365+00:00",
         "category": "खेल"
       },
       {
@@ -310,7 +310,7 @@
         "summary": "Year Ender 2026, Mirabai Chanu, Asiad, Indian weightlifting भारत की स्टार भारोत्तोलक मीराबाई चानू के लिए साल 2026 यादगार रहा। मीराबाई ने इस साल राष्ट्रमंडल खेलों में स्वर्ण पदक की हैट्रिक पूरी की, जबकि एशियन गेम्स में पद",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/sports/year-ender-2026-mirabai-chanu-asiad-breakthrough-highlight-of-indian-weightlifting-doping-woes-persist-2026-12-22",
-        "time": "2026-12-23T18:03:41.505977+00:00",
+        "time": "2026-12-23T19:22:49.382380+00:00",
         "category": "खेल"
       },
       {
@@ -318,7 +318,7 @@
         "summary": "Nasser hussain elected rugby india president replaces rahul bose भारतीय रग्बी को मिला नया अध्यक्ष: पूर्व कप्तान नासिर हुसैन संभालेंगे कमान, राहुल बोस की लेंगे जगह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/nasser-hussain-elected-rugby-india-president-replaces-rahul-bose-2026-12-22",
-        "time": "2026-12-23T18:03:41.505991+00:00",
+        "time": "2026-12-23T19:22:49.382391+00:00",
         "category": "खेल"
       },
       {
@@ -326,7 +326,7 @@
         "summary": "Wrestling Federation of India, WFI, Age Fraud in Wrestling, Indian Wrestling, Vinod Tomar, Junior Wrestling, Senior Wrestling, Wrestling National Championships, Doping in Wrestling, Banaras Hindu University, Aadhaar Veri",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/wfi-cracks-down-on-age-fraud-changes-licences-of-35-40-wrestlers-from-junior-to-senior-category-2026-12-22",
-        "time": "2026-12-23T18:03:41.506010+00:00",
+        "time": "2026-12-23T19:22:49.382406+00:00",
         "category": "खेल"
       }
     ],
@@ -336,7 +336,7 @@
         "summary": "कॉमेडियन समय रैना, फिल्ममेकर फराह खान और तन्मय भट्ट कॉफी विद करण शो में पहुंचे। इस दौरान करण ने समय रैना से एक पर्सनल सवाल पूछा। जानिए इस सवाल का कॉमेडियन ने क्या जवाब दिया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/samay-raina-reacts-to-dating-rumours-with-medha-shankr-on-koffee-with-karan-9-2026-12-23",
-        "time": "2026-12-23T18:03:41.811374+00:00",
+        "time": "2026-12-23T19:22:49.784897+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,7 +344,7 @@
         "summary": "अभिनेता नसीरुद्दीन शाह इन दिनों अपने एक बयान को लेकर चर्चा में हैं। आदित्य धर की 'धुरंधर' पर टिप्पणी के बाद उन्हें काफी आलोचनाओं का सामना करना पड़ रहा है। अब अभिनेता रजा मुराद और गजेंद्र चौहान ने भी उनके बयान पर नाराजगी ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/naseeruddin-shah-faces-criticism-over-dhurandhar-remarks-raza-murad-and-gajendra-chauhan-react-2026-12-23",
-        "time": "2026-12-23T18:03:41.811418+00:00",
+        "time": "2026-12-23T19:22:49.784933+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -352,7 +352,7 @@
         "summary": "इन दिनों थिएटर्स में दो बड़ी फिल्में धूम मचा रही हैं। फिल्म 'एवेंजर्स डूम्सडे' और 'ड्यून पार्ट 3' को रिलीज हुए करीब एक हफ्ता हो गया है। जानिए इन फिल्मों ने बुधवार को कितनी कमाई की है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/hollywood/box-office-collection-avengers-doomsday-nears-500-crore-in-india-dune-part-3-struggles-on-wednesday-2026-12-23",
-        "time": "2026-12-23T18:03:41.811440+00:00",
+        "time": "2026-12-23T19:22:49.784952+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +360,7 @@
         "summary": "बालाजी टेलीफिल्म्स के ऑफिस पर फायरिंग मामले में एक और आरोपी की गिरफ्तार हो गई है। गिरफ्तार आरोपी की पहचान करण गोस्वामी के रूप में हुई है जानिए मामले में क्या है नया अपडेट।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/balaji-telefilms-office-firing-case-shooter-brother-arrested-money-transferred-from-uk-bank-account-2026-12-23",
-        "time": "2026-12-23T18:03:41.811491+00:00",
+        "time": "2026-12-23T19:22:49.784967+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,7 +368,7 @@
         "summary": "क्रिसमस का त्योहार आने से पहले ही बॉलीवुड में जश्न का माहौल शुरू हो गया है। अभिनेत्री तारा सुतारिया ने अपने घर पर दोस्तों के साथ क्रिसमस पार्टी रखी। इस खास मौके की कुछ तस्वीरें उन्होंने सोशल मीडिया पर साझा की हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/tara-sutaria-hosts-christmas-party-at-home-disha-patani-and-orry-join-the-celebrations-2026-12-23",
-        "time": "2026-12-23T18:03:41.811518+00:00",
+        "time": "2026-12-23T19:22:49.784983+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -376,7 +376,7 @@
         "summary": "बॉलीवुड के बादशाह शाहरुख खान की फिल्म 'किंग' इन दिनों चर्चा में है। फिल्म रिलीज से पहले ही बॉक्स ऑफिस पर धमाल मचाती नजर आ रही है। जानिए इसने अब तक कितना एडवांस कलेक्शन कर लिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/king-advance-booking-beats-tiger-3-on-bookmyshow-nears-dunki-national-chain-record-2026-12-23",
-        "time": "2026-12-23T18:03:41.811536+00:00",
+        "time": "2026-12-23T19:22:49.784998+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -384,7 +384,7 @@
         "summary": "अभिनेत्री पूनम पांडे ने KRK के खिलाफ FIR दर्ज कराई है। उन्होंने 10 करोड़ रुपये के हर्जाने, सार्वजनिक माफी और तीन वीडियो हटाने की मांग की है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/what-poonam-pandey-say-after-file-fir-against-krk-seeks-rs-10-crore-in-defamation-case-2026-12-23",
-        "time": "2026-12-23T18:03:41.811556+00:00",
+        "time": "2026-12-23T19:22:49.785015+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -392,7 +392,7 @@
         "summary": "अभिनेता नसीरुद्दीन शाह ने हाल ही में पिता से अपने रिश्ते पर खुलकर बात की। इसके अलावा उन्होंने एक्टिंग करियर को लेकर भी कई खुलासे किए। जानिए उन्होंने क्या कुछ कहा।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/naseeruddin-shah-recalls-strained-relationship-with-father-reveals-he-missed-his-funeral-2026-12-23",
-        "time": "2026-12-23T18:03:41.811572+00:00",
+        "time": "2026-12-23T19:22:49.785028+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -400,7 +400,7 @@
         "summary": "बिनीता छेत्री विदेश में अपने देश का नाम रौशन करने को तैयार हैं। बिनीता तीन साल की उम्र से डांस कर रही हैं। Read latest hindi news (ताजा हिन्दी समाचार) on binita chetry, frances got talent 2026, assam dancer - #1 हिन्दी न",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/entertainment/assam-dancer-binita-chetry-one-step-away-from-frances-got-talent-2026-title-2026-12-23",
-        "time": "2026-12-23T18:03:41.811587+00:00",
+        "time": "2026-12-23T19:22:49.785040+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -408,7 +408,7 @@
         "summary": "जीनत अमान, हेलेन और फरीदा जलाल चाय के समय एक साथ आई हैं। उनका वीडियो वायरल है जो शो 'एमिली इन पेरिस' के छठे और आखिरी सीजन से जुड़ा है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/web-series/zeenat-aman-helen-farida-jalal-bring-bollywood-twist-in-netflix-series-emily-in-paris-2026-12-23",
-        "time": "2026-12-23T18:03:41.811602+00:00",
+        "time": "2026-12-23T19:22:49.785052+00:00",
         "category": "मनोरंजन"
       }
     ],
@@ -418,7 +418,7 @@
         "summary": "साल 2027 में भारतीय शेयर बाजार से 12-16% रिटर्न और निफ्टी के 29,500 तक पहुंचने का अनुमान है। जानिए ब्याज दरों, सोने की कीमतों और निवेश के 5 बड़े थीम पर विशेषज्ञों की राय। पूरी रिपोर्ट पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/year-ender-2026-nifty-could-surge-15-to-29-500-on-corporate-earnings-experts-forecast-12-16-returns-2026-12-23",
-        "time": "2026-12-23T18:03:41.897180+00:00",
+        "time": "2026-12-23T19:22:49.859644+00:00",
         "category": "बिजनेस"
       },
       {
@@ -426,7 +426,7 @@
         "summary": "यूपीआई ट्रांजैक्शन पर एमडीआर लागू होने की तारीख को लेकर सरकार का बड़ा बयान। राज्यसभा में वित्त राज्य मंत्री पंकज चौधरी ने बताया कि एनपीसीआई के मुताबिक इसका क्रियान्वयन फिलहाल टाल दिया गया है। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/implementation-of-mdr-framework-on-upi-transactions-deferred-govt-informs-rajya-sabha-2026-12-23",
-        "time": "2026-12-23T18:03:41.897227+00:00",
+        "time": "2026-12-23T19:22:49.859689+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,15 +434,15 @@
         "summary": "जीएसटी कानून में बड़े बदलाव की तैयारी। अब जीएसटी अफसरों के पास गिरफ्तारी का अधिकार नहीं होगा और जुर्माना भी घटेगा। जानिए कारोबारियों राहत दिलाने के लिए सरकार ने कानून में किन बदलावों का रखा प्रस्ताव।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/gst-amendments-officers-lose-arrest-powers-general-penalty-cut-to-rs-10-000-to-boost-trust-says-sitharaman-2026-12-23",
-        "time": "2026-12-23T18:03:41.897247+00:00",
+        "time": "2026-12-23T19:22:49.859755+00:00",
         "category": "बिजनेस"
       },
       {
         "title": "सर्राफा बाजार: सोने में मामूली बढ़त, 14 महीने के निचले स्तर पर पहुंची चांदी, जानिए बाजार में क्या चल रहा भाव",
-        "summary": "दिल्ली",
+        "summary": "दिल्ली में सोना 300 रुपये चढ़कर 1,27,900 रुपये प्रति 10 ग्राम पर पहुंचा, जबकि चांदी 14 महीने के निचले स्तर 1.49 लाख रुपये प्रति किलो पर बनी हुई है। जानें वैश्विक बाजार और डॉलर का असर- पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/gold-silver-price-sone-chandi-ke-bhav-aaj-ke-sone-chandi-ka-bhav-bullion-market-prices-2026-12-23",
-        "time": "2026-12-23T18:03:41.897300+00:00",
+        "time": "2026-12-23T19:22:49.859773+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +450,7 @@
         "summary": "फर्टिलाइजर खर्च पर वित्त मंत्री निर्मला सीतारमण ने कहा कि इम्पोर्ट पर ज्यादा खर्च कर सरकार कच्चा माल जुटा रही है और यूरिया आज भी 245 रुपये में मिल रही है। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/govt-spending-more-on-fertiliser-imports-to-ensure-raw-materials-urea-still-available-at-less-price-fm-2026-12-23",
-        "time": "2026-12-23T18:03:41.897318+00:00",
+        "time": "2026-12-23T19:22:49.859788+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +458,7 @@
         "summary": "उतार-चढ़ाव भरे कारोबार के बाद सेंसेक्स और निफ्टी हरे निशान में बंद हुए। जानें आज किन सेक्टरों में रही तेजी, कहां हुई बिकवाली और रुपये का क्या रहा हाल। पूरी मार्केट रिपोर्ट पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/bazaar/sensex-closing-bell-share-market-closing-sensex-nifty-share-market-news-and-updates-2026-12-23",
-        "time": "2026-12-23T18:03:41.897335+00:00",
+        "time": "2026-12-23T19:22:49.859802+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +466,7 @@
         "summary": "नवंबर में गिरावट के बाद घरेलू थर्मल पावर प्लांट्स में कोयला स्टॉक 25.1 मिलियन टन पर पहुंचा। जानिए गिरावट के कारण, 2026-27 का सप्लाई लक्ष्य और सरकार की निगरानी व्यवस्था। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/coal-stocks-at-domestic-thermal-power-plants-recover-to-25-1-mt-as-supply-improves-govt-informs-parliament-2026-12-23",
-        "time": "2026-12-23T18:03:41.897352+00:00",
+        "time": "2026-12-23T19:22:49.859817+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,7 +474,7 @@
         "summary": "क्या जोमैटो, स्विगी, ब्लिंकिट और जेप्टो से ऑर्डर करना अब महंगा हो गया है? जानें संसद में राघव चड्ढा ने डार्क पैटर्न पर क्या कहा और कितनी बढ़ी हैंडलिंग फीस। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/zomato-swiggy-charging-both-customers-and-restaurants-quick-commerce-apps-hike-handling-fees-raghav-chadha-2026-12-23",
-        "time": "2026-12-23T18:03:41.897370+00:00",
+        "time": "2026-12-23T19:22:49.859833+00:00",
         "category": "बिजनेस"
       },
       {
@@ -482,7 +482,7 @@
         "summary": "सरकार ने बड़ा फैसला लेते हुए पूर्व नोकिया इंडिया प्रमुख तरुण छाबड़ा को बीएसएनएल का नया सीएमडी नियुक्त किया है। जानें उनके कार्यकाल, वेतनमान और इस नियुक्ति से जुड़ी हर जरूरी बात। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/govt-appoints-former-nokia-india-head-tarun-chhabra-as-first-industry-executive-to-lead-bsnl-as-cmd-2026-12-23",
-        "time": "2026-12-23T18:03:41.897407+00:00",
+        "time": "2026-12-23T19:22:49.859848+00:00",
         "category": "बिजनेस"
       },
       {
@@ -490,14 +490,14 @@
         "summary": "इंडियन बैंक की इंटरनेट बैंकिंग 4 दिन से बंद होने से 1.2 करोड़ ग्राहक परेशान हैं। जानें बैंक ने क्या सफाई दी और आप अभी लेन-देन के लिए कौन-से विकल्प अपना सकते हैं। पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/indian-bank-internet-banking-outage-enters-day-4-disrupting-1-2-crore-users-bank-advises-alternate-channels-2026-12-23",
-        "time": "2026-12-23T18:03:41.897424+00:00",
+        "time": "2026-12-23T19:22:49.859903+00:00",
         "category": "बिजनेस"
       }
     ],
     "tech": [
       {
         "title": "OPPO Reno 17 F 5G फोन 50MP सेल्फी कैमरा और 7000mAh बैटरी के साथ इंडोनेशिया में लॉन्च",
-        "summary": "OPPO Reno 17 F 5G फोन 50MP सेल्फी कैमरा और 7000mAh बैटरी के साथ इंडोनेशिया में लॉन्च 91Mobiles OPPO Reno 17c इंडिया लॉन्च से पहले ही लीक हुई फोन की अनबॉक्सिंग वीडियो और स्पेसिफिकेशन्स 91Mobiles OPPO Reno17 की शाहरुख की '",
+        "summary": "OPPO Reno 17 F 5G फोन 50MP सेल्फी कैमरा और 7000mAh बैटरी के साथ इंडोनेशिया में लॉन्च 91Mobiles OPPO Reno17 की शाहरुख की 'किंग' से पार्टनरशिप, फैंस को मिलेगा टिकट जीतने का मौका AajTak आज की टॉप गैजेट्स न्यूज (Gadgets News",
         "source": "91Mobiles",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCekRmaUpORHU4am1YeHZpazdDRC1KLXN0bXVWN3p3TDVQc1Y5UHo0cFV4WGVfMHdhbF9hckdBQWFSTGdsak5XVVJNM2luS3RCQXU5SW1nYjlyWWhacTU5UEhHOU5halY3R0FZZm4ySmRLVHBkUGhYVzJwRmrSAYIBQVVfeXFMTWFuSTJlZXliRi1MVUNfeldmaVlkUjVXdFF3UGdnOHB5RVY2VlI1Zlg5YzJ3QTU1bHlnSGo3SENtZXFja0xFUkhaRnZCUGx3YlowMF92SzBIWFJQMG9tTnNaMXVELVdRNTlld1lWQXRrV1ZDMUNCV2NWQnRqbGRLN2tIQQ?oc=5",
         "time": "2026-12-23T09:39:38+00:00",
@@ -528,6 +528,14 @@
         "category": "टेक्नोलॉजी"
       },
       {
+        "title": "भारतीय नौसेना के लिए Coratia Technologies ने शुरू की मिलिट्री-ग्रेड ROVs की डिलीवरी",
+        "summary": "भारतीय नौसेना के लिए Coratia Technologies ने शुरू की मिलिट्री-ग्रेड ROVs की डिलीवरी Gadgets 360",
+        "source": "Gadgets 360",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbU5SMWlHSzhibFl2Y3pfUExOcTBmMzJpSVo2TmY2Y0NXUEwzcEhkZ2Z5UXJqNDBhWXAtT0ZPWEZBSDl3UFBKc3dUM3Ayb2c0MXh3eW1BRWlwclhQUndSdm9YaC1YOURjWjBMbUpiV1l3bWlxUEVWR2JMaGkyb2pGM0RTU2lZLXExakk2ZGhoZmJlb3JUSFROaUxka1RqVGp5cjI4Y3BjTTBhTWVyS1RwVFpPQmpjR29VaV9YTTVWeUxXRWtQY1RLeGVB0gHSAUFVX3lxTE10SGdCRlFtZFR0cW1TUFhZaFZQVHZWYUNrVXdjZ3dTV1QySnRIR0dHU0kwOExjMktLZ3pMY0xibEhjTHZZMVFwREpFd3ZHRWpXTWRxMFRpbFVnUzZQQW5sSUR1X1hCM2ZpM1VqLVp4QlUzZG5qSDhadnBJZ25kMlplZWZ1QkFiMXNvUU5oSmtTY1FCNGNPc1NuM0xUR1B1YkR5c1FTWkNnTW1ud0d4a1czb1dkVHU2WFJyOXhpZ3lrZ3JhNEpCU0dqako0b2tqNnlDdw?oc=5",
+        "time": "2026-12-23T18:26:08+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
         "title": "Oppo ने लॉन्च की लेटेस्ट स्मार्टवॉच, फुल चार्ज में 10 दिन तक चलेगी बैटरी, UltraBurn जैसे एडवांस फिटनेस फीचर्स",
         "summary": "Oppo ने लॉन्च की लेटेस्ट स्मार्टवॉच, फुल चार्ज में 10 दिन तक चलेगी बैटरी, UltraBurn जैसे एडवांस फिटनेस फीचर्स Jagran इंटरनेशनल मार्केट में लॉन्च हुई Oppo Watch 5, जानें फीचर्स, प्राइस Gadgets 360 फुल चार्ज में 10 दिनों त",
         "source": "Jagran",
@@ -553,26 +561,18 @@
       },
       {
         "title": "Nothing Phone 4a सीरीज और Phone 4b के दाम बढ़ने की खबर, जानें किस वैरियंट कीमत बढ़ेगी",
-        "summary": "नथिंग के आगामी स्मार्टफोन्स (Phone 4a सीरीज और Phone 4b) के दाम में 2,000 रुपये तक की बढ़ोतरी होने की खबर सामने आई है।",
+        "summary": "Nothing Phone 4a सीरीज और Phone 4b के दाम बढ़ने की खबर, जानें किस वैरियंट कीमत बढ़ेगी 91Mobiles Nothing Phone 4a नई कीमत: 4a Pro और 4b भी ₹2,000 महंगे Smartprix Nothing Phone 4(b) Price Cut: ₹22,000 सस्ता, देखें डील व फी",
         "source": "91Mobiles",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcHJQbUVIX3NvRWNPWFg0X2JvNlM0Y1JDZF9EekJCNGVuMThTN2I3ZTk1a3dHRFVKSmtJM2pqRENyckQtRDdFU0xVcFdqLVBoRGs0ZDBGNE1FZnp6QjNGNlk2OHhaM3NxaXl1czlJSzgtTm55MVVBb3A4TEkwUDlUQndRWi1OLU9YSktRZHhzcTF4R2Z30gGaAUFVX3lxTE1jM2tycThQU2RiVUFtOEdmQmo2THU4ckR5ZVRaNDZSd0hlMXVyWDE0YVlLRWRpRnYycVplbWY4WFJ4V1EtakJ2UFZIak8xMmo0RjRwa1VCbDVMajNMTHk2VmdLOVItTXZISkNsZEMzQWZGOTFXc1VNcEVPb21jN1RrUGxrY1FhUTlCVUZ4bVdEVExwa01SSXgwb3c?oc=5",
         "time": "2026-12-22T10:38:01+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
-        "title": "Wobble ने पेश किया Speed 5G, ₹20 हजार से कम में 6000mAh बैटरी और 64MP Sony कैमरा",
-        "summary": "Wobble ने पेश किया Speed 5G, ₹20 हजार से कम में 6000mAh बैटरी और 64MP Sony कैमरा Gadgets 360",
-        "source": "Gadgets 360",
-        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObmNKajBkTjZ5RjZrVkNxTlBZa1Zjd0ZWMy1lQTFTdkk5QWZFcUhmWU5oOXNhX09Nb2xaczI4VmhhdW1jb1R1OUVHenQzbG9QWGZ5UlF6SE9sSHNpMTk5Q1BRMVJfOTNYTlJMLTJmUmxEaGswODZ1LWs3WjJNV19rTWFtMVNuc2o0Tl9BWU9uY2QwUW9MeXo2NmZDMThpSzI4a3NvV2wxTzNDbGx5SVJfTjdoMEc4WVY1aGZPVW9HUVZlaVBMcjJMVHZObDI5OEMtRm1DNGNTOVZ2blhTa0N4MkdiMnRIQzZVR2ZGQVVvLXJLVklqTTAyODNma2JVUmlublRLd1htSdIBjwJBVV95cUxOdVI1RzI1VlNCdXhaVzFDcTBtSTdOeUdkNTZCTGpFdm1CZ1Zod2VFSE5EVFR0MmswakRiakZBbG9vb0I4X3UtMllfRmRRaFY0dGZfTmRrWU0yblNWcmtaNlVBbm10bG1oUEkyVVVKTkdaWElQUk1NVGZHWk9mSUwtSGh2NGdKSEZxNl91Mm1ianE2YVdkUlQ1SndlQ3F4ZUk2UWxmc2ZpOEdtZ3daMEE5dW1jREwyekIzT2I3djNCNXNXYWlPTzFyZGliaUdHRjl0LUY5dVRTS05vU3ZseXhJbV9vMWxNNmxac092WlVla0paZVc4ODRWLXVLUGh1Tk9PZEdBREN1dmZCWjllWUdn?oc=5",
-        "time": "2026-12-23T09:45:28+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "55W चार्जिंग वाला Xiaomi का नया 10,000mAh Power Bank लॉन्च, बिल्ट-इन केबल के साथ मिलेगा हिडन डिस्प्ले",
-        "summary": "55W चार्जिंग वाला Xiaomi का नया 10,000mAh Power Bank लॉन्च, बिल्ट-इन केबल के साथ मिलेगा हिडन डिस्प्ले Gadgets 360",
-        "source": "Gadgets 360",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTHduRERuWmJERm80TUxmZ2xDUl9UYkpUcDltYnlRTnByMkR6dDhaTnd3SmdZbHMxQ19UdlZLWjlnZjFXMFY4bDJxemwxcGlCd3Y5R01Sd2VfNkV0d09rY1dwcFlLb3lLcGk2LXk3a1NEd0p5bDQ2Y0xpX0p5WWFUR0JsOG92d2dfcWlBQ3R4bS0tNGN6bVNBRU9kOFN2TjJpRGJMcjc2SzhLMHJMUG1YQnhLdmxWX1NfU3pfbGhBWFBqQ1JSYURTZjBuVVk5aGdXYW9UdTMtNE0ySUZOQkZvU0pfdmZVV3A4TmthSkZn0gH2AUFVX3lxTE9PREVFT1ljN3ZyTjNlU3dDb2xFaW5UYXBBTnpLOHBzUnUzb19zZTkweUlRbXpDZTJ2MVQtSFowU0l1cDZCam9OUXNidUZsLXpyTzNReTV6Y0Yxa3RsUS1FYmVfQzlObVRaUzROTnRULW9BRFJudk9GMXRHSHRzRktuT0N0SWlFNEgyXzVVdE5Da0VTQzRoMEtUcDg2aWNVZF9xVkpwYWRmbFVJQWpoSDBBLWVnR2x4LUdYU2Zjc1dhNDV1TEpJZVBoeXNjOXFYVlA4THZMQVhNWlFJUmh1YTNhck1HSUJEWlVjQWdDQVNIZk1ZU1dzZw?oc=5",
-        "time": "2026-12-23T10:34:42+00:00",
+        "title": "5 जनवरी को भारत में लॉन्च होगा Redmi Note 17 Aura Edition, कीमत भी हुई लीक",
+        "summary": "5 जनवरी को भारत में लॉन्च होगा Redmi Note 17 Aura Edition, कीमत भी हुई लीक India TV Hindi Redmi Note 17 Aura Edition इंडिया में 5 जनवरी को होगा लॉन्च, 108MP कैमरा के साथ मिलेगी Curved डिस्प्ले 91Mobiles रेडमी नोट 17 ऑरा ",
+        "source": "India TV Hindi",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGhjX1BQNDZtZkNjS2FNb3NMSjFRMlVwa1ZaX01UOU9kUHZKaGhkZjhOb3pLYjFUNk5kZnk5QzhVMl81RDlZd3g0dHRyenF0MGtxdzhPNW1WeGxLVUx4SHRLbUxWLWttS29JVExxaGNrSUlPV2JlTVhveGJ6bk1WamF0MXJreFFqUEhzaU1BYXhUajlZOFRLbzhVMWI4XzVFRGZDNHg0SE96cEVLVkdtM3FnS0MzY1Fnb1FnTXgzVkpMeVHSAcgBQVVfeXFMTTFaSlBhUE1WWFU2SVZqOGxCVGtoOWl1OHNubHNzNFh6WnNMTTJhcUd5LXRhRFBaWkpXS3NHNFNXZXQtLXN0UjlIekNHTkVJNzNhOUd2LWEwTjh5RDlpSWFMU295OURndnVNN3VyX2FyRHJlWFo2aFlDYWsyVExCdmoyczEyTmRzSi1veDZNd1B3cTUzTVJPZGhzX0lJbXRNeDRIaG1HS0s5cm1ZNWVyQTVzUlVtNEh6SWJLTGhRLWtSUG9oenlCMjk?oc=5",
+        "time": "2026-12-22T10:06:24+00:00",
         "category": "टेक्नोलॉजी"
       }
     ]
