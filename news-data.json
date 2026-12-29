@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-30T04:27:45.367863+05:30",
+  "updated": "2026-12-30T04:56:05.073652+05:30",
   "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
         "title": "महाराष्ट्र: मुंबई की हवा बिगड़ी, एक्यूआई 150 पर पहुंचा; बांद्रा ईस्ट और वर्ली में खराब श्रेणी में प्रदूषण",
-        "summary": "मुंबई में प्रदूषण बढ़ने से हवा की गुणवत्ता खराब होकर एक्यूआई 150 पर पहुंच गई है। बांद्रा ईस्ट और वर्ली जैसे इलाकों में स्थिति अधिक चिंताजनक है।",
+        "summary": "मुंबई में बढ़ते प्रदूषण के कारण हवा की गुणवत्ता बिगड़कर 'मध्यम' श्रेणी में पहुंच गई है, जहां AQI 150 दर्ज किया गया है। बांद्रा ईस्ट और वर्ली जैसे इलाकों में स्थिति अधिक खराब है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/maharashtra-with-aqi-of-150-mumbai-s-air-quality-deteriorates-to-moderate-news-in-hindi-2026-12-30",
-        "time": "2026-12-29T22:57:33.235084+00:00",
+        "time": "2026-12-29T23:25:50.171765+00:00",
         "category": "होम"
       },
       {
         "title": "आईएसएस पर मंडरा रहा था खतरा: भारतीय मूल के अंतरिक्ष यात्री ने संभाला मोर्चा, जानें कैसे ठीक किया कूलिंग सिस्टम",
-        "summary": "अंतरिक्ष स्टेशन पर कूलिंग सिस्टम में आई खराबी को भारतीय मूल के अंतरिक्ष यात्री और उनके साथी ने सफलतापूर्वक ठीक कर लिया है, जिससे मंडराता खतरा टल गया।",
+        "summary": "अंतरिक्ष स्टेशन (ISS) पर कूलिंग सिस्टम खराब होने से आए बड़े संकट को भारतीय मूल के अंतरिक्ष यात्री और उनकी टीम ने सफलतापूर्वक ठीक कर लिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/astronauts-menon-kutryk-fix-space-station-s-coolant-systems-2026-12-30",
-        "time": "2026-12-29T22:57:33.235129+00:00",
+        "time": "2026-12-29T23:25:50.171795+00:00",
         "category": "होम"
       },
       {
@@ -24,105 +24,121 @@
         "summary": "भारतीय तटरक्षक बल के नए जहाजों 'पराक्रम' और 'प्रशस्त' में एआई-आधारित सिस्टम लगाया गया है, जो मशीनों की खराबी का पहले ही पता लगाकर समुद्री ताकत बढ़ाएगा।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/parakram-and-prashast-first-fpvs-of-icg-equipped-with-ai-based-system-launched-2026-12-30",
-        "time": "2026-12-29T22:57:33.235154+00:00",
+        "time": "2026-12-29T23:25:50.171808+00:00",
         "category": "होम"
       },
       {
         "title": "संसद से रेलवे संशोधन विधेयक पारित: ट्रेन में चोरी से लेकर पत्थरबाजी तक, अब नहीं बचेगा कोई! आरपीएफ को नए अधिकार",
-        "summary": "संसद ने रेलवे संशोधन विधेयक 2026 पारित कर दिया है, जिससे ट्रेन में चोरी और पत्थरबाजी जैसी घटनाओं से निपटने के लिए आरपीएफ को नए और कड़े अधिकार मिल गए हैं।",
+        "summary": "संसद से रेलवे संशोधन विधेयक, 2026 पास होने के बाद अब ट्रेन में चोरी और पत्थरबाजी जैसी घटनाओं पर सख्ती बढ़ेगी। नए प्रावधानों के तहत आरपीएफ को अधिक अधिकार दिए गए हैं, जिससे यात्रियों की सुरक्षा और अधिक पुख्ता होगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/parliament-approves-railways-amendment-bill-2026-high-speed-railway-systems-2026-12-29",
-        "time": "2026-12-29T22:57:33.235179+00:00",
+        "time": "2026-12-29T23:25:50.171821+00:00",
         "category": "होम"
       },
       {
         "title": "पिनाका के आधुनिक रॉकेट का सफल परीक्षण: अब लंबी दूरी तक लक्ष्य भेदेगा भारत; कितनी बढ़ेगी सेना की ताकत?",
-        "summary": "DRDO ने पिनाका के आधुनिक गाइडेड रॉकेट का सफल परीक्षण किया है, जो लंबी दूरी तक सटीक निशाना लगाने में सक्षम है। इससे भारतीय सेना की मारक क्षमता में बड़ा इजाफा होगा।",
+        "summary": "भारत ने पिनाका रॉकेट प्रणाली के आधुनिक और लंबी दूरी के संस्करण का सफल परीक्षण किया है, जो देश की सैन्य ताकत को और अधिक मजबूती प्रदान करेगा।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-2026-12-30",
-        "time": "2026-12-29T22:57:33.235198+00:00",
+        "time": "2026-12-29T23:25:50.171830+00:00",
         "category": "होम"
       },
       {
         "title": "2026 में इन सितारों ने की धमाकेदार वापसी: काजी तौकीर का 'रॉकस्टार' अवतार छाया; प्रीति-इमरान ने भी जीता दिल",
-        "summary": "साल 2026 में कई",
+        "summary": "वर्ष 2026 में मनोरंजन जगत में कई सितारों ने धमाकेदार वापसी की है। 'बिग बॉस 20' के जरिए काजी तौकीर के 'रॉकस्टार' अवतार ने खूब सुर्खियां बटोरीं, जबकि प्रीति और इमरान ने भी अपने कमबैक से दर्शकों का दिल जीत लिया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/celebrities-comeback-in-2026-qazi-touqeer-preity-zinta-imran-khan-and-karisma-kapoor-return-to-spotlight-2026-12-29",
-        "time": "2026-12-29T22:57:33.235222+00:00",
+        "time": "2026-12-29T23:25:50.171843+00:00",
         "category": "होम"
       },
       {
         "title": "देहरादून: उत्तराखंड में गन्ना किसानों को बड़ी सौगात, सरकार ने गन्ने का दाम 405 से बढ़ाकर किया 455 रुपये कुंतल",
-        "summary": "उत्तराखंड सरकार ने गन्ना किसानों को बड़ी राहत देते हुए गन्ने के दाम 405 रुपये से बढ़ाकर 455 रुपये प्रति क्विंटल कर दिए हैं। मूल्य में 50 रुपये की यह बढ़ोतरी पेराई सत्र 2026-27 के लिए लागू होगी।",
+        "summary": "उत्तराखंड सरकार ने गन्ना किसानों को बड़ी राहत देते हुए गन्ने का राज्य परामर्शित मूल्य 405 रुपये से बढ़ाकर 455 रुपये प्रति क्विंटल कर दिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/dehradun/major-boon-for-sugarcane-farmers-in-uttarakhand-government-has-increased-sugarcane-price-from-405-to-455-per-2026-12-30",
-        "time": "2026-12-29T22:57:33.235244+00:00",
+        "time": "2026-12-29T23:25:50.171854+00:00",
         "category": "होम"
       },
       {
         "title": "30 दिसंबर अंक राशिफल: इन तीन मूलांक वालों के जीवन में आ सकती हैं कठिनाइयां, पढ़ें अंक ज्योतिष राशिफल",
-        "summary": "30 दिसंबर के अंक राशिफल के अनुसार, आज का दिन मूलांक 1 से 9 तक के जातकों के लिए मिलाजुला रहेगा। हालांकि, इनमें से तीन मूलांक के जातकों को करियर और रिश्तों में कुछ कठिनाइयों का सामना करना पड़ सकता है।",
+        "summary": "30 दिसंबर के अंक राशिफल के अनुसार, आज का दिन मूलांक 1 से 9 तक के जातकों के लिए मिलाजुला रहेगा। हालांकि, इनमें से तीन मूलांक के जातकों को करियर और रिश्तों में कुछ कठिनाइयों का सामना करना पड़ सकता है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/astrology/numerology/aaj-ka-ank-jyotish-30-december-2026-1-to-9-mulank-prediction-in-hindi-2026-12-29",
-        "time": "2026-12-29T22:57:33.235265+00:00",
+        "time": "2026-12-29T23:25:50.171865+00:00",
         "category": "होम"
       },
       {
         "title": "बांग्लादेश में बढ़ी अराजकता: थानों से लेकर पार्टी दफ्तरों तक हमले; तारिक रहमान सरकार ने अब क्या कदम उठाया?",
-        "summary": "बांग्लादेश में बढ़ती हिंसा और अराजकता के बीच, सरकार ने देश में शांति और कानून व्यवस्था बहाल करने के लिए एक बड़े राष्ट्रव्यापी संयुक्त अभियान की शुरुआत की है।",
+        "summary": "बांग्लादेश में बढ़ते हमलों और अराजकता के बीच, सरकार ने स्थिति पर काबू पाने के लिए देशव्यापी संयुक्त अभियान शुरू कर दिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasina-s-failed-return-bid-2026-12-30",
-        "time": "2026-12-29T22:57:33.235281+00:00",
+        "time": "2026-12-29T23:25:50.171873+00:00",
         "category": "होम"
       },
       {
         "title": "बैंक ऑफ महाराष्ट्र में साइबर ठगी: अब तक ₹21.2 करोड़ बरामद और फ्रीज, जानें कितने बैंकों में फैला पूरा लेनदेन",
-        "summary": "बैंक ऑफ महाराष्ट्र में हुए 92 करोड़ रुपये के साइबर धोखाधड़ी मामले में पुलिस ने बड़ी कार्रवाई करते हुए 21.2 करोड़ रुपये बरामद और फ्रीज कर लिए हैं। इस ठगी का जाल 25 परतों और कई बैंकों में फैला हुआ था, जिसकी जाँच जारी है।",
+        "summary": "बैंक ऑफ महाराष्ट्र में हुए 92 करोड़ रुपये के साइबर धोखाधड़ी मामले में पुलिस ने बड़ी कार्रवाई करते हुए 21.2 करोड़ रुपये बरामद और फ्रीज कर लिए हैं। इस ठगी का जाल 25 परतों और कई बैंकों में फैला हुआ है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rs-92-cr-bank-of-maharashtra-cyber-fraud-cops-untangle-25-layer-trail-freeze-or-recover-rs-21cr-2026-12-30",
-        "time": "2026-12-29T22:57:33.235303+00:00",
+        "time": "2026-12-29T23:25:50.171884+00:00",
         "category": "होम"
       }
     ],
     "india": [
       {
+        "title": "महाराष्ट्र: पुणे में अधिकारी से दुर्व्यवहार में मनसे नेता गिरफ्तार; हत्या के प्रयास के मामले में वांछित धराया",
+        "summary": "महाराष्ट्र के पुणे में एक सरकारी अधिकारी से दुर्व्यवहार करने के आरोप में मनसे नेता को गिरफ्तार कर लिया गया है। वह एक अन्य मामले में भी वांछित था।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/maharashtra-updates-of-30-dec-maharashtra-news-politics-crime-mumbai-thane-maharashtra-news-in-hindi-2026-12-30",
+        "time": "2026-12-29T23:25:50.504959+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "न्यूज अपडेट: मणिपुर में सात नागा लोगों की मौत पर मानवाधिकार आयोग सख्त, राज्य सरकार और डीजीपी को भेजा नोटिस",
+        "summary": "मणिपुर में सात नागा नागरिकों की मौत के मामले में राष्ट्रीय मानवाधिकार आयोग ने कड़ा रुख अपनाया है। आयोग ने राज्य सरकार और डीजीपी को नोटिस जारी कर जवाब तलब किया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/news-updates-of-30-dec-india-news-politics-crime-central-govt-news-in-hindi-hindi-news-news-updates-2026-12-30",
+        "time": "2026-12-29T23:25:50.504990+00:00",
+        "category": "देश"
+      },
+      {
         "title": "'पराक्रम' और 'प्रशस्त' से बढ़ेगी समुद्री ताकत: मशीनों की खराबी का पहले ही पता लगाएंगे नए जहाज; कैसे?",
         "summary": "भारतीय तटरक्षक बल के नए जहाजों 'पराक्रम' और 'प्रशस्त' में एआई-आधारित सिस्टम लगाया गया है, जो मशीनों की खराबी का पहले ही पता लगाकर समुद्री ताकत बढ़ाएगा।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/parakram-and-prashast-first-fpvs-of-icg-equipped-with-ai-based-system-launched-2026-12-30",
-        "time": "2026-12-29T22:57:33.594693+00:00",
+        "time": "2026-12-29T23:25:50.505000+00:00",
         "category": "देश"
       },
       {
         "title": "पिनाका के आधुनिक रॉकेट का सफल परीक्षण: अब लंबी दूरी तक लक्ष्य भेदेगा भारत; कितनी बढ़ेगी सेना की ताकत?",
-        "summary": "भारत ने पिनाका रॉकेट के उन्नत संस्करण का सफल परीक्षण किया है, जिससे लंबी दूरी के लक्ष्यों को भेदने की देश की क्षमता और सेना की ताकत में उल्लेखनीय वृद्धि होगी।",
+        "summary": "DRDO ने पिनाका के उन्नत गाइडेड रॉकेट का सफल परीक्षण किया है, जिससे लंबी दूरी के लक्ष्यों को भेदने की भारत की सैन्य क्षमता में और अधिक वृद्धि होगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-2026-12-30",
-        "time": "2026-12-29T22:57:33.594726+00:00",
+        "time": "2026-12-29T23:25:50.505009+00:00",
         "category": "देश"
       },
       {
         "title": "बैंक ऑफ महाराष्ट्र में साइबर ठगी: अब तक ₹21.2 करोड़ बरामद और फ्रीज, जानें कितने बैंकों में फैला पूरा लेनदेन",
-        "summary": "बैंक ऑफ महाराष्ट्र के 92 करोड़ रुपये के साइबर धोखाधड़ी मामले में पुलिस ने बड़ी कार्रवाई करते हुए 21.2 करोड़ रुपये बरामद और फ्रीज कर लिए हैं। जांच में पता चला है कि ठगी की यह रकम 25 परतों से गुजरते हुए कई बैंकों में फैली थी।",
+        "summary": "बैंक ऑफ महाराष्ट्र में हुए 92 करोड़ रुपये के साइबर धोखाधड़ी मामले में पुलिस ने 25-स्तरीय ट्रेल का खुलासा करते हुए अब तक 21.2 करोड़ रुपये बरामद और फ्रीज कर लिए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rs-92-cr-bank-of-maharashtra-cyber-fraud-cops-untangle-25-layer-trail-freeze-or-recover-rs-21cr-2026-12-30",
-        "time": "2026-12-29T22:57:33.594753+00:00",
+        "time": "2026-12-29T23:25:50.505020+00:00",
         "category": "देश"
       },
       {
         "title": "महाराष्ट्र: मुंबई की हवा बिगड़ी, एक्यूआई 150 पर पहुंचा; बांद्रा ईस्ट और वर्ली में खराब श्रेणी में प्रदूषण",
-        "summary": "मुंबई में प्रदूषण का स्तर बढ़ने",
+        "summary": "Maharashtra: With AQI of 150, Mumbai's air quality deteriorates to 'moderate', News in Hindi - महाराष्ट्र: मुंबई की हवा बिगड़ी, एक्यूआई 150 पर पहुंचा; बांद्रा ईस्ट और वर्ली में खराब श्रेणी में प्रदूषण",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/maharashtra-with-aqi-of-150-mumbai-s-air-quality-deteriorates-to-moderate-news-in-hindi-2026-12-30",
-        "time": "2026-12-29T22:57:33.594780+00:00",
+        "time": "2026-12-29T23:25:50.505033+00:00",
         "category": "देश"
       },
       {
         "title": "पढ़ें 30 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-        "summary": "30 दिसंबर की ताजा खबरों में देश, दुनिया, खेल और मनोरंजन समेत सभी प्रमुख क्षेत्रों के लाइव अपडेट्स शामिल हैं। यहाँ पढ़ें दिनभर की सभी बड़ी और ब्रेकिंग न्यूज।",
+        "summary": "30 दिसंबर की ताजा खबरों में देश, दुनिया, खेल और मनोरंजन जगत के तमाम मुख्य समाचार शामिल हैं। यहाँ सभी क्षेत्रों के लाइव अपडेट्स एक साथ पढ़े जा सकते हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-30",
-        "time": "2026-12-29T22:57:33.594802+00:00",
+        "time": "2026-12-29T23:25:50.505043+00:00",
         "category": "देश"
       },
       {
@@ -130,7 +146,7 @@
         "summary": "Parliament approves Railways (Amendment) Bill, 2026, high-speed railway systems - संसद से रेलवे संशोधन विधेयक पारित: ट्रेन में चोरी से लेकर पत्थरबाजी तक, अब नहीं बचेगा कोई! आरपीएफ को नए अधिकार",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/parliament-approves-railways-amendment-bill-2026-high-speed-railway-systems-2026-12-29",
-        "time": "2026-12-29T22:57:33.594821+00:00",
+        "time": "2026-12-29T23:25:50.505053+00:00",
         "category": "देश"
       },
       {
@@ -138,49 +154,41 @@
         "summary": "बंगाल की खदान में पानी निकालने वाले पंप की पाइपलाइन में रिसाव होने से बचाव अभियान फिर बाधित हो गया है। हादसे के बाद फंसे 19 मजदूरों की तलाश अभी भी जारी है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/kulti-mine-disaster-dewatering-impacted-again-after-pump-pipeline-develops-leakage-2026-12-29",
-        "time": "2026-12-29T22:57:33.594838+00:00",
+        "time": "2026-12-29T23:25:50.505061+00:00",
         "category": "देश"
       },
       {
         "title": "भारत-बांग्लादेश: हसीना की वापसी पर कौन बिगाड़ रहा माहौल? भारत ने ढाका से ऐसे तत्वों पर लगाम लगाने को कहा",
-        "summary": "भारत ने बांग्लादेश से शेख हसीना की वापसी पर माहौल बिगाड़ने वाले तत्वों पर लगाम कसने को कहा है। द्विपक्षीय संबंधों में तनाव के बीच भारत की यह सख्त प्रतिक्रिया सामने आई है।",
+        "summary": "India-Bangladesh Tensions Who Is Vitiating Atmosphere Over Hasina's Return India Urges Dhaka to Act",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/india-bangladesh-tensions-who-is-vitiating-atmosphere-over-hasina-s-return-india-urges-dhaka-to-act-2026-12-29",
-        "time": "2026-12-29T22:57:33.594853+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "ठाणे: शिवसेना (यूबीटी) नेता की हत्या के खिलाफ आठवें दिन भी भूख हड़ताल, भतीजी की बिगड़ी तबीयत; जानें पूरा मामला",
-        "summary": "ठाणे में शिवसेना (यूबीटी) नेता की हत्या के विरोध में चल रही भूख हड़ताल आज आठवें दिन भी जारी है। इस दौरान प्रदर्शनकारी मृतक की भतीजी की तबीयत अचानक बिगड़ गई है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/thane-hunger-strike-shiv-sena-ubt-leader-murder-protest-enters-day-eight-niece-health-deteriorates-2026-12-29",
-        "time": "2026-12-29T22:57:33.594868+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "स्पाइसजेट की उड़ानें फिर टलीं: 21 जनवरी तक सेवाएं बंद, कर्मचारियों का वेतन भी बकाया",
-        "summary": "स्पाइसजेट की नियमित उड़ानें अब 21 जनवरी तक संचालित नहीं होंगी। नकदी संकट और नियामकीय दबाव से जूझ रही एयरलाइन निवेशकों से बातचीत कर रही है, वहीं कर्मचारियों को जल्द वेतन भुगतान का आश्वासन मिला है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/spicejet-extends-flight-suspension-to-january-21-as-cash-crunch-and-salary-dues-mount-2026-12-29",
-        "time": "2026-12-29T22:57:33.594888+00:00",
+        "time": "2026-12-29T23:25:50.505069+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
+        "title": "विश्व अपडेट: क्यूबा एयरस्पेस में उड़ान प्रतिबंधों में ढील; जनवरी में भारत आएंगे लक्जमबर्ग के ग्रैंड ड्यूक-डचेस",
+        "summary": "World Updates Of 30 Dec: World News, US-Iran Crisis, Russia Ukraine War, US, China; World News In Hindi - विश्व अपडेट: क्यूबा एयरस्पेस में उड़ान प्रतिबंधों में ढील; जनवरी में भारत आएंगे लक्जमबर्ग के ग्रैंड ड्यूक-डचेस",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/world-updates-of-30-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-30",
+        "time": "2026-12-29T23:25:50.602162+00:00",
+        "category": "दुनिया"
+      },
+      {
         "title": "संयुक्त राष्ट्र: हमले को लेकर भिड़े अमेरिका-क्यूबा के राजनयिक, वाल्ट्ज बोले- नसीहत नहीं सुनूंगा; तनाव बढ़ेगा?",
-        "summary": "संयुक्त राष्ट्र में हालिया अमेरिकी हमले को लेकर अमेरिका और क्यूबा के राजनयिक आपस में भिड़ गए। अमेरिकी राजनयिक वाल्ट्ज ने नसीहत सुनने से इनकार कर दिया है, जिससे दोनों देशों के बीच तनाव और बढ़ने की आशंका है।",
+        "summary": "संयुक्त राष्ट्र में अमेरिका और क्यूबा के राजनयिक एक हमले को लेकर आपस में भिड़ गए। अमेरिकी अधिकारी वाल्ट्ज ने नसीहत सुनने से इनकार करते हुए तनाव बढ़ने के संकेत दिए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/us-strike-on-cuba-sparks-un-showdown-as-diplomats-clash-and-world-leaders-condemn-attack-2026-12-30",
-        "time": "2026-12-29T22:57:33.643880+00:00",
+        "time": "2026-12-29T23:25:50.602187+00:00",
         "category": "दुनिया"
       },
       {
         "title": "ट्रंप की ट्रुथ सोशल पोस्ट से कमाई पर सवाल: जज बोले- संविधान उल्लंघन की आशंका, जनता से पहले किसे मिलती है खबर?",
-        "summary": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street - ट्रंप की ट्रुथ सोशल पोस्ट से कमाई पर सवाल: जज बोले- संविधान उल्लंघन की आशंका, जनता से पहले किसे मिलती है खबर?",
+        "summary": "एक जज ने ट्रंप की 'ट्रुथ सोशल' पोस्ट्स पर सवाल उठाए हैं, जो पहले वॉल स्ट्रीट को मिलती हैं। आशंका है कि यह संवैधानिक नियमों का उल्लंघन हो सकता है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/judge-president-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-2026-12-30",
-        "time": "2026-12-29T22:57:33.643951+00:00",
+        "time": "2026-12-29T23:25:50.602202+00:00",
         "category": "दुनिया"
       },
       {
@@ -188,47 +196,47 @@
         "summary": "आईएसएस पर मंडरा रहा था खतरा: भारतीय मूल के अंतरिक्ष यात्री ने संभाला मोर्चा, जानें कैसे ठीक किया कूलिंग सिस्टम Astronauts Menon, Kutryk fix space station’s coolant systems",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/astronauts-menon-kutryk-fix-space-station-s-coolant-systems-2026-12-30",
-        "time": "2026-12-29T22:57:33.643980+00:00",
+        "time": "2026-12-29T23:25:50.602210+00:00",
         "category": "दुनिया"
       },
       {
         "title": "बांग्लादेश में बढ़ी अराजकता: थानों से लेकर पार्टी दफ्तरों तक हमले; तारिक रहमान सरकार ने अब क्या कदम उठाया?",
-        "summary": "बांग्लादेश में बढ़ी अराजकता: थानों से लेकर पार्टी दफ्तरों तक हमले; तारिक रहमान सरकार ने अब क्या कदम उठाया? Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+        "summary": "बांग्लादेश में लगातार बढ़ती अराजकता और हमलों के बीच, तारिक रहमान सरकार ने स्थिति पर नियंत्रण पाने के लिए देशव्यापी संयुक्त अभियान शुरू किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasina-s-failed-return-bid-2026-12-30",
-        "time": "2026-12-29T22:57:33.643998+00:00",
+        "time": "2026-12-29T23:25:50.602219+00:00",
         "category": "दुनिया"
       },
       {
         "title": "ठगी: कनाडा भेजने का झांसा देकर नेपाल में चार भारतीयों को बनाया बंधक, सात पंजाबी युवक गिरफ्तार; 28-30 लाख वसूले",
-        "summary": "कनाडा भेजने का झांसा देकर चार भारतीयों को नेपाल में बंधक बनाने के मामले में सात पंजाबी युवकों को गिरफ्तार किया गया है। इन ठगों ने पीड़ितों से 28-30 लाख रुपये वसूले थे।",
+        "summary": "Seven Punjabi Youths Arrested Holding Four Indians Hostage Nepal on Pretext of Sending Them to Canada",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/seven-punjabi-youths-arrested-holding-four-indians-hostage-nepal-on-pretext-of-sending-them-to-canada-2026-12-29",
-        "time": "2026-12-29T22:57:33.644016+00:00",
+        "time": "2026-12-29T23:25:50.602228+00:00",
         "category": "दुनिया"
       },
       {
         "title": "रूस-यूक्रेन युद्ध: कब होगी कैदियों की सबसे बड़ी अदला-बदली? 1400 युद्धबंदी होंगे रिहा; अब ट्रंप ने बता दी तारीख",
-        "summary": "रूस-यूक्रेन युद्ध के बीच, डोनाल्ड ट्रंप ने 1400 युद्धबंदियों की अब तक की सबसे बड़ी अदला-बदली की तारीख का ऐलान कर दिया है। इससे दोनों देशों के बीच शांति की उम्मीद जगी है।",
+        "summary": "Russia-Ukraine War When Largest Prisoner Exchange Take Place 1400 POWs to Be Released Trump Announces Date",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/russia-ukraine-war-when-largest-prisoner-exchange-take-place-1400-pows-to-be-released-trump-announces-date-2026-12-29",
-        "time": "2026-12-29T22:57:33.644033+00:00",
+        "time": "2026-12-29T23:25:50.602237+00:00",
         "category": "दुनिया"
       },
       {
         "title": "भारत का मालदीव को संदेश: मुइज्जू के खास आदमी को एयरपोर्ट से लौटाया, क्या वीजा नियमों में की चूक? जानिए",
-        "summary": "Why Was Maldives President Muizzu's Close Aide Denied Entry Into India Over Wrong Visa? मालदीव के राष्ट्रपति मोहम्मद मुइज्जू के करीबी अधिकारी मोहम्मद इकराम अब्दुल लतीफ को भारत में घुसने की इजाजत नहीं मिली। श्रीलंका से पह",
+        "summary": "मालदीव के राष्ट्रपति मोहम्मद मुइज्जू के करीबी अधिकारी मोहम्मद इकराम अब्दुल लतीफ को गलत वीजा नियमों के कारण भारत में प्रवेश नहीं दिया गया और एयरपोर्ट से ही लौटा दिया गया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/why-was-maldives-president-muizzu-s-close-aide-denied-entry-into-india-over-wrong-visa-2026-12-29",
-        "time": "2026-12-29T22:57:33.644055+00:00",
+        "time": "2026-12-29T23:25:50.602248+00:00",
         "category": "दुनिया"
       },
       {
         "title": "बांग्लादेश में हिंसा का खौफ: घर से बाहर निकलने में भी डर रहे लोग, बोले- कब क्या हो जाए, कुछ पता नहीं",
-        "summary": "बांग्लादेश में जारी हिंसा के खौफ से आम जनजीवन बुरी तरह प्रभावित है। लोग घरों से बाहर निकलने में भी डर रहे हैं और अनिश्चितता के माहौल में जीने को मजबूर हैं।",
+        "summary": "बांग्लादेश में हिंसा का खौफ: घर से बाहर निकलने में भी डर रहे लोग, बोले- कब क्या हो जाए, कुछ पता नहीं Bangladesh People are afraid even step out homes, saying, there no telling what might happen at any moment.",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladesh-people-are-afraid-even-step-out-homes-saying-there-no-telling-what-might-happen-at-any-moment-2026-12-29",
-        "time": "2026-12-29T22:57:33.644082+00:00",
+        "time": "2026-12-29T23:25:50.602262+00:00",
         "category": "दुनिया"
       },
       {
@@ -236,25 +244,17 @@
         "summary": "Raul castro family kill him us capture cuba attack Nicolas Maduro वेनेजुएला के राष्ट्रपति निकोलस मादुरो की गिरफ्तारी ने क्यूबा के पूर्व राष्ट्रपति राउल कास्त्रो की चिंता बढ़ा दी है। मीडिया रिपोर्ट के मुताबिक, 95 वर्षीय क",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/raul-castro-family-kill-him-us-capture-cuba-attack-nicolas-maduro-2026-12-29",
-        "time": "2026-12-29T22:57:33.644102+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "क्यूबा में हमला: यूएस की एयर स्ट्राइक के बाद भारत ने जारी की एडवाइजरी, कौन-कौन से दस्तावेज साथ रखने को कहा?",
-        "summary": "क्यूबा में हमला: यूएस की एयर स्ट्राइक के बाद भारत ने जारी की एडवाइजरी, कौन-कौन से दस्तावेज साथ रखने को कहा? Attack in Cuba: India issues an advisory following US airstrikes—what documents has it asked people to carry?",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/attack-in-cuba-india-issues-an-advisory-following-us-airstrikes-what-documents-has-it-asked-people-to-carry-2026-12-29",
-        "time": "2026-12-29T22:57:33.644123+00:00",
+        "time": "2026-12-29T23:25:50.602271+00:00",
         "category": "दुनिया"
       }
     ],
     "sports": [
       {
         "title": "डोपिंग पर लगाम लगाने के लिए रास्ता साफ: अब सप्लाई करने वालों पर कसेगा शिकंजा, संसद से पास हुआ संशोधन विधेयक",
-        "summary": "खेलों में डोपिंग रोकने के लिए संसद में संशोधन विधेयक पास हो गया है। अब खिलाड़ियों के साथ-साथ प्रतिबंधित दवाएं सप्लाई करने वालों पर भी सख्त कार्रवाई की जाएगी।",
+        "summary": "Sports Minister Mansukh Mandaviya Introduces Anti Doping Amendment Bill 2026 in Lok Sabha खेलों में डोपिंग पर लगेगी लगाम: एंटी-डोपिंग कानून में संशोधन के लिए लोकसभा में विधेयक पेश, अब आगे क्या?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/sports-minister-mansukh-mandaviya-introduces-anti-doping-amendment-bill-2026-in-lok-sabha-2026-12-29",
-        "time": "2026-12-29T22:57:33.713717+00:00",
+        "time": "2026-12-29T23:25:50.934877+00:00",
         "category": "खेल"
       },
       {
@@ -262,31 +262,31 @@
         "summary": "Harmilan Bains, WWE Tryout, Asian Games, Indian Athlete, Professional Wrestling, Roadies, Athletics एशियन गेम्स में दो रजत पदक जीत चुकीं भारतीय धाविका हरमिलन बैंस अब प्रोफेशनल रेसलिंग में नई पारी शुरू करने की तैयारी में ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/sports/asian-games-medalist-harmilan-bains-selected-for-wwe-tryout-set-for-new-career-challenge-2026-12-29",
-        "time": "2026-12-29T22:57:33.713753+00:00",
+        "time": "2026-12-29T23:25:50.934905+00:00",
         "category": "खेल"
       },
       {
         "title": "शतरंज: राष्ट्रपति मुर्मू और पीएम मोदी ने प्रणव वी को दी बधाई, विश्व रैपिड चैंपियन बनने पर कही ये बात",
-        "summary": "PM Narendra Modi, Pranav V, FIDE World Rapid Championship 2026, Magnus Carlsen, R Praggnanandhaa, Viswanathan Anand, Chess भारतीय ग्रैंडमास्टर प्रणव वी ने विश्व रैपिड शतरंज चैंपियनशिप का खिताब जीतकर इतिहास रच दिया। वह इस",
+        "summary": "भारतीय ग्रैंडमास्टर प्रणव वी ने मैग्नस कार्लसन को पछाड़कर विश्व रैपिड शतरंज चैंपियनशिप का खिताब जीत लिया है। उनकी इस ऐतिहासिक उपलब्धि पर राष्ट्रपति मुर्मू और पीएम मोदी ने उन्हें बधाई दी है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/other-sports/pm-modi-congratulates-pranav-v-on-historic-fide-world-rapid-championship-triumph-2026-12-29",
-        "time": "2026-12-29T22:57:33.713780+00:00",
+        "time": "2026-12-29T23:25:50.934923+00:00",
         "category": "खेल"
       },
       {
         "title": "11 साल की बच्ची की क्रिसमस चिट्ठी पढ़कर क्यों पिघला लियोनल मेसी का दिल? बाढ़ पीड़ितों की मदद के लिए बढ़ाया हाथ",
-        "summary": "अर्जेंटीना में बाढ़ पीड़ितों की मदद की गुहार लगाने वाली 11 वर्षीय एंटोनिया की क्रिसमस चिट्ठी पढ़कर स्टार फुटबॉलर लियोनल मेसी का दिल पसीज गया और उन्होंने तुरंत राहत सामग्री भेजी।",
+        "summary": "Lionel Messi, Antonia Garcia, Lionel Messi Charity, Argentina Floods, Paso de la Patria, Christmas Letter, Antonela Roccuzzo, Argentina Football, Flood Relief, Corrientes Province अर्जेंटीना की 11 वर्षीय एंटोनिया गार्सिय",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/lionel-messi-responds-to-11-year-old-girl-s-christmas-letter-offers-help-to-flood-hit-argentine-town-2026-12-29",
-        "time": "2026-12-29T22:57:33.713803+00:00",
+        "time": "2026-12-29T23:25:50.934934+00:00",
         "category": "खेल"
       },
       {
         "title": "क्यूबा पर हमले के बाद क्या बोले क्रिस्टियानो रोनाल्डो?: बड़े नेताओं से की खास अपील, संन्यास पर भी तोड़ी चुप्पी",
-        "summary": "क्यूबा पर अमेरिकी हमले की पुष्टि के ठीक एक दिन बाद दुबई के मंच से क्रिस्टियानो रोनाल्डो ने दुनिया के बड़े नेताओं से ऐसा क्या कह दिया? साथ ही 1,000 गोल के करीब पहुंचकर संन्यास पर उनकी पत्नी ने क्या शर्त रखी है? Cristiano ",
+        "summary": "दुबई में क्रिस्टियानो रोनाल्डो ने क्यूबा हमले पर दुनिया के बड़े नेताओं से खास अपील की है। साथ ही, उन्होंने अपने 1000 गोल के लक्ष्य और संन्यास को लेकर भी चुप्पी तोड़ी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/why-did-cristiano-ronaldo-urge-world-leaders-to-stop-the-war-after-donald-trump-s-cuba-strike-2026-12-29",
-        "time": "2026-12-29T22:57:33.713826+00:00",
+        "time": "2026-12-29T23:25:50.934946+00:00",
         "category": "खेल"
       },
       {
@@ -294,7 +294,7 @@
         "summary": "Aman Sehrawat, Antim Panghal, Indian Wrestling, Wrestling Federation of India, WFI, Zagreb Ranking Series, Zagreb International Tournament, National Wrestling Championships, Olympic Qualification, Indian Wrestlers अमन सह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/other-sports/aman-sehrawat-and-antim-panghal-to-skip-trials-for-zagreb-ranking-tournament-2026-12-29",
-        "time": "2026-12-29T22:57:33.713846+00:00",
+        "time": "2026-12-29T23:25:50.934956+00:00",
         "category": "खेल"
       },
       {
@@ -302,15 +302,15 @@
         "summary": "Shabad Gautam, Prime Volleyball League, PVL, Ahmedabad Defenders, Indian Volleyball, Volleyball, Shabad Gautam Age, India U17 Volleyball Team, Asian U16 Volleyball Championship, Pankaj Gautam, Vaibhav Sooryavanshi हिमाचल",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/other-sports/16-year-old-shabad-gautam-creates-history-in-prime-volleyball-league-fulfils-three-generations-dream-2026-12-29",
-        "time": "2026-12-29T22:57:33.713867+00:00",
+        "time": "2026-12-29T23:25:50.934967+00:00",
         "category": "खेल"
       },
       {
         "title": "संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
-        "summary": "वर्ष 2027 भारतीय जैवलिन थ्रो के लिए बेहद सुनहरा रहने की उम्मीद है। स्टार खिलाड़ी नीरज चोपड़ा के साथ-साथ कई अन्य युवा एथलीट भी देश की उम्मीदों को पंख देंगे।",
+        "summary": "Indian Javelin Throw in 2027: Three Athletes to Watch Alongside Neeraj Chopra संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/indian-javelin-throw-in-2027-three-athletes-to-watch-alongside-neeraj-chopra-2026-12-28",
-        "time": "2026-12-29T22:57:33.713882+00:00",
+        "time": "2026-12-29T23:25:50.934975+00:00",
         "category": "खेल"
       },
       {
@@ -318,7 +318,7 @@
         "summary": "Pranav Venkatesh Becomes First Indian Since Viswanathan Anand to Win World Rapid Championship शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/pranav-venkatesh-becomes-first-indian-since-viswanathan-anand-to-win-world-rapid-championship-2026-12-28",
-        "time": "2026-12-29T22:57:33.713898+00:00",
+        "time": "2026-12-29T23:25:50.934983+00:00",
         "category": "खेल"
       },
       {
@@ -326,7 +326,7 @@
         "summary": "Shabbir Ali Questions One-Year Suspension, Says He Was Denied Chance to Defend Himself फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/shabbir-ali-questions-one-year-suspension-says-he-was-denied-chance-to-defend-himself-2026-12-28",
-        "time": "2026-12-29T22:57:33.713958+00:00",
+        "time": "2026-12-29T23:25:50.934991+00:00",
         "category": "खेल"
       }
     ],
@@ -336,7 +336,7 @@
         "summary": "शाहरुख खान की फिल्म 'किंग' को लेकर इन दिनों काफी चर्चा हो रही है। इसी बीच अभिनेता अरशद वारसी ने फिल्म की जमकर तारीफ की है। जानिए उन्होंने क्या कुछ कहा।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/arshad-warsi-praises-shah-rukh-khan-king-lauds-suhana-khan-performance-2026-12-29",
-        "time": "2026-12-29T22:57:34.060752+00:00",
+        "time": "2026-12-29T23:25:51.295351+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,7 +344,7 @@
         "summary": "साल 2026 में सिंगर काजी तौकीर बिग बॉस 20 के चलते काफी चर्चा में रहे। उनके अलावा भी कई सितारों ने बॉलीवुड में कमबैक किया। जानिए 2026 में किन सितारों ने मनोरंजन जगत में फिर से वापसी की।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/celebrities-comeback-in-2026-qazi-touqeer-preity-zinta-imran-khan-and-karisma-kapoor-return-to-spotlight-2026-12-29",
-        "time": "2026-12-29T22:57:34.060796+00:00",
+        "time": "2026-12-29T23:25:51.295380+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -352,7 +352,7 @@
         "summary": "शाहरुख खान की 'किंग' 24 दिसंबर को रिलीज हो गई है। फिल्म रिलीज के बाद से ही शानदार कमाई कर रही है। हालांकि वीकएंड के बाद इसकी कमाई में गिरावट देखने को मिली है। Read latest hindi news (ताजा हिन्दी समाचार) on box office col",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/box-office-collection-king-nears-200-crore-avengers-doomsday-inches-towards-500-crore-in-india-2026-12-29",
-        "time": "2026-12-29T22:57:34.060823+00:00",
+        "time": "2026-12-29T23:25:51.295392+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +360,7 @@
         "summary": "मुकेश खन्ना का मशहूर टीवी शो 'शक्तिमान' अब ओटीटी प्लेटफॉर्म पर स्ट्रीम हो रहा है। अब आपको इस सुपरहीरो को देखने के लिए टीवी पर इसके आने का इंतजार नहीं करना पड़ेगा। आप घर बैठे कभी भी अपने पसंदीदा शो का आनंद ले सकते हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/shaktimaan-now-streaming-on-jiohotstar-where-to-watch-mukesh-khanna-iconic-90s-superhero-show-2026-12-29",
-        "time": "2026-12-29T22:57:34.060849+00:00",
+        "time": "2026-12-29T23:25:51.295404+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,15 +368,15 @@
         "summary": "बॉलीवुड के महानायक अमिताभ बच्चन अपने बंगले 'जलसा' को लेकर चर्चा में आ गए हैं। 'जलसा' के मालिकाना हक को लेकर अमिताभ के भाई की पूर्व पत्नी ने सवाल खड़े किए हैं। जानिए क्या है पूरा मामला।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/amitabh-bachchan-offers-200-crore-to-settle-jalsa-bungalow-dispute-know-more-2026-12-29",
-        "time": "2026-12-29T22:57:34.060872+00:00",
+        "time": "2026-12-29T23:25:51.295415+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "क्यों विलेन बन रहे बड़े कलाकार?: अक्षय कुमार और यश से अभिषेक बच्चन तक, जानें कैसे बदली खलनायक की कास्टिंग?",
-        "summary": "हाल ही में फिल्म 'किंग' में एक्टर अभिषेक बच्चन विलेन के किरदार में नजर आए। इससे पहले 'हैवान' में अक्षय कुमार और 'रामायण' में यश ने नेगेटिव रोल निभाया था। अब जानिए क्यों बॉलीवुड के बड़े-बड़े हीरो विलेन का किरदार निभा रहे ",
+        "summary": "बॉलीवुड में अब बड़े स्टार्स जैसे अक्षय कुमार, यश और अभिषेक बच्चन हीरो की बजाय खलनायक के किरदार निभाने में अधिक रुचि दिखा रहे हैं। कास्टिंग के इस बदलते ट्रेंड के पीछे मुख्य वजह इन नेगेटिव रोल्स का बढ़ता महत्व और दर्शकों की नई पसंद है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/from-abhishek-bachchan-to-akshay-kumar-and-yash-celebs-who-turned-villains-in-bollywood-2026-12-29",
-        "time": "2026-12-29T22:57:34.060898+00:00",
+        "time": "2026-12-29T23:25:51.295427+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -384,7 +384,7 @@
         "summary": "गीतकार और मशहूर लेखक जावेद अख्तर अपने बयानों की वजह से काफी चर्चा में रहते हैं। अब जावेद ने अमेरिका के राष्ट्रपति को लेकर बड़ा बयान दिया है। जानिए क्या है पूरा मामला।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/javed-akhtar-slams-donald-trump-over-reported-us-strikes-on-cuba-calls-him-a-street-bully-2026-12-29",
-        "time": "2026-12-29T22:57:34.060946+00:00",
+        "time": "2026-12-29T23:25:51.295437+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -392,7 +392,7 @@
         "summary": "एक्ट्रेस ट्विंकल खन्ना आज अपना 53वां जन्मदिन मना रही हैं। इस मौके पर उनके पति और एक्टर अक्षय कुमार ने उन्हें खास तरीके से विश किया है। जानिए क्या है पूरा मामला।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/akshay-kumar-birthday-wish-for-twinkle-khanna-actor-shares-unseen-photo-and-calls-her-his-jackpot-2026-12-29",
-        "time": "2026-12-29T22:57:34.060972+00:00",
+        "time": "2026-12-29T23:25:51.295446+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -400,7 +400,7 @@
         "summary": "हैरी पॉटर की जादुई दुनिया एक बार फिर दर्शकों के बीच लौट आई है। 'हैरी पॉटर एंड द फिलॉसफर्स स्टोन' को लेकर फैंस में काफी एक्साइटमेंट है। अब सीरीज ने रिलीज के कुछ ही दिनों में बड़ी उपलब्धि हासिल की है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/hollywood/harry-potter-series-gets-around-46-million-global-viewers-in-first-3-days-2026-12-29",
-        "time": "2026-12-29T22:57:34.060997+00:00",
+        "time": "2026-12-29T23:25:51.295457+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -408,7 +408,7 @@
         "summary": "सोशल मीडिया पर एक स्क्रीनशॉट तेजी से वायरल हो रहा है। इसमें रेड चिलीज एंटरटेनमेंट की वेबसाइट की हैक होने की खबर सामने आई है। फिलहाल इस मामले में कोई आधिकारिक बयान सामने नहीं आया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/shahrukh-khan-production-house-red-chillies-website-hacked-viral-page-shows-dhurandhar-2026-12-29",
-        "time": "2026-12-29T22:57:34.061019+00:00",
+        "time": "2026-12-29T23:25:51.295467+00:00",
         "category": "मनोरंजन"
       }
     ],
@@ -418,7 +418,7 @@
         "summary": "साल 2026 में रिकॉर्ड हाई से सोना 30% और चांदी 61% तक टूटी। जानिए 2027 की पहली तिमाही के बाद क्या सोना फिर 1.75 लाख रुपये के पार जाएगा? पढ़ें विशेषज्ञों की राय और पूरा ईयर-एंडर विश्लेषण!",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/gold-silver-year-ender-2026-gold-drops-30-silver-falls-61-from-peak-will-prices-rebound-to-rs-1-75-lakh-2026-12-29",
-        "time": "2026-12-29T22:57:34.364866+00:00",
+        "time": "2026-12-29T23:25:51.981398+00:00",
         "category": "बिजनेस"
       },
       {
@@ -426,7 +426,7 @@
         "summary": "केंद्र सरकार ने नई ईपीएफ स्कीम 2026 के तहत प्रशासनिक शुल्क वेतन का 0.50% तय किया है, जो 29 जून 2026 से लागू होगा।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/epf-scheme-2026-govt-fixes-employer-administrative-charges-at-0-50-of-wages-retrospectively-from-june-29-2026-12-29",
-        "time": "2026-12-29T22:57:34.364902+00:00",
+        "time": "2026-12-29T23:25:51.981425+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,15 +434,15 @@
         "summary": "संसद की वित्त समिति ने कहा है कि भारत अभी क्रिप्टो नियमों के लिए तैयार नहीं है। जानें 9 बंद क्रिप्टो कंपनियों, 30% टैक्स, सीएआरएफ 2027 और निवेशकों की सुरक्षा से जुड़े बड़े खुलासे। पूरी खबर अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/cryptocurrency/crypto-regulations-parliamentary-panel-flags-investor-risks-as-9-registered-providers-shut-down-2026-12-29",
-        "time": "2026-12-29T22:57:34.364955+00:00",
+        "time": "2026-12-29T23:25:51.981439+00:00",
         "category": "बिजनेस"
       },
       {
         "title": "द बोनस मार्केट अपडेट: शेयर बाजार में बिकवाली हावी; सेंसेक्स 337 अंक टूटकर 82181 पर बंद, निफ्टी भी कमजोर हुआ",
-        "summary": "साल 2026 के आखिरी मंथली डेरिवेटिव्स एक्सपायरी के दिन भारतीय शेयर बाजार अपनी शुरुआती बढ़त को कायम नहीं रख सका और गिरावट के साथ बंद हुआ। मंगलवार, 29 दिसंबर को अंतरराष्ट्रीय बाजार में कच्चे",
+        "summary": "साल के आखिरी मंथली एक्सपायरी के दिन शेयर बाजार में भारी बिकवाली देखने को मिली। शुरुआती बढ़त गंवाकर सेंसेक्स 337 अंक टूटकर 82,181 पर बंद हुआ और निफ्टी में भी कमजोरी दर्ज की गई।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/bazaar/sensex-closing-bell-share-market-closing-sensex-nifty-share-market-news-and-updates-2026-12-29",
-        "time": "2026-12-29T22:57:34.364984+00:00",
+        "time": "2026-12-29T23:25:51.981452+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +450,7 @@
         "summary": "28-29 दिसंबर की रात तकनीकी खराबी से एसबीआई की डिजिटल बैंकिंग सेवाएं और योनो एप प्रभावित रहे। जानें रातभर के सात अपडेट्स, बैंकिंग सेक्टर के साइबर संकट और आरबीआई के नए नियमों से जुड़ी पूरी खबर पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/sbi-digital-banking-outage-technical-glitch-hits-yono-and-online-services-overnight-restored-past-3-am-2026-12-29",
-        "time": "2026-12-29T22:57:34.365001+00:00",
+        "time": "2026-12-29T23:25:51.981460+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +458,7 @@
         "summary": "टाटा ट्रस्ट्स की 4 जनवरी की बैठक में चैरिटी कमिश्नर की चेतावनी पर चर्चा संभव। जानिए सर दोराबजी टाटा ट्रस्ट के विवाद, टाटा संस की एजीएम और आरबीआई के पत्र से जुड़ा पूरा मामला आसान भाषा में। पूरी खबर अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/tata-trusts-row-sdtt-likely-to-discuss-charities-commissioner-s-settlement-or-action-warning-on-jan-4-2026-12-29",
-        "time": "2026-12-29T22:57:34.365024+00:00",
+        "time": "2026-12-29T23:25:51.981471+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +466,7 @@
         "summary": "शेख हसीना की बांग्लादेश वापसी की नाकाम कोशिश के बाद पेट्रापोल और घोजाडांगा लैंड पोर्ट पर व्यापार फिर शुरू हो गया। दो दिन से 600-700 ट्रक सीमा पर फंसे थे।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/india-bangladesh-trade-resumes-at-petrapole-and-ghojadanga-after-sheikh-hasina-failed-return-bid-2026-12-29",
-        "time": "2026-12-29T22:57:34.365044+00:00",
+        "time": "2026-12-29T23:25:51.981481+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,7 +474,7 @@
         "summary": "सर्राफा बाजार में मंगलवार को सोना ₹790 बढ़कर ₹1,25,770 प्रति 10 ग्राम और चांदी ₹2,240 उछलकर ₹1,51,010 प्रति किलो पर पहुंच गई। जानिए दिल्ली, मुंबई, लखनऊ, पटना, जयपुर और केरल के ताजा रेट्स, एमसीएक्स-ग्लोबल अपडेट और साल भर ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/bazaar/gold-silver-price-today-sone-chandi-ka-bhav-aaj-ke-sone-chandi-ka-bhav-bullion-market-prices-2026-12-29",
-        "time": "2026-12-29T22:57:34.365069+00:00",
+        "time": "2026-12-29T23:25:51.981494+00:00",
         "category": "बिजनेस"
       },
       {
@@ -482,7 +482,7 @@
         "summary": "Business Updates India annual Cash circulation growth Tata Trusts differences RBI SEBI Stocks Gold silver rate",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/business-updates-india-annual-cash-circulation-growth-tata-trusts-differences-rbi-sebi-stocks-gold-silver-rate-2026-12-29",
-        "time": "2026-12-29T22:57:34.365086+00:00",
+        "time": "2026-12-29T23:25:51.981502+00:00",
         "category": "बिजनेस"
       },
       {
@@ -490,7 +490,7 @@
         "summary": "मंगलवार के शुरुआती कारोबार में सेंसेक्स 105.83 अंक गिरकर 82,413.25 पर और निफ्टी 25,324.90 पर आ गया। HUL और BEL के शेयर 1% टूटे। जानिए सेक्टरों का हाल और ग्लोबल बाजारों के ताजा संकेत।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/bazaar/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-12-29",
-        "time": "2026-12-29T22:57:34.365107+00:00",
+        "time": "2026-12-29T23:25:51.981513+00:00",
         "category": "बिजनेस"
       }
     ],
@@ -552,19 +552,19 @@
         "category": "टेक्नोलॉजी"
       },
       {
-        "title": "Samsung Galaxy A18 5G में मिल सकती है सैटेलाइट कनेक्टिविटी, सर्टिफिकेशन साइट्स पर हुआ स्पॉट",
-        "summary": "Samsung Galaxy A18 5G में मिल सकती है सैटेलाइट कनेक्टिविटी, सर्टिफिकेशन साइट्स पर हुआ स्पॉट 91Mobiles",
-        "source": "91Mobiles",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDE2OTRBSHpmRks1N3pvME94V1IwVTQ2eHlfYW9MbGxtNGJQMnFhQnFtYWloakJmVkNjZDA1bkpwemdRMlVyMnNLcTQwUWpMYUJnSEZHblYzTjNmalk3bUJmcDBocWI0QXh4V0o3V2EwbXN4aXNyemFmeFExZWJEXzFaa3R1U1d1Z3A3aVhSNUpsOTlWLWVVLWxB0gGfAUFVX3lxTE5CdTFocUhTTWN4X0xoYUt5Slg1dTdqWG1iVlNEcmk2NXBPdzFySHBSZTFUZDFMeGFHQ3FGTnBJRXRkWXlQZzNVbGFDTjg3ZVBWdXNGY3QxNTlOZUlfU25wZUVZR2tHcTFHTHBQNUh2YVV6eXowamR4NFZtWnpOeWpaVG95QUVud01oX2xnaU5DMW9zSXdZQzg1aVJLbFBzNA?oc=5",
-        "time": "2026-12-29T12:20:24+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
         "title": "Motorola Razr 27 WPC डेटाबेस पर हुआ स्पॉट, डिजाइन और वायरलेस चार्जिंग आई सामने",
         "summary": "Motorola Razr 27 WPC डेटाबेस पर हुआ स्पॉट, डिजाइन और वायरलेस चार्जिंग आई सामने 91Mobiles Moto Razr X का चीन में प्री-ऑर्डर शुरू, 7 जनवरी को होगा लॉन्च 91Mobiles Motorola का नया फोल्डेबल 5G फोन: 165Hz डिस्प्ले, स्नैपड्रैग",
         "source": "91Mobiles",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWN1N2hGX09ib2N0WFBGYXhsR1ZGTmVRd1JSVHlPb2gwcnJLMVprVDlVSUVMSE90Njd2WDdFY3o1MDdfZjNuank4aXFTUjRydTd3ZDZGZHBMWEM3S3JyeDR2TkRtRmdOQWFMZ1RuUUdhaGlEZGtFS0RaNlZnM1dMaHg5b2lCbG9SVHNOYTZyQWlfTTZtdkpJN3ptWUJxRmdwT0HSAacBQVVfeXFMT3BBSUVjVU5qcGQ0MWZxaGlla2E4WTVyNVBEN3ozMXE0bzZXa0s0MHA5Yjk0cVpZbWhpa2x4VHAtS0NpcVdBSW9GQVg4bHlqTkZnaHpicWhnM2E4TVhfUmJnN2d4bS1KOGVXRmpESGpBbWoyblVQNW1MMkZrQlVrZ245VGNWWS1jZVA5U3hlbDFKQjZHdGxPem1vVzU3UHY4SmdZRjE3S0E?oc=5",
         "time": "2026-12-28T13:53:41+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "Samsung Galaxy A18 5G में मिल सकती है सैटेलाइट कनेक्टिविटी, सर्टिफिकेशन साइट्स पर हुआ स्पॉट",
+        "summary": "Samsung Galaxy A18 5G में मिल सकती है सैटेलाइट कनेक्टिविटी, सर्टिफिकेशन साइट्स पर हुआ स्पॉट 91Mobiles",
+        "source": "91Mobiles",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDE2OTRBSHpmRks1N3pvME94V1IwVTQ2eHlfYW9MbGxtNGJQMnFhQnFtYWloakJmVkNjZDA1bkpwemdRMlVyMnNLcTQwUWpMYUJnSEZHblYzTjNmalk3bUJmcDBocWI0QXh4V0o3V2EwbXN4aXNyemFmeFExZWJEXzFaa3R1U1d1Z3A3aVhSNUpsOTlWLWVVLWxB0gGfAUFVX3lxTE5CdTFocUhTTWN4X0xoYUt5Slg1dTdqWG1iVlNEcmk2NXBPdzFySHBSZTFUZDFMeGFHQ3FGTnBJRXRkWXlQZzNVbGFDTjg3ZVBWdXNGY3QxNTlOZUlfU25wZUVZR2tHcTFHTHBQNUh2YVV6eXowamR4NFZtWnpOeWpaVG95QUVud01oX2xnaU5DMW9zSXdZQzg1aVJLbFBzNA?oc=5",
+        "time": "2026-12-29T12:20:24+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
