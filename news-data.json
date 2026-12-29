@@ -1,34 +1,390 @@
 {
-  "updated": "2026-12-29T11:38:26.643948+05:30",
+  "updated": "2026-12-29T13:16:15.220374+05:30",
   "note": "आंशिक अपडेट (कुछ फ़ीड विफल रहे)",
   "categories": {
-    "home": [],
-    "india": [],
-    "world": [],
-    "sports": [],
+    "home": [
+      {
+        "title": "उड़ानों पर मौसम की मार: इंडिगो की धर्मशाला और लेह जाने वाली फ्लाइट पर असर, यात्रियों को कंपनी ने क्या सलाह दी?",
+        "summary": "खराब मौसम और बर्फबारी के कारण इंडिगो की धर्मशाला और लेह जाने वाली उड़ानें प्रभावित हुई हैं। एयरलाइन ने यात्रियों को यात्रा से पहले अपनी फ्लाइट की स्थिति जांचने की सलाह दी है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/weather-snowfall-hits-flight-ops-indigo-air-india-and-other-flights-affected-airline-moca-passenger-advisory-2026-12-29",
+        "time": "2026-12-29T07:46:03.081302+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "संसद शीत सत्र LIVE: लोकसभा में प्रश्नकाल की शुरुआत, आज राज्यसभा में आदिवासियों के मामले पर होगी चर्चा",
+        "summary": "संसद के शीतकालीन सत्र के दौरान आज लोकसभा की शुरुआत प्रश्नकाल से हुई है। वहीं, उच्च सदन राज्यसभा में आज विशेष रूप से आदिवासी समुदायों से जुड़े विभिन्न अहम मुद्दों पर विस्तार से चर्चा की जाएगी।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/live/india-news/parliament-winter-session-live-lok-sabha-question-hour-tribal-communities-issues-in-rajya-sabha-hindi-updates-2026-12-29",
+        "time": "2026-12-29T07:46:03.081337+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "सियासत: प्रियंका को राहुल गांधी की कौन सी बात अच्छी नहीं लगती, भाजपा पर झूठ बोलने का आरोप लगाकर क्या बोलीं?",
+        "summary": "कांग्रेस नेत्री प्रियंका गांधी ने राहुल गांधी की कुछ बातें नपसंद होने की बात कही और भाजपा पर जनता से झूठ बोलने का गंभीर आरोप लगाया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/congress-politics-priyanka-says-does-not-like-rahul-gandhi-words-at-times-accused-bjp-of-lying-news-2026-12-29",
+        "time": "2026-12-29T07:46:03.081356+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "व्हाट्सएप पर 2500 रुपये के गिफ्ट का फर्जी मैसेज वायरल: गलती से भी लिंक पर न करें क्लिक, पीआईबी ने किया अलर्ट",
+        "summary": "व्हाट्सएप पर पीएम मोदी के नाम से 2500 रुपये का फर्जी गिफ्ट मैसेज वायरल हो रहा है। पीआईबी ने चेतावनी दी है कि इस लिंक पर क्लिक करने से आपकी निजी और बैंकिंग जानकारी चोरी हो सकती है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/technology/tech-diary/whatsapp-new-year-gift-scam-fake-rs-2500-message-alert-2026-12-29",
+        "time": "2026-12-29T07:46:03.081372+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "यूपी: कंटेंट क्रिएटर शादाब जकाती ने किया दूसरा निकाह, कौन है उनकी रीलबाज बेगम? दोनों पहले से हैं शादीशुदा",
+        "summary": "सोशल मीडिया पर '10 रुपये का बिस्कुट' डायलॉग से मशहूर कंटेंट क्रिएटर शादाब जकाती ने अपनी साथी क्रिएटर इरम के साथ दूसरा निकाह कर लिया है। दोनों की यह दूसरी शादी है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/photo-gallery/uttar-pradesh/meerut/shadab-jakati-second-marriage-who-is-his-reel-creator-wife-iram-both-were-already-married-2026-12-29",
+        "time": "2026-12-29T07:46:03.081385+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "बिहार एनकाउंटर फाइल्स 2026: कहीं ऑपरेशन लंगड़ा तो कहीं पिड़दान, किन मुठभेड़ों पर सम्राट-तेजस्वी आए आमने-सामने?",
+        "summary": "बिहार में 2026 में अपराधियों के खिलाफ पुलिस एनकाउंटर तेज हो गए हैं, जिससे राज्य का राजनीतिक माहौल गर्म हो गया है और सम्राट चौधरी तथा तेजस्वी यादव आमने-सामने आ गए हैं।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/bihar/patna/happy-new-year-2027-bihar-encounter-files-2026-full-and-half-encounters-bihar-police-tejashwi-yadav-cm-samrat-2026-12-29",
+        "time": "2026-12-29T07:46:03.081399+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "आसनसोल हादसा: खदान में पानी ने बढ़ाई टेंशन, शवों की तलाश के लिए बचाव अभियान जारी; क्या है अपडेट?",
+        "summary": "आसनसोल की खदान में हुए हादसे के बाद बचाव कार्य जारी है। हालांकि, अंदर भरे पानी के कारण राहत और तलाश अभियान में भारी बाधा आ रही है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/west-bengal-mine-blast-update-underground-water-hampers-rescue-search-for-bodies-continues-2026-12-29",
+        "time": "2026-12-29T07:46:03.081412+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "बस्ती मंडल: कभी सपा का दबदबा तो कभी भाजपा का क्लीन स्वीप, पिछले तीन चुनावों में ऐसे बदले यहां के चुनावी समीकरण",
+        "summary": "उत्तर प्रदेश के बस्ती मंडल में पिछले तीन विधानसभा चुनावों के दौरान राजनीतिक समीकरण तेजी से बदले हैं। यहाँ कभी सपा का दबदबा रहा, तो कभी भाजपा ने शानदार प्रदर्शन करते हुए क्लीन स्वीप किया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/election/uttar-pradesh-assembly-election-basti-division-history-political-equation-bjp-sp-bsp-congress-rld-sbsp-2026-12-29",
+        "time": "2026-12-29T07:46:03.081429+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "चमके सोना-चांदी: ₹2,240 उछलकर ₹1.51 लाख के पार निकली चांदी, गोल्ड भी ₹790 महंगा- जानें आपके शहर का भाव?",
+        "summary": "सर्राफा बाजार में मंगलवार को सोने की कीमत में ₹790 की तेजी आई, जिससे यह ₹1,25,770 प्रति 10 ग्राम हो गया। वहीं, चांदी ₹2,240 उछलकर ₹1,51,010 प्रति किलो पर पहुंच गई।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/bazaar/gold-silver-price-today-sone-chandi-ka-bhav-aaj-ke-sone-chandi-ka-bhav-bullion-market-prices-2026-12-29",
+        "time": "2026-12-29T07:46:03.081443+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "सुकेश चंद्रशेखर: डॉक्यूमेंट्री के विवादित हिस्से हटाने की मांग, दिल्ली हाईकोर्ट में दी चुनौती; कब होगी सुनवाई?",
+        "summary": "सुकेश चंद्रशेखर ने अपनी डॉक्यूमेंट्री के विवादित हिस्सों को हटाने की मांग को लेकर दिल्ली हाईकोर्ट की डिवीजन बेंच का रुख किया है। सिंगल जज से राहत न मिलने पर यह चुनौती दी गई है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/sukesh-chandrashekhar-documentary-he-has-approaches-division-bench-seeks-removal-specific-portions-2026-12-29",
+        "time": "2026-12-29T07:46:03.081458+00:00",
+        "category": "होम"
+      }
+    ],
+    "india": [
+      {
+        "title": "बाबा रामदेव का बंगाल दौरा: योगगुरु बोले- भारत कभी इस्लामिक या ईसाई देश नहीं रहा, धार्मिक आजादी पर क्या कहा?",
+        "summary": "पश्चिम बंगाल दौरे पर योगगुरु बाबा रामदेव ने कहा कि भारत कभी इस्लामिक या ईसाई देश नहीं रहा है। उन्होंने देश में सभी को अपनी संस्कृति के अनुसार जीने की धार्मिक स्वतंत्रता होने की बात भी कही।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/baba-ramdev-says-india-was-never-an-islamic-or-christian-nation-wb-gained-freedom-in-may-2026-12-29",
+        "time": "2026-12-29T07:46:03.452144+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "राहुल गांधी को स्पीकर की नसीहत: लोकसभा में ओम बिरला ने कहा- सदन का इस्तेमाल करना सही नहीं, क्या है पूरा मामला?",
+        "summary": "लोकसभा अध्यक्ष ओम बिरला ने राहुल गांधी को नसीहत देते हुए कहा कि सदन का इस तरह इस्तेमाल करना उचित नहीं है। यह घटना संसद की कार्यवाही के दौरान चर्चा का विषय बनी रही।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/om-birla-advice-to-rahul-gandhi-says-in-the-lok-sabha-that-using-the-house-in-this-manner-is-not-appropriate-2026-12-29",
+        "time": "2026-12-29T07:46:03.452183+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "उड़ानों पर मौसम की मार: इंडिगो की धर्मशाला और लेह जाने वाली फ्लाइट पर असर, यात्रियों को कंपनी ने क्या सलाह दी?",
+        "summary": "खराब मौसम और बर्फबारी के कारण इंडिगो की धर्मशाला और लेह जाने वाली उड़ानें प्रभावित हुई हैं। एयरलाइन ने यात्रियों को सलाह दी है कि वे घर से निकलने से पहले अपनी फ्लाइट का स्टेटस जरूर चेक कर लें।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/weather-snowfall-hits-flight-ops-indigo-air-india-and-other-flights-affected-airline-moca-passenger-advisory-2026-12-29",
+        "time": "2026-12-29T07:46:03.452201+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "तमिलनाडु: सीएम विजय का तिरुनेलवेली दौरा, 600 करोड़ की परियोजनाओं की देंगे सौगात; रोडशो के लिए क्या इंतजाम?",
+        "summary": "तमिलनाडु के मुख्यमंत्री विजय तिरुनेलवेली के दौरे पर हैं, जहाँ वे 600 करोड़ रुपये की विकास परियोजनाओं का उद्घाटन करेंगे। उनके इस दौरे और रोडशो को लेकर सुरक्षा के पुख्ता इंतजाम किए गए हैं।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/tamil-nadu-cm-vijay-to-visit-tirunelveli-set-to-unveil-projects-worth-600-crore-2026-12-29",
+        "time": "2026-12-29T07:46:03.452212+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "आसनसोल हादसा: खदान में पानी ने बढ़ाई टेंशन, शवों की तलाश के लिए बचाव अभियान जारी; क्या है अपडेट?",
+        "summary": "पश्चिम बंगाल के आसनसोल स्थित खदान में हुए हादसे के बाद, अंदर भरे पानी के कारण बचाव कार्य में भारी बाधा आ रही है। प्रशासन द्वारा लापता शवों की तलाश के लिए राहत अभियान अभी भी जारी है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/west-bengal-mine-blast-update-underground-water-hampers-rescue-search-for-bodies-continues-2026-12-29",
+        "time": "2026-12-29T07:46:03.452226+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "सियासत: प्रियंका को राहुल गांधी की कौन सी बात अच्छी नहीं लगती, भाजपा पर झूठ बोलने का आरोप लगाकर क्या बोलीं?",
+        "summary": "Congress Politics Priyanka says does not like Rahul Gandhi words at times accused BJP of lying news सियासत: प्रियंका को राहुल गांधी की कौन सी बात अच्छी नहीं लगती, भाजपा पर झूठ बोलने का आरोप लगाकर क्या बोलीं?",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/congress-politics-priyanka-says-does-not-like-rahul-gandhi-words-at-times-accused-bjp-of-lying-news-2026-12-29",
+        "time": "2026-12-29T07:46:03.452242+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "शेख हसीना का ऑडियो संदेश: 'गरीबी लौटी, 1400 बच्चों की मौत'; बांग्लादेश ने भारतीय उच्चायुक्त को तलब किया",
+        "summary": "शेख हसीना का ऑडियो संदेश: 'गरीबी लौटी, 1400 बच्चों की मौत'; बांग्लादेश ने भारतीय उच्चायुक्त को तलब किया--Sheikh Hasina Attacks Bangladesh Government, Claim Children Died Due to Vaccine Shortage; India Envoy Summoned",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/sheikh-hasina-attacks-bangladesh-government-claim-children-died-due-to-vaccine-shortage-india-envoy-summoned-2026-12-29",
+        "time": "2026-12-29T07:46:03.452256+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "कमल योजना के अब इस दिन आएंगे 10,000, जिनके नाम में गड़बड़ी उनके...",
+        "summary": "लाड़ली बहना (कमल) योजना की 10,000 रुपये की पहली किस्त अब इस दिन आएगी। जिन महिलाओं के नाम में गड़बड़ी है, उनके लिए सुधार के बाद राशि भेजी जाएगी।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/video/india-news/the-kamal-yojana-funds-benefits-will-now-arrive-on-this-date-for-those-with-discrepancies-in-their-names-2026-12-29",
+        "time": "2026-12-29T07:46:03.452271+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "संसद शीत सत्र LIVE: राज्यसभा में आदिवासियों के कल्याण पर चर्चा, खरगे ने  सरकार को राजनीतिकरण पर कैसे घेरा?",
+        "summary": "Parliament Winter Session LIVE Lok Sabha Question Hour tribal communities issues in Rajya Sabha hindi updates",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/live/india-news/parliament-winter-session-live-lok-sabha-question-hour-tribal-communities-issues-in-rajya-sabha-hindi-updates-2026-12-29",
+        "time": "2026-12-29T07:46:03.452281+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "कश्मीर में बर्फ में दबे 4 जवानों का बलिदान वैष्णो देवी यात्रा पर भी आया बड़ा अपडेट",
+        "summary": "कश्मीर में रिकॉर्ड तोड़ बर्फबारी और हिमस्खलन ने भारी तबाही मचाई है। हादसों में अब तक 15 लोगों की मौत हो गई, जबकि कई लोग लापता हैं।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/video/india-news/sacrifice-of-4-soldiers-buried-in-snow-in-kashmir-major-update-regarding-the-vaishno-devi-pilgrimage-as-well-2026-12-29",
+        "time": "2026-12-29T07:46:03.452294+00:00",
+        "category": "देश"
+      }
+    ],
+    "world": [
+      {
+        "title": "क्यूबा में अमेरिकी हमला: 24 घंटे बाद कैसे हैं हालात? भारतीय राजदूत ने दिया अपडेट, कोई भी नागरिक नहीं फंसा",
+        "summary": "Cuba Mostly Normal After US Attacks: Indian Ambassador Gives Update, Says No Indians Are Stranded",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/cuba-mostly-normal-after-us-attacks-indian-ambassador-gives-update-says-no-indians-are-stranded-2026-12-29",
+        "time": "2026-12-29T07:46:03.874352+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "जहाज पर ड्रोन हमला: भारतीय नाविक की मौत, 17 भारतीय क्रू मेंबर थे सवार; यूएई के खोर फक्कान पहुंचाया गया पोत",
+        "summary": "जहाज पर ड्रोन हमला: भारतीय नाविक की मौत, 17 भारतीय क्रू मेंबर थे सवार; UAE के खोर फक्कान पहुंचाया गया पोत--Drone Attack on MV Ocean Freedom: Sailor Killed in Drone Attack On Vessel Carrying 17 Indian Seafarers",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-near-uae-hindi-update-2026-12-29",
+        "time": "2026-12-29T07:46:03.874387+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "एलन मस्क की मैनेजरों को सलाह: एआई एजेंट्स को चैटबॉट नहीं, समझदार कर्मचारी समझें; क्यों कही ये बात?",
+        "summary": "एलन मस्क ने मैनेजरों को सलाह दी है कि वे एआई एजेंट्स को केवल चैटबॉट न समझें, बल्कि उन्हें अत्यधिक बुद्धिमान और सक्षम कर्मचारियों की तरहtreat करें।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/elon-musk-s-advice-for-managers-treat-ai-agents-like-highly-intelligent-employees-2026-12-29",
+        "time": "2026-12-29T07:46:03.874401+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "बांग्लादेश: शेख हसीना वापसी में नाकाम, ढाका में बीएनपी-जमात के समर्थकों ने लगाए नारे, आखिर क्या है सियासी खेल?",
+        "summary": "बांग्लादेश: शेख हसीना की वापसी नाकाम, ढाका में बीएनपी-जमात के समर्थकों ने लगाए नारे, आखिर क्या है सियासी खेल?----Bangladesh Politics: BNP, Jamaat and NCP Celebrate Sheikh Hasina's Failed Return in Dhaka",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/bangladesh-politics-bnp-jamaat-and-ncp-celebrate-sheikh-hasina-s-failed-return-in-dhaka-2026-12-29",
+        "time": "2026-12-29T07:46:03.874413+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "कैलिफोर्निया के गुरुद्वारे में हिंसा: पुलिस बोली- वारदात 'घृणा अपराध' नहीं, फायरिंग में एक की मौत; कितने घायल?",
+        "summary": "कैलिफोर्निया के एक गुरुद्वारे में हुई गोलीबारी में एक व्यक्ति की मौत हो गई। पुलिस ने इसे धर्म आधारित घृणा अपराध मानने से इंकार किया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/man-dies-after-california-in-usa-sikh-temple-shooting-police-say-no-evidence-of-faith-based-hate-crime-2026-12-29",
+        "time": "2026-12-29T07:46:03.874427+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "एनवीडिया चिप कांड: मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय",
+        "summary": "एनवीडिया चिप कांड: मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय Singapore first to file criminal charges against Megaspeed over suspected illegal Nvidia chip supply to China",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/singapore-first-to-file-criminal-charges-against-megaspeed-over-suspected-illegal-nvidia-chip-supply-to-china-2026-12-29",
+        "time": "2026-12-29T07:46:03.874438+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "खुलासा: ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान",
+        "summary": "खुलासा: ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान Trump rushed into Iran war without full preparation, US Air Force had to bear the losses",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/trump-rushed-into-iran-war-without-full-preparation-us-air-force-had-to-bear-the-losses-2026-12-29",
+        "time": "2026-12-29T07:46:03.874450+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "वर्ल्ड अपडेट: यूएस में घायल पूर्व सैनिकों के मुआवजे से जुड़ा कानून लागू; यूक्रेन पर रूसी हमले में चार की मौत",
+        "summary": "World Updates Of 29 Dec: World News, US-Iran Crisis, Russia Ukraine War, US, China; World News In Hindi - वर्ल्ड अपडेट: यूएस में घायल पूर्व सैनिकों के मुआवजे से जुड़ा कानून लागू; यूक्रेन पर रूसी हमले में चार की मौत",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/world-updates-of-29-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-29",
+        "time": "2026-12-29T07:46:03.874464+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "मातृभूमि या मौत: क्यूबा ने अमेरिकी हमले के आगे झुकने से किया इनकार; ट्रंप की कार्रवाई की दुनियाभर में निंदा",
+        "summary": "क्यूबा ने अमेरिकी हमले के आगे झुकने से साफ इनकार करते हुए \"मातृभूमि या मौत\" का नारा दिया है। ट्रंप प्रशासन की इस कार्रवाई की दुनियाभर में तीखी निंदा हो रही है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/cuba-refuses-to-bow-to-us-attack-trump-s-action-condemned-worldwide-2026-12-29",
+        "time": "2026-12-29T07:46:03.874476+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "'मैं बातें नहीं काम करता हूं': क्यूबा पर हमले के बीच मैकों पर क्यों भड़के ट्रंप? ईरान और होर्मुज पर क्या कहा?",
+        "summary": "Trump Targeted Macron Amid Cuba Strike: 'I Take Care of Business, Unlike Emmanuel'; What He Said on Iran War - मैकों पर क्यों भड़के ट्रंप?: क्यूबा पर हमले के बीच बोले- मैं बातें नहीं काम करता हूं; ईरान से जंग पर क्या कहा",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/trump-targeted-macron-amid-cuba-strike-i-take-care-of-business-unlike-emmanuel-what-he-said-on-iran-war-2026-12-29",
+        "time": "2026-12-29T07:46:03.874490+00:00",
+        "category": "दुनिया"
+      }
+    ],
+    "sports": [
+      {
+        "title": "11 साल की बच्ची की क्रिसमस चिट्ठी पढ़कर क्यों पिघला लियोनल मेसी का दिल? बाढ़ पीड़ितों की मदद के लिए बढ़ाया हाथ",
+        "summary": "Lionel Messi, Antonia Garcia, Lionel Messi Charity, Argentina Floods, Paso de la Patria, Christmas Letter, Antonela Roccuzzo, Argentina Football, Flood Relief, Corrientes Province अर्जेंटीना की 11 वर्षीय एंटोनिया गार्सिय",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/football/lionel-messi-responds-to-11-year-old-girl-s-christmas-letter-offers-help-to-flood-hit-argentine-town-2026-12-29",
+        "time": "2026-12-29T07:46:03.932891+00:00",
+        "category": "खेल"
+      },
+      {
+        "title": "क्यूबा पर हमले के बाद क्या बोले क्रिस्टियानो रोनाल्डो?: बड़े नेताओं से की खास अपील, संन्यास पर भी तोड़ी चुप्पी",
+        "summary": "क्यूबा पर अमेरिकी हमले की पुष्टि के ठीक एक दिन बाद दुबई के मंच से क्रिस्टियानो रोनाल्डो ने दुनिया के बड़े नेताओं से ऐसा क्या कह दिया? साथ ही 1,000 गोल के करीब पहुंचकर संन्यास पर उनकी पत्नी ने क्या शर्त रखी है? Cristiano ",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/football/why-did-cristiano-ronaldo-urge-world-leaders-to-stop-the-war-after-donald-trump-s-cuba-strike-2026-12-29",
+        "time": "2026-12-29T07:46:03.932925+00:00",
+        "category": "खेल"
+      },
+      {
+        "title": "कुश्ती: अमन सहरावत और अंतिम पंघाल को क्यों नहीं देना होगा ट्रायल? जागरेब टूर्नामेंट के लिए बदला फैसला",
+        "summary": "Aman Sehrawat, Antim Panghal, Indian Wrestling, Wrestling Federation of India, WFI, Zagreb Ranking Series, Zagreb International Tournament, National Wrestling Championships, Olympic Qualification, Indian Wrestlers अमन सह",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/other-sports/aman-sehrawat-and-antim-panghal-to-skip-trials-for-zagreb-ranking-tournament-2026-12-29",
+        "time": "2026-12-29T07:46:03.932940+00:00",
+        "category": "खेल"
+      },
+      {
+        "title": "16 साल के शाबाद ने कैसे पूरा किया तीन पीढ़ियों का सपना?: पीवीएल में रचा इतिहास, बने सबसे युवा विजेता",
+        "summary": "प्राइम वॉलीबॉल लीग में अहमदाबाद डिफेंडर्स के 16 वर्षीय शाबाद गौतम ने इतिहास रच दिया है। वे टूर्नामेंट के सबसे युवा विजेता बनकर अपनी तीन पीढ़ियों का सपना पूरा करने में सफल रहे हैं।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/other-sports/16-year-old-shabad-gautam-creates-history-in-prime-volleyball-league-fulfils-three-generations-dream-2026-12-29",
+        "time": "2026-12-29T07:46:03.932955+00:00",
+        "category": "खेल"
+      },
+      {
+        "title": "संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
+        "summary": "Indian Javelin Throw in 2027: Three Athletes to Watch Alongside Neeraj Chopra संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/indian-javelin-throw-in-2027-three-athletes-to-watch-alongside-neeraj-chopra-2026-12-28",
+        "time": "2026-12-29T07:46:03.932966+00:00",
+        "category": "खेल"
+      },
+      {
+        "title": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
+        "summary": "Pranav Venkatesh Becomes First Indian Since Viswanathan Anand to Win World Rapid Championship शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/pranav-venkatesh-becomes-first-indian-since-viswanathan-anand-to-win-world-rapid-championship-2026-12-28",
+        "time": "2026-12-29T07:46:03.932976+00:00",
+        "category": "खेल"
+      },
+      {
+        "title": "फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला",
+        "summary": "पूर्व भारतीय फुटबॉल कप्तान शब्बीर अली ने एक साल के निलंबन पर सवाल उठाए हैं। उन्होंने आरोप लगाया कि उन्हें अपना पक्ष रखने का मौका तक नहीं दिया गया।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/shabbir-ali-questions-one-year-suspension-says-he-was-denied-chance-to-defend-himself-2026-12-28",
+        "time": "2026-12-29T07:46:03.932987+00:00",
+        "category": "खेल"
+      },
+      {
+        "title": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?",
+        "summary": "Hockey India League 2027: Free Entry for All Men's and Women's Matches in Mohaliहॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/hockey-india-league-2027-free-entry-for-all-men-s-and-women-s-matches-in-mohali-2026-12-28",
+        "time": "2026-12-29T07:46:03.932999+00:00",
+        "category": "खेल"
+      },
+      {
+        "title": "ईयर एंडर 2026: भारतीय फुटबॉल के लिए कैसा रहा साल? पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई",
+        "summary": "Indian Football Team Visits New Zealand for the First Time, Brazil Makes Historic India Tour in 2026 ईयर एंडर 2026: भारतीय फुटबॉल के लिए कैसा रहा साल? पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/indian-football-team-visits-new-zealand-for-the-first-time-brazil-makes-historic-india-tour-in-2026-2026-12-28",
+        "time": "2026-12-29T07:46:03.933009+00:00",
+        "category": "खेल"
+      },
+      {
+        "title": "शतरंज: फिडे ओलंपियाड 2030 की मेजबानी करेगा कजाखस्तान, अस्ताना को मिली जिम्मेदारी",
+        "summary": "Astana to host 2030 fide chess olympiad शतरंज: फिडे ओलंपियाड 2030 की मेजबानी करेगा कजाखस्तान, अस्ताना को मिली जिम्मेदारी",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/sports/astana-to-host-2030-fide-chess-olympiad-2026-12-28",
+        "time": "2026-12-29T07:46:03.933022+00:00",
+        "category": "खेल"
+      }
+    ],
     "entertainment": [
+      {
+        "title": "प्रीतम: ‘लगता है जैसे वह अभी वापस आ जाएंगी’; मां को याद कर भावुक हुए संगीतकार, पोस्ट साझा कर बताया मन का हाल",
+        "summary": "कुछ वक्त पहले ही प्रीतम और उनकी मां अनुराधा चक्रवर्ती का साथ छूटा है। अब अपनी मां को याद करते हुए प्रीतम ने उनके लिए अपनी भावनाएं व्यक्त की हैं। इतना ही नहीं उन्होंने अपनी मां के साथ उनके आखिरी तीन महीनों को भी याद किया।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/bollywood/music-composer-pritam-chakraborty-has-shared-an-emotional-note-after-his-mother-anuradha-chakraborty-death-2026-12-29",
+        "time": "2026-12-29T07:46:04.300439+00:00",
+        "category": "मनोरंजन"
+      },
+      {
+        "title": "किंग: दुर्गा पूजा और बुर्का विवाद के बीच यूट्यूब से हटा शाहरुख की फिल्म का ट्रेलर, यूजर्स के मन में उठे सवाल",
+        "summary": "'किंग' का ट्रेलर 15 दिसंबर को आया था। अब शाहरुख खान की इस फिल्म के ट्रेलर को सभी सोशल मीडिया से हटा दिया गया है। बता दें कि 'किंग' पहले ही अपने दो सीन को लेकर विवादों में घिरी हुई है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/king-trailer-disappeared-from-social-media-amid-controversy-shahrukh-khan-suhana-film-2026-12-29",
+        "time": "2026-12-29T07:46:04.300477+00:00",
+        "category": "मनोरंजन"
+      },
+      {
+        "title": "कमल हासन : 47 साल तक थलाईवा के साथ काम न करने पर बोले एक्टर, चिरंजीवी के टॉक शो पर रजनीकांत को लेकर कही यह बात",
+        "summary": "फिल्म ‘धर्मन’ से लगभग चार दशक बाद कमल हासन और रजनीकांत साथ काम करने वाले हैं। चिरंजीवी के टॉक शो ‘मेगवर्स’ में कमल ने एक लंबे वक्त के बाद काम करने पर बात की उन्होंने बताया कि 70 के दशक में कमल हासन और रजनीकांत की पॉपुलर ",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/south-cinema/kamal-haasan-revealed-why-he-stopped-working-with-rajinikanth-after-being-a-popular-co-stars-of-south-cinema-2026-12-29",
+        "time": "2026-12-29T07:46:04.300495+00:00",
+        "category": "मनोरंजन"
+      },
+      {
+        "title": "सुकेश चंद्रशेखर: डॉक्यूमेंट्री के विवादित हिस्से हटाने की मांग, दिल्ली हाईकोर्ट में दी चुनौती; कब होगी सुनवाई?",
+        "summary": "सुकेश चंद्रशेखर दिल्ली हाई कोर्ट की डिवीजन बेंच का रुख किया है। दरअसल, उन्होंने अपनी डॉक्यूमेंट्री के कुछ हिस्सों को हटाने की मांग की है। बता दें कि इससे पहले सिंगल जज ने डॉक्यूमेंट्री देखे बिना ही अंतरिम राहत देने से इन",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/sukesh-chandrashekhar-documentary-he-has-approaches-division-bench-seeks-removal-specific-portions-2026-12-29",
+        "time": "2026-12-29T07:46:04.300511+00:00",
+        "category": "मनोरंजन"
+      },
       {
         "title": "विजय देवरकोंडा : ‘मैं खुद को ही नहीं समझ पाता’; रेड फ्लैग कहे जाने पर दी प्रतिक्रिया, ट्रोलिंग पर कही यह बात",
         "summary": "अभिनेता विजय देवरकोंडा ने उन्हें 'रेड फ्लैग' कहे जाने और ट्रोलिंग पर चुप्पी तोड़ी है। उन्होंने कहा कि वे खुद को ही पूरी तरह नहीं समझ पाते हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/vijay-deverakonda-opened-up-about-being-misunderstood-after-koffee-with-karan-9-2026-12-29",
-        "time": "2026-12-29T06:07:57.343163+00:00",
+        "time": "2026-12-29T07:46:04.300527+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "रामानंद सागर: निर्देशक की जयंती पर नेताओं ने किया नमन, 'रामायण' के जरिए घर-घर तक पहुंचाई थी भारतीय संस्कृति",
-        "summary": "प्रसिद्ध निर्देशक रामानंद सागर की 109वीं जयंती पर कई नेताओं ने उन्हें श्रद्धांजलि दी है। उन्होंने 'रामायण' सीरियल के जरिए भारतीय संस्कृति को घर-घर पहुँचाया था।",
+        "summary": "मंगलवार को रामानंद सागर की 109वीं जयंती है। इस मौके पर कई नेताओं ने उन्हें श्रद्धांजलि देते हुए नमन किया है। बता दें कि रामानंद सागर को 'रामायण' से पहचान मिली थी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/ramanand-sagar-birth-anniversary-keshav-prasad-maurya-vijay-kumar-sinha-many-leaders-pay-tribute-2026-12-29",
-        "time": "2026-12-29T06:07:57.343201+00:00",
+        "time": "2026-12-29T07:46:04.300539+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "दुर्गा पूजा सीन के बाद अब बुर्का विवाद में फंसी 'किंग': शाहरुख की फिल्म के खिलाफ दर्ज शिकायत, जानें मामला",
-        "summary": "शाहरुख खान की फिल्म 'किंग' दुर्गा पूजा के बाद अब एक नए सीन को लेकर बुर्का विवाद में फंस गई है। इस मामले में फिल्म निर्माताओं के खिलाफ शिकायत दर्ज कराई गई है।",
+        "summary": "'किंग' 24 दिसंबर को सिनेमाघरों में रिलीज हुई है। दुर्गा पूजा के बाद अब इसके एक नए सीन को लेकर बवाल हो गया। शिकायतकर्ता ने फिल्म के मेकर्स, क्रिएटिव प्रोड्यूसर और निर्देशक की मंशा पर सवाल उठाए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/king-shahrukh-khan-film-new-controversy-complaint-over-blast-scene-featuring-woman-in-burqa-2026-12-29",
-        "time": "2026-12-29T06:07:57.343223+00:00",
+        "time": "2026-12-29T07:46:04.300553+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -36,147 +392,111 @@
         "summary": "बॉक्स ऑफिस पर 'किंग' धीरे-धीरे कमाई करते हुए आगे बढ़ रही है। सोमवार को फिल्म के कलेक्शन में गिरावट देखने को मिली है। आइए जानते हैं कि हॉलीवुड फिल्में अब तक कितना कमा चुकी हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/box-office-collection-shahrukh-khan-king-doomsday-and-dune-3-report-2026-12-29",
-        "time": "2026-12-29T06:07:57.343240+00:00",
+        "time": "2026-12-29T07:46:04.300566+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "एवेंजर्स डूम्सडे: फिल्म के पोस्ट-क्रेडिट सीन में छिपा 'सीक्रेट वॉर्स' का बड़ा कनेक्शन? जो रूसो ने कही ये बात",
-        "summary": "डायरेक्टर जो रूसो ने 'एवेंजर्स डूम्सडे' के पोस्ट-क्रेडिट सीन में डायनासोर दिखाने की वजह बताते हुए कहा है कि इससे आगामी 'सीक्रेट वॉर्स' का बड़ा कनेक्शन है और आगे की कहानियां बेहद दिलचस्प होंगी।",
+        "summary": "'एवेंजर्स डूम्सडे' के पोस्ट-क्रेडिट सीन पर डायरेक्टर जो रूसो ने चुप्पी तोड़ी है। जो रूसो ने पोस्ट-क्रेडिट सीन में डायनासोर दिखाने के पीछे की वजह बताई। उन्होंने कह कि आगे चीजें काफी ज्यादा दिलचस्प और अप्रत्याशित होने वाली",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/avengers-doomsday-post-credits-scene-related-to-secret-wars-director-joe-russo-2026-12-29",
-        "time": "2026-12-29T06:07:57.343257+00:00",
+        "time": "2026-12-29T07:46:04.300580+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "जॉन अब्राहम: 'अब मुझे नहीं पहचानतीं', डिमेंशिया से मां की हालत बिगड़ने पर भावुक हुए अभिनेता, बयां किया दर्द",
-        "summary": "अभिनेता जॉन अब्राहम की मां फिरोजा ईरानी डिमेंशिया से गंभीर रूप से जूझ रही हैं। अभिनेता ने दर्द बयां करते हुए बताया कि बीमारी के कारण अब उनकी मां उन्हें भी नहीं पहचान पा रही हैं और उनकी बोलने की क्षमता पर भी असर पड़ा है।",
+        "summary": "जॉन अब्राहम की मां फिरोजा ईरानी डिमेंशिया से जूझ रही हैं। हाल ही में अभिनेता ने इस बारे में बताया और कहा कि वह उन्हें भी नहीं पहचान रहीं। जॉन ने बताया कि डिमेंशिया का असर उनकी मां की बोलने की क्षमता पर भी पड़ा है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/john-abraham-opens-up-about-his-mother-firoza-irani-battle-with-dementia-2026-12-29",
-        "time": "2026-12-29T06:07:57.343274+00:00",
-        "category": "मनोरंजन"
-      },
-      {
-        "title": "बिग बॉस 20: काजी तौकीर को मिला शो का साथी, घर में किया भव्य स्वागत; प्रतिभागी ने क्या खासियत बताई?",
-        "summary": "'बिग बॉस 20' के चर्चित प्रतिभागी काजी तौकीर को शो में अपना खास साथी मिल गया है, जिसका घर में भव्य स्वागत हुआ। इस दौरान उन्होंने अपने साथी की कई खासियतों का भी जिक्र किया।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/entertainment/television/bigg-boss-20-contestants-qazi-touqeer-welcome-to-taxchar-who-was-his-friend-in-show-2026-12-28",
-        "time": "2026-12-29T06:07:57.343287+00:00",
-        "category": "मनोरंजन"
-      },
-      {
-        "title": "कौन थे रोनित कनुगा?: अहान पांडे के कजिन का निधन, बॉबी-आर्यन खान समेत कई सेलेब्स पहुंचे; लारिसा ने जताया दुख",
-        "summary": "अहान पांडे के चचेरे भाई रोनित कनुगा के निधन पर बॉलीवुड जगत में शोक की लहर है। उनके अंतिम दर्शन के लिए बॉबी देओल और आर्यन खान सहित कई जाने-माने सितारे पहुँचे।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/entertainment/bollywood/ahaan-panday-cousin-ronit-kanuga-last-rites-in-mumbai-alizeh-agnihotri-aryan-khan-and-larissa-bonesi-attend-2026-12-28",
-        "time": "2026-12-29T06:07:57.343313+00:00",
-        "category": "मनोरंजन"
-      },
-      {
-        "title": "'किंग' का कलेक्शन: वीकएंड के बाद घटी शाहरुख खान की फिल्म की कमाई, पहले सोमवार को कितने नोट छापे?",
-        "summary": "शाहरुख खान की फिल्म 'किंग' ने बॉक्स ऑफिस पर पांच दिनों में 150 करोड़ का आंकड़ा पार कर लिया",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/king-box-office-collection-day-5-know-total-earning-of-shah-rukh-khan-film-on-monday-2026-12-28",
-        "time": "2026-12-29T06:07:57.343325+00:00",
-        "category": "मनोरंजन"
-      },
-      {
-        "title": "अल्लू अर्जुन: क्यों चर्चा में 'पुष्पा' अभिनेता का बेटा? वीडियो शेयर कर दी जानकारी; कैप्शन ने खींचा ध्यान",
-        "summary": "अपनी आगामी फिल्म 'राका' के बीच अभिनेता अल्लू अर्जुन का बेटा सोशल मीडिया पर एक खास वीडियो शेयर करने के कारण चर्चा में आ गया है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/entertainment/south-cinema/pushpa-actor-allu-arjun-son-allu-ayaan-completes-ayyappa-deeksha-he-praise-him-2026-12-28",
-        "time": "2026-12-29T06:07:57.343337+00:00",
+        "time": "2026-12-29T07:46:04.300596+00:00",
         "category": "मनोरंजन"
       }
     ],
-    "business": [],
-    "tech": [
+    "business": [
       {
-        "title": "11 जनवरी को भारत में लॉन्च होगा Redmi A8 Pro, कंपनी ने कंफर्म की डेट",
-        "summary": "शाओमी का किफायती 5G स्मार्टफोन Redmi A8 Pro भारत में 11 जनवरी को लॉन्च होगा। यह दमदार बैटरी के साथ बाजार में आएगा।",
-        "source": "India TV Hindi",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR3Jabi1sd0ZhVGw2ZjRrdi1MMHhBWXRkRjdFT3NmUGtFNnpQTzJMT25NNUhya1BSNHZYd0xCbG5lZldCSkFXZ2V2bDdnU3dZYnB1UUlfcXVSalhPV21Yb3psc3RWWVRWbU5GYzg4bmx1ZFRRcTRkOGZlYlV1d3lNdmYyVW1IZ0d2cGtlVG1zMDNmaUhSWWdJRXFwMlFuZUV3T1lXaVp3RW9sOW9IaWROZDF30gG3AUFVX3lxTE1KSHdkR0ZEVFVGNmphQnk3QkVNenJ6VXJ3NWdDckF6SDJFeXFmMDUyWFdHbjBIVlVQVTcwTjRGNW1mWmNkNDNjYlloUXJHMjdrNjV6MzUzMEgxRnE5VGkwSkh1aWxjYTBjdU12bkl0MEhkOXBiM25YWkNYYWJPVE1aWlRJOTd3RXNQU3dWWEY3ckI5Rk5KUGI1LV9PbU5PVW9FZTg3YmM2cWZiVUJTZWx0cktpN0phOA?oc=5",
-        "time": "2026-12-28T12:46:08+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "₹25,000 से कम में Nothing Phone 4c लॉन्च, 50MP कैमरा और 5,200mAh बैटरी के साथ मिलेगा नया डिजाइन",
-        "summary": "नथिंग ने ₹25,000 से कम कीमत में नया Phone 4c लॉन्च किया है। इसमें 50MP कैमरा, 5,200mAh बैटरी और आकर्षक नया डिजाइन दिया गया है।",
-        "source": "Navbharat Live",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVVF5ZUJKdnRnSkRRaThhOEgtMGpSYVo1aGRKcHR6NW1xa3JYRW1NR21RNncyWVFaal90RmJEN2VEcUJFNmlZemxHdDh0emtKT0VWdUJZYjhUQ0RVeG53ZXB4Sy1aX1VKZWJheE1ESHBBcEJzaVhXekpHQzU5YndRMzhBWFFudXhzaXNVa3h1bndhUnRtMWJTaTlIdHZpTkV2OWtXQnpQRm5TcDI3a05SWVpn0gG_AUFVX3lxTE9nYmw4Z08wNU5XbkgweVFwNUFTczBJcERoOWhFeFVEcTc3T0FFOGdmWm5CVW5MT0lTSUdObHRXbUFEMFlBMnlXeGs2ZUYtUUlTblYtNi1EcHlHeGNoYmx1TkREYnNNWDRZakRCczhHaFhia2Ztbm8yM2tudXc1c3R4R1dJYW5pWURLUnBRTWxyQ21hbmtIc2NoUkt0S2ZKamxrSmNiSGxuYWJNTDJKN1NaZEVYWDJfNXBVRHB0dGxj?oc=5",
-        "time": "2026-12-28T12:11:33+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "अपकमिंग फोन: जनवरी 2027 में ये मोबाइल होंगे इंडिया में लॉन्च, देखें कंफर्म स्मार्टफोंस के साथ ही लीक फोंस की लिस्ट",
-        "summary": "जनवरी 2027 में भारत में कई शानदार स्मार्टफ़ोन लॉन्च होने वाले हैं। इनमें Xiaomi 18 Pro जैसे लीक और कंफर्म मॉडल शामिल हैं, जो बेहतरीन फीचर्स से लैस होंगे।",
-        "source": "91Mobiles",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWmo0U1FmV3BuaGVpdHpqTGxscE5qSGgwb3FhY3RuUnpaVUgxdm1fWWQ2WGtUQXotM0I2cHRRcWZHeFlLYnByWGxUbG94YXBmNzBsc0JuYzdqeEVDVzh5Sy1DZE16ZXRGMVNfWGI4STkzUDZWdFI4eEJzeWdBaTdDa3JnYV9xYms1dE9BN0NuekNwaW1GVWw0M05ObXBsUnE1Mm1nMHBMQUdJT1ByTnpsTjdSelprSGlJUk85c2lxRGZIT05udzJrSzlLNWVoYWFkUW1SX0ZCcHQ1RHFuY0lJMmpjOTR5M0F0cXh6dW9NVk1WWEln0gH6AUFVX3lxTFBwUDlnVlhrcHFMNUd0eExnQld1MjZWWFVzWjJkWUM1ODRuY1lqMlRCak9xWG5mTkF6eHNmdngtRXlmNFhPV3MyUndwX0lISEk5eXZOLTBmQWUwWURYWmVTTm5IeXhuR3FmaTg2aVVRYzRZYkk5YlBDMC1wdnJPUEc1X2lGTC16cmFVTTZWY1lfekpUU01PaFhmOTVWLWlQbDRGcjluSjJJeXMwQ3ZrYWlCU1pfWXhNeUtjQ1FHc3JfXzUwa1NTaU9LVmZiZFJUZl9YaUc0eFVsWVVMTThOSW00RThWMlh5dXNySHBKOU1TMFFpRmQ5el9sNlE?oc=5",
-        "time": "2026-12-28T15:00:23+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "OnePlus यूजर्स के लिए Oppo बना नया विकल्प, यूरोप में बदली वेबसाइट, जानें दोनों ब्रांड में कितनी समानता",
-        "summary": "यूरोप में वनप्लस की वेबसाइट ओप्पो में बदल गई है, जिससे वनप्लस यूजर्स के लिए ओप्पो एक नया विकल्प बन गया है। दोनों ब्रांड्स में कई समानताएं देखने को मिल रही हैं।",
-        "source": "Navbharat Live",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQm4zT1p1SVpVMnBzMElfN0xVaGYxVDlJeUoxQVBNQ2hKN3JGcEJIWkFjR2g0UGtId2NMaHBHcEY3VEVUbExmRjhjYkZhUGxBQTZKZmZibmxHT3pYV1hWQy1XTnU0YnNnVjNLYnhSaktsODlRUGQzOC1MSU90WHFiVndUWDZBM3llaDNabFM3U1hFdlNtYW1fQTkyT090NnVGbVVtM29uU0tuMFZuczBmYUJrQ3pDbU5NUmM5UtIBygFBVV95cUxPVlBwb0tyOGJQblVScG53WnJIN0tNNGY5UEtGa1JGTEN2a240SFFHY0xTaXM5eFFfU3BYZmQyb0pHdWc3b0lvT3YyQTJBc3d1WHBxRzJudXR1ZS04VkRpdEZRU3dMTDI4bnpRQ09ZUExSTS1JSHFqeXFEWHIwZ28tY2h0ajhGZE44TnVBTVpOb05UZVdzRHp1c25KUUtxTXMxWmtmRUJJVjJnWnlwRXE5bVRFQjZzUjVhbHcwNzFUTkhwaXN5dHdXNzJ3?oc=5",
-        "time": "2026-12-29T05:52:47+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "लीक हुई तस्वीरों से पता चलता है कि गैलेक्सी बड्स एक्टिव में ईयर हुक डिजाइन, सिलिकॉन टिप्स और दो रंग विकल्प (काला और सफेद) होंगे।",
-        "summary": "लीक तस्वीरों के अनुसार, आगामी गैलेक्सी बड्स एक्टिव में ईयर हुक डिजाइन और सिलिकॉन टिप्स होंगे। यह ईयरबड्स काले और सफेद, दो रंगों में उपलब्ध होगा।",
-        "source": "Vietnam.vn",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb0lmUzdXSEdFQjZKNy1LMGJjTEJneHNaZTlLbXhmZ1NwOVRyZWJTaVpoTWpzb3JxYjIzVE9ER0N1WWFwb1AyRTFrWnFyZGZGbjZZc1NVVU1OMzRqZ2VCWUN2bHdoaUpFNXRfQjhiaG1mS1lQb3g2NE1ybVdwcU5MVUo3YnRtOGhMTXJDc2tVRnRkOWZzYkc0VUNUQXRleHN2a0VxVGMyRl9wb254ZEhWQ213?oc=5",
-        "time": "2026-12-29T02:14:02+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "Codex Cloud ने लॉन्च किया iPhone ऐप का लाइव प्रीव्यू, Mac की ज़रूरत नहीं",
-        "summary": "कोडेक्स क्लाउड ने नया आईफोन ऐप लाइव प्रीव्यू फीचर लॉन्च किया है, जिससे अब बिना मैक (Mac) के सीधे आईफोन से ही ऐप्स बनाए और उनमें बदलाव किए जा सकेंगे।",
-        "source": "Pasquale Pillitteri",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMzM3RG83T29KVjJDal9VaEZvWDlNS3IxR0NsbEhJbnN1V1pHVG9oVE5QOXJzcFFHUDQ4OWY4M3pQM2Y5dkRGU20tUFZWWEdqYWRJckVMMW9rT0tpemRiZXFuRHZ4dGF4Qm5BNVY5Z3JydHo2Vzc5dEhoMGlqV29uRnpTazBrVEJVTENB?oc=5",
-        "time": "2026-12-28T19:46:26+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "चीनी AI ऐप Tipsy का मूल्यांकन दोगुना होकर $1 अरब से अधिक",
-        "summary": "चीनी एआई ऐप 'Tipsy' की लोकप्रियता में जबरदस्त उछाल आया है, जिससे इसका मूल्यांकन दोगुना होकर 1 अरब डॉलर से अधिक हो गया है।",
-        "source": "Investing.com भारत",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tN1BnaU9udlB3RUNJekdrelBUbWY0eVRJV2N0SGNzdDlnd19hQjNuRlcxRWtRRjAyN240T3E4YzZiQk13WS1SbGJzZnFBTktEcUdDbTVadFFwWURPMmVUREkwRXZqRnhUcE9fOXo1SQ?oc=5",
-        "time": "2026-12-29T03:24:00+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "मार्च 2027 में लॉन्च हो सकते हैं आईफोन 18 और 18ई, जानें संभावित कीमत और फीचर्स",
-        "summary": "ऐप्पल मार्च 2027 में आईफोन 18 और 18ई को नए डिजाइन और फीचर्स के साथ लॉन्च कर सकता है। इनकी संभावित कीमत और स्पेसिफिकेशन्स को लेकर लीक्स सामने आने लगे हैं।",
-        "source": "MSN",
-        "link": "https://news.google.com/rss/articles/CBMi4gVBVV95cUxOT1h4RDQ0WkhibHVQY2dLMkV6OTQyZlU3dXpHOGk5Szh0TTRycW9LWVJ3Vzc4aXNfVjVER0RZeDRyM3RqQkFCWlpwVjJqOGlOVV85YXBBQmlXdUp5MmFrb2w0RU5hZ014NUNkWHJYRzFWWERTcmxuQ09GYVlGZWppbHoxVEJUVjFGZXliYldYcXgwbU9MSzJGZkxtTldoSjV5c0l2SlgxTXJJOVRRekpQbkRSX0I4Nnl4U1pvclZSLTRBc1R3aUhIdDFIU3d2S19ZZENZZXZ0Y1NtRnVOZWhZLWJqejMyR29tVGxwOWV0TVNVaXNGN2pISXVjR2FaRUxhQWdEaFlZMDRua0MxS2Y0dGtpcmN5RGRRNkprVXZWOGt3cVUwUDkxeHlacWQ0Z0JOUTFaNV9aQndVTDl6eTl3RW8yMTM4X2E1cVM1U0dnVlVKdlEyRW1hOGptNHNOVGVhRFV3OFVvdGNwRXB1TUJMYll0Zi1KbC1oeDFZZ253R3JEQzh4UFp2UlE3MkhGWjZYMEhFLUtzd0U1eEtJVGJNSTlJVEk4TnJQUV9FTVJsOThjUzRrZXVqSEU1bjMwcy1pOUhLOEc2UzI3LUxxaDFLbVA5bFBiMkFXVDJENU56X18zQmM2V05QajhHWHZVUWw3RzdKS3R6MFBYbE5lRzBzUlhtS2hYMXZHNTQyTHlrT21mbnRHM1J6U1RxVjM1QnBVdmJTaHlvb2JiSl9jYi11ZEVJcE5CNW1JRjlJYTlfLUwteWV0WnEtNFJ2bFdJWVlvUlF5cEtoSEZaYWhuaVA4Q1N2R2N0U05wX0pzWTFZM0NENkUtcVByR1pFcFdXbXN3UHF4RGxTVVBfUjd3eGg1OFNlaUZkUE4wdlBYN1M0Y0E4ZWJ2TWZsZ2p4NE1TOHpZZVA3NktEdEoxWGJzUWl6bVJ2VURObFVXUFVNMG5lRFBjQTFIckIxOHFIU3pYQ0JxaXc?oc=5",
-        "time": "2026-12-28T12:31:15+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "50MP कैमरा और 8,000mAh बैटरी वाले Oppo F35 5G पर भारी डिस्काउंट, पहली बार इतना सस्ता हुआ फोन",
-        "summary": "दमदार फीचर्स वाले Oppo F35 5G स्मार्टफोन पर पहली बार भारी डिस्काउंट मिल रहा है। 50MP कैमरा और 8000mAh बैटरी से लैस इस फोन को अब बेहद कम कीमत में खरीदा जा सकता है।",
-        "source": "Gadgets 360 Hindi",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM283a0hYQk1BRUJvb1Bid0pOdzY2Q3JSWHdCRFlxdmFCVkRzUy0tcC1qcjlnWTl5RGtRaHlJbVA0SDY2TXd5WjRNOVYza3dVRTBmb0JLVlZnd1RzWi1meTdpSGtwc3BNYmNQSWFMazBqMXpHMWszeW50WnJFYWpTWTFOZ1o4VDRybjFqdThpR2djdmpFWmRHRy11Rl9UZW1hdG9tWXBYclJNOVpiVER3MDFRZjBBTnPSAb8BQVVfeXFMTnJOU3dGUVA4a0t0WjlDeTlHZDFnWllOR19DOW15dHd2N2ZuWHV6eGhtUUlONFcxR1hRQWwxOEs0WGZBZEh4c18tcUVZZFdNczhxTjcxLTd5cmhTd2p5QVk0LVd1Qk5jdExGd2FSOXBmV2FyREk4U0NmMVRmRmlLdFdfMG5idFRtUU1va1hpM0R2b2tla3Jpc3BRQk1nODJWM1dqM1Yxc0FMZkJ2Z004Z2s1TzFVUkxZWVJFVkREdEE?oc=5",
-        "time": "2026-12-29T00:31:05+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "दो मोबाइल पर चलेगा एक सिम: एंड्रॉयड पर फास्ट स्विच लाने की तैयारी में गूगल, क्या है ये फीचर और कैसे करेगा काम?",
-        "summary": "दो मोबाइल पर चलेगा एक सिम: एंड्रॉयड पर फास्ट स्विच लाने की तैयारी में गूगल, क्या है ये फीचर और कैसे करेगा काम? Amar Ujala दो स्मार्टफोन में एक ही नंबर इस्तेमाल करना होगा आसान, Android 18 के इस फीचर की चर्चा तेज News18 Hi",
+        "title": "भारत-बांग्लादेश व्यापार: शेख हसीना की वापसी की कोशिश के बाद बंद हुआ सीमा कारोबार फिर शुरू, कितने ट्रक फंसे थे?",
+        "summary": "शेख हसीना की बांग्लादेश वापसी की नाकाम कोशिश के बाद पेट्रापोल और घोजाडांगा लैंड पोर्ट पर व्यापार फिर शुरू हो गया। दो दिन से 600-700 ट्रक सीमा पर फंसे थे।",
         "source": "Amar Ujala",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXNhZ0FYaFVOT0dVQk5VdHdnVmVseEdaRW5FUkFwQXFOMEs4NnFab3psSVdGdVdEcDlJZGRlNE1BTnItMEdDZUItVE5xOVlsV3NqNGdmQU5YU1hwVTh2a05hLTFIZ0pfLWNrQkZJUUNQTF9qUkNqaVpaWXJFT21mbTV1cklGdWhsbVlYUndRS09UQXdvaUJ4ZU5RX202OHJrT2xMU29hTzRKLUJ5bG4yU3c0S3Y1cUVPUDNrWmNDWWcyUVFS?oc=5",
-        "time": "2026-12-28T13:38:34+00:00",
-        "category": "टेक्नोलॉजी"
+        "link": "https://www.amarujala.com/business/business-diary/india-bangladesh-trade-resumes-at-petrapole-and-ghojadanga-after-sheikh-hasina-failed-return-bid-2026-12-29",
+        "time": "2026-12-29T07:46:04.666103+00:00",
+        "category": "बिजनेस"
+      },
+      {
+        "title": "चमके सोना-चांदी: ₹2,240 उछलकर ₹1.51 लाख के पार निकली चांदी, गोल्ड भी ₹790 महंगा- जानें आपके शहर का भाव?",
+        "summary": "सर्राफा बाजार में मंगलवार को सोने की कीमत में ₹790 की तेजी आई, जिससे यह ₹1,25,770 प्रति 10 ग्राम हो गया। वहीं, चांदी ₹2,240 उछलकर ₹1,51,010 प्रति किलो पर पहुंच गई।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/bazaar/gold-silver-price-today-sone-chandi-ka-bhav-aaj-ke-sone-chandi-ka-bhav-bullion-market-prices-2026-12-29",
+        "time": "2026-12-29T07:46:04.666145+00:00",
+        "category": "बिजनेस"
+      },
+      {
+        "title": "बिजनेस अपडेट्स: देश में नकदी का चलन सालाना 13.5% बढ़ा; टाटा ट्रस्ट्स को 15 जनवरी तक सुलझाने होंगे मतभेद",
+        "summary": "Business Updates India annual Cash circulation growth Tata Trusts differences RBI SEBI Stocks Gold silver rate",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/business-diary/business-updates-india-annual-cash-circulation-growth-tata-trusts-differences-rbi-sebi-stocks-gold-silver-rate-2026-12-29",
+        "time": "2026-12-29T07:46:04.666158+00:00",
+        "category": "बिजनेस"
+      },
+      {
+        "title": "द बोनस मार्केट अपडेट: भारतीय बाजार में सुस्ती, सेंसेक्स 105 अंक फिसला, निफ्टी 25,350 के नीचे आया",
+        "summary": "मंगलवार के शुरुआती कारोबार में सेंसेक्स 105.83 अंक गिरकर 82,413.25 पर और निफ्टी 25,324.90 पर आ गया। HUL और BEL के शेयर 1% टूटे। जानिए सेक्टरों का हाल और ग्लोबल बाजारों के ताजा संकेत।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/bazaar/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-12-29",
+        "time": "2026-12-29T07:46:04.666177+00:00",
+        "category": "बिजनेस"
+      },
+      {
+        "title": "बैंकों ने फंसे कर्ज पर लगाई लगाम: एनपीए कई दशकों के निचले स्तर 1.5% पर आया, आरबीआई ने रिपोर्ट में बताई वजह",
+        "summary": "RBI की रिपोर्ट के मुताबिक, सितंबर 2026 में वाणिज्यिक बैंकों का सकल NPA घटकर कई दशकों के निचले स्तर 1.5 फीसदी पर आ गया। जानें बैंकों के मुनाफे, पूंजी अनुपात और NBFC के प्रदर्शन की पूरी जानकारी।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/business-diary/rbi-report-indian-banks-gross-npa-falls-to-multi-decade-low-of-1-5-in-september-2026-2026-12-29",
+        "time": "2026-12-29T07:46:04.666199+00:00",
+        "category": "बिजनेस"
+      },
+      {
+        "title": "जीएसटी अफसर नहीं कर सकेंगे गिरफ्तार: बिल पर संसद की लगी मुहर, तीनों संशोधन विधेयक राज्यसभा से भी हुए पारित",
+        "summary": "GST Officers Cannot Make Arrests: Parliament Clears Bill as All Three Amendment Bills Pass Rajya Sabha - जीएसटी अफसर नहीं कर सकेंगे गिरफ्तार: बिल पर संसद की लगी मुहर, तीनों संशोधन विधेयक राज्यसभा से भी हुए पारित",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/business-diary/gst-officers-cannot-make-arrests-parliament-clears-bill-as-all-three-amendment-bills-pass-rajya-sabha-2026-12-29",
+        "time": "2026-12-29T07:46:04.666223+00:00",
+        "category": "बिजनेस"
+      },
+      {
+        "title": "अर्थव्यवस्था को झटका: नवंबर में औद्योगिक उत्पादन वृद्धि 14.2% से घटकर 2.8% पर आई, किस सेक्टर का कैसा रहा हाल?",
+        "summary": "नवंबर 2026 में भारत की औद्योगिक उत्पादन वृद्धि घटकर 2.8 फीसदी रह गई, जबकि अक्तूबर में यह 14.2 फीसदी थी। खनन क्षेत्र में 4.7 फीसदी की गिरावट आई। जानें विनिर्माण, बिजली और उपभोक्ता वस्तुओं का प्रदर्शन।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/business-diary/india-industrial-production-growth-slows-to-2-8-in-november-2026-mining-sector-declines-2026-12-29",
+        "time": "2026-12-29T07:46:04.666241+00:00",
+        "category": "बिजनेस"
+      },
+      {
+        "title": "आईपीओ: 2026 में जियो-एनएसई की धमाकेदार एंट्री, लगातार तीसरे साल 1.5 लाख करोड़ का आंकड़ा पार",
+        "summary": "IPO Jio and NSE blockbuster entry in 2026 one lakh crore plus mark surpassed in third consecutive year",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/business-diary/ipo-jio-and-nse-blockbuster-entry-in-2026-one-lakh-crore-plus-mark-surpassed-in-third-consecutive-year-2026-12-29",
+        "time": "2026-12-29T07:46:04.666261+00:00",
+        "category": "बिजनेस"
+      },
+      {
+        "title": "एक्सप्लेनर: बुजुर्गों के लिए क्यों महंगा हो रहा हेल्थ बीमा, 10% सीमा के बावजूद प्रीमियम में बढ़ोतरी क्यों?",
+        "summary": "Explainer: Why Is Health Insurance Getting Costlier for Senior Citizens Despite the 10% Premium Hike Cap? - एक्सप्लेनर: बुजुर्गों के लिए क्यों महंगा हो रहा हेल्थ बीमा, 10% सीमा के बावजूद प्रीमियम में बढ़ोतरी क्यों?",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/business-diary/explainer-why-is-health-insurance-getting-costlier-for-senior-citizens-despite-the-10-premium-hike-cap-2026-12-29",
+        "time": "2026-12-29T07:46:04.666281+00:00",
+        "category": "बिजनेस"
+      },
+      {
+        "title": "दुनिया के अमीर निवेशकों की रणनीति: 2027 में विकसित देशों के बाजारों व बुनियादी ढांचे पर बढ़ाएंगे पैसा; क्यों?",
+        "summary": "दुनिया के अमीर निवेशकों की रणनीति: 2027 में विकसित देशों के बाजारों व बुनियादी ढांचे पर बढ़ाएंगे पैसा; क्यों?",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/business-diary/global-wealthy-investors-new-strategy-for-2027-more-money-in-developed-market-stocks-and-infrastructure-2026-12-29",
+        "time": "2026-12-29T07:46:04.666301+00:00",
+        "category": "बिजनेस"
       }
-    ]
+    ],
+    "tech": []
   },
   "errors": [
-    "home: The read operation timed out",
-    "india: The read operation timed out",
-    "world: The read operation timed out",
-    "sports: The read operation timed out",
-    "business: The read operation timed out"
+    "tech: HTTP Error 429: Too Many Requests"
   ]
 }
