@@ -1,144 +1,160 @@
 {
-  "updated": "2027-01-02T01:33:00.490900+05:30",
+  "updated": "2027-01-02T02:32:07.900892+05:30",
   "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
         "title": "गुरेज-तुलेल त्रासदी: मुख्यमंत्री उमर पर भड़के लोग, बोले- आप पर नहीं...सेना पर भरोसा, तबाही पर सियासत भी सुलगी",
-        "summary": "गुरेज में हिमस्खलन के बाद बांदीपोरा पहुंचे सीएम उमर अब्दुल्ला पर स्थानीय लोग भड़क गए। जनता ने कहा कि उन्हें सरकार पर नहीं, बल्कि सिर्फ सेना पर भरोसा है।",
+        "summary": "गुरेज में हिमस्खलन के बाद बांदीपोरा पहुंचे सीएम उमर अब्दुल्ला पर स्थानीय लोग भड़क गए। जनता ने कहा कि उन्हें सरकार पर नहीं, सिर्फ सेना पर भरोसा है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/delhi-ncr/gurez-tulail-tragedy-people-lash-out-at-cm-omar-saying-we-don-t-trust-you-we-trust-the-army-2027-01-02",
-        "time": "2027-01-01T20:02:47.183234+00:00",
+        "time": "2027-01-01T21:01:51.526485+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "मिर्जापुर: नए साल की रात चार परिवारों में मातम, ऑटो को टक्कर मारकर भागा अज्ञात वाहन; चार युवकों की मौत",
+        "summary": "मिर्जापुर के चुनार क्षेत्र में नए साल की रात एक अज्ञात वाहन ने ऑटो को टक्कर मार दी, जिससे चार युवकों की दर्दनाक मौत हो गई और परिवारों में मातम छा गया।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/uttar-pradesh/mirzapur/mirzapur-road-accident-collision-with-an-unidentified-vehicle-proves-fatal-passengers-tempo-four-dead-2027-01-01",
+        "time": "2027-01-01T21:01:51.526532+00:00",
         "category": "होम"
       },
       {
         "title": "आंध्र प्रदेश में भीषण सड़क हादसा: ट्रक ने दो कारों और बाइक को मारी टक्कर, सात अयप्पा भक्त जिंदा जले",
-        "summary": "आंध्र प्रदेश में एक भीषण सड़क हादसे में अनियंत्रित कंटेनर ट्रक ने दो कारों और एक बाइक को टक्कर मार दी, जिससे आग लगने के कारण सात अयप्पा भक्तों की जिंदा जलकर दर्दनाक मौत हो गई।",
+        "summary": "आंध्र प्रदेश में एक बेकाबू कंटेनर ट्रक ने दो कारों और एक बाइक को टक्कर मार दी, जिससे भीषण आग लगने के कारण सात अयप्पा भक्तों की जिंदा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/massive-road-accident-in-andhra-pradesh-container-truck-hits-two-cars-bike-seven-ayyappa-devotees-burnt-alive-2027-01-01",
-        "time": "2027-01-01T20:02:47.183276+00:00",
+        "time": "2027-01-01T21:01:51.526551+00:00",
         "category": "होम"
       },
       {
-        "title": "अमेरिका: न्यूयॉर्क में सड़क किनारे खड़े ट्रक में हुआ जोरदार धमाका, सात लोग घायल; कितनों की हालत गंभीर?",
-        "summary": "न्यूयार्क में सड़क किनारे खड़े एक ट्रक में हुए जोरदार धमाके में सात लोग घायल हो गए हैं, जिनमें से कुछ की हालत गंभीर बनी हुई है।",
+        "title": "गुजरात: जाने-माने उद्योगपति अनिलभाई बेकेरी का निधन, पीएम मोदी ने जताया दुख; बोले- याद रखा जाएगा उनका योगदान",
+        "summary": "गुजरात के जाने-माने उद्योगपति अनिलभाई बेकेरी का निधन हो गया है। प्रधानमंत्री मोदी ने उनके निधन पर गहरा शोक व्यक्त करते हुए समाज में उनके योगदान को याद किया है।",
         "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/powerful-explosion-box-truck-parked-newyork-street-leaves-seven-people-injured-how-many-in-critical-condition-2027-01-01",
-        "time": "2027-01-01T20:02:47.183307+00:00",
+        "link": "https://www.amarujala.com/india-news/gujarat-renowned-industrialist-anilbhai-bekeri-passes-away-pm-modi-expresses-grief-2027-01-02",
+        "time": "2027-01-01T21:01:51.526571+00:00",
         "category": "होम"
       },
       {
         "title": "गुरेज त्रासदी: अब तक 72 की मौत, 120 लोगों को एयरलिफ्ट किया गया; बचाव कार्यों में देरी की जांच के आदेश",
-        "summary": "बांदीपोरा के गुरेज सेक्टर में आए विनाशकारी हिमस्खलन से 72 लोगों की मौत हो गई है, जबकि 120 लोगों को सुरक्षित एयरलिफ्ट किया गया है। इस बीच, प्रशासन ने राहत और बचाव कार्यों में देरी के मामलों की उच्चस्तरीय जांच के आदेश दे दिए हैं।",
+        "summary": "बांदीपोरा के गुरेज सेक्टर में आए विनाशकारी हिमस्खलन से 72 लोगों की मौत हो गई है, जबकि 120 लोगों को सुरक्षित एयरलिफ्ट किया गया है। प्रशासन ने इस दौरान बचाव कार्यों में हुई देरी की उच्चस्तरीय जांच के आदेश दिए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/jammu/gurez-tragedy-72-people-dead-so-far-120-residents-airlifted-2027-01-01",
-        "time": "2027-01-01T20:02:47.183327+00:00",
+        "time": "2027-01-01T21:01:51.526586+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "अमेरिका: न्यूयॉर्क में सड़क किनारे खड़े ट्रक में हुआ जोरदार धमाका, सात लोग घायल; कितनों की हालत गंभीर?",
+        "summary": "न्यूयार्क में सड़क किनारे खड़े एक ट्रक में हुए जोरदार धमाके से सात लोग घायल हो गए हैं, जिनमें से कुछ की हालत गंभीर बनी हुई है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/powerful-explosion-box-truck-parked-newyork-street-leaves-seven-people-injured-how-many-in-critical-condition-2027-01-01",
+        "time": "2027-01-01T21:01:51.526604+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "मदुरै जेल में आखिर कैसे बिगड़े हालात?: विजय सरकार पर सहयोगी हमलावर, कार्ति चिदंबरम बोले- कहां था प्रशासन?",
+        "summary": "मदुरै जेल में बिगड़े हालातों को लेकर कार्ति चिदंबरम ने तमिलनाडु सरकार पर सवाल उठाए हैं, और पूछा है कि उस वक्त प्रशासन कहां था।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/how-exactly-situation-in-madurai-jail-deteriorate-karti-chidambaram-asks-where-was-administration-2027-01-02",
+        "time": "2027-01-01T21:01:51.526621+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "'असली गद्दार आप हैं': ममता बनर्जी पर बरसे पूर्व मंत्री अरूप विश्वास, 14 उम्मीदवारों की हार पर क्यों उठे सवाल?",
+        "summary": "पश्चिम बंगाल में 14 उम्मीदवारों की हार पर आंतरिक कलह तेज हो गई है। पूर्व मंत्री अरूप विश्वास ने ममता बनर्जी पर निशाना साधते हुए उन्हें ही 'असली गद्दार' करार दिया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/you-are-real-traitor-ex-minister-arup-biswas-lashes-out-mamata-why-questions-raised-defeat-of-14-candidates-2027-01-01",
+        "time": "2027-01-01T21:01:51.526640+00:00",
         "category": "होम"
       },
       {
         "title": "यूपी चुनाव: अखिलेश यादव का दावा- भाजपा के सहयोगी दल सपा के साथ आना चाहते हैं; कांग्रेस से गठबंधन पर क्या बोले?",
-        "summary": "अखिलेश यादव ने दावा किया है कि भाजपा के कई सहयोगी दल सपा के साथ आना चाहते हैं। उन्होंने यह भी कहा कि भाजपा सरकार से जनता का मोहभंग हो चुका है।",
+        "summary": "सपा प्रमुख अखिलेश यादव ने दावा किया है कि भाजपा के कई सहयोगी दल अब समाजवादी पार्टी के साथ आना चाहते हैं। उन्होंने कहा कि जो दल पहले सपा को छोड़कर भाजपा में गए थे, वे अब वापस मुड़कर देख रहे हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/lucknow/akhilesh-yadav-said-those-who-left-us-to-join-bjp-are-now-looking-back-but-we-will-not-invite-them-back-2027-01-01",
-        "time": "2027-01-01T20:02:47.183348+00:00",
+        "time": "2027-01-01T21:01:51.526654+00:00",
         "category": "होम"
       },
       {
         "title": "आरबीआई: 10 और 20 रुपये के नोटों में होंगे नए सुरक्षा फीचर, ₹100 के नोट पर भी होगी खास कोटिंग, जानें सबकुछ",
-        "summary": "भारतीय रिजर्व बैंक जल्द ही 10 और 20 रुपये के नोटों में नए सुरक्षा फीचर जोड़ेगा, जबकि 100 रुपये के नोट पर खास कोटिंग की जाएगी। इससे नोटों की सुरक्षा बढ़ेगी और वे अधिक टिकाऊ होंगे।",
+        "summary": "भारतीय रिजर्व बैंक (RBI) जल्द ही 10 और 20 रुपये के नोटों में नए सुरक्षा फीचर जोड़ेगा, जबकि 100 रुपये के नोट पर खास कोटिंग की जाएगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rbi-to-issue-new-10-and-20-notes-100rs-notes-to-get-special-coating-what-will-change-2027-01-01",
-        "time": "2027-01-01T20:02:47.183367+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "ग्रेनो में हाईवा का डरावना स्टंट: 100 की रफ्तार से दौड़ाया वाहन, कई वाहन चालक बाल-बाल बचे, नंबर प्लेट थी गायब",
-        "summary": "ग्रेटर नोएडा में बिना नंबर प्लेट के 100 की रफ्तार से हाईवा चलाने का खतरनाक वीडियो सामने आया है, जिससे अन्य वाहन चालक बाल-बाल बचे।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/delhi-ncr/noida/terrifying-stunt-by-a-dumper-truck-in-greater-noida-2027-01-01",
-        "time": "2027-01-01T20:02:47.183385+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "रोहित-कोहली को टीम से हटाने की चर्चा पर भड़के शमी: क्रिकेट में राजनीति का लगाया आरोप, प्रबंधन से क्या कहा?",
-        "summary": "रोहित शर्मा और विराट कोहली को टीम से हटाने की चर्चा पर तेज गेंदबाज मोहम्मद शमी भड़क गए हैं। उन्होंने इस मामले में क्रिकेट में राजनीति होने का आरोप लगाया है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/photo-gallery/cricket/cricket-news/mohammed-shami-backs-virat-kohli-rohit-sharma-2027-01-01",
-        "time": "2027-01-01T20:02:47.183402+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "2027 में सेकंड-हैंड कार या बाइक खरीदी है?: बिना किसी देरी के ऐसे कराएं RC ट्रांसफर; जानें जरूरी दस्तावेज",
-        "summary": "पुराने वाहन की खरीद के बाद बिना देरी के आरसी (RC) ट्रांसफर कराना बेहद जरूरी है। इसके लिए फॉर्म 29-30 और कुछ आवश्यक दस्तावेजों की आवश्यकता होती है, जिसकी पूरी प्रक्रिया यहाँ जानिए।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/automobiles/how-to-transfer-used-car-ownership-in-india-2027-guide-step-by-step-rc-transfer-process-2027-01-01",
-        "time": "2027-01-01T20:02:47.183424+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "रेलवे में नई समय सारिणी लागू: 58 ट्रेनों के समय में बदलाव, 52 अब देर से चलेंगी; यात्रा से पहले देख लें समय",
-        "summary": "भारतीय रेलवे ने नई समय सारिणी लागू कर दी है, जिसके तहत 58 ट्रेनों के समय में बदलाव किया गया है। यात्रा करने से पहले यात्री अपनी ट्रेन का नया शेड्यूल जरूर देख लें।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/new-railway-timetable-implemented-timings-of-58-trains-changed-52-to-depart-later-check-before-travelling-2027-01-01",
-        "time": "2027-01-01T20:02:47.183442+00:00",
+        "time": "2027-01-01T21:01:51.526669+00:00",
         "category": "होम"
       }
     ],
     "india": [
       {
+        "title": "आज की खबरें: तेंदुए के हमले में महिला की मौत से भड़के ग्रामीण, पुलिस और वन विभाग की टीम पर किया पथराव",
+        "summary": "तेंदुए के हमले में महिला की मौत से गुस्साए ग्रामीणों ने पुलिस और वन विभाग की टीम पर पथराव किया। उधर, जेल में बंद आसाराम की 83 वर्षीय पत्नी लक्ष्मी देवी का निधन हो गया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/today-news-updates-asaram-wife-laxmi-devi-dies-in-vadodara-gujarat-crime-politics-2027-01-02",
+        "time": "2027-01-01T21:01:51.977010+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "गुजरात: जाने-माने उद्योगपति अनिलभाई बेकेरी का निधन, पीएम मोदी ने जताया दुख; बोले- याद रखा जाएगा उनका योगदान",
+        "summary": "गुजरात के जाने-माने उद्योगपति अनिलभाई बेकेरी के निधन पर पीएम मोदी ने गहरा शोक व्यक्त किया है। उन्होंने समाज और उद्योग क्षेत्र में उनके अमूल्य योगदान को याद किया।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/gujarat-renowned-industrialist-anilbhai-bekeri-passes-away-pm-modi-expresses-grief-2027-01-02",
+        "time": "2027-01-01T21:01:51.977047+00:00",
+        "category": "देश"
+      },
+      {
         "title": "महाराष्ट्र अपडेट: विधायक का पीए बनकर किसान से ठगे 40 हजार रुपये, महिला से दुष्कर्म का भी लगा आरोप",
-        "summary": "महाराष्ट्र के लातूर में एक ठग ने भाजपा विधायक का पीए बनकर किसान से 40 हजार ठगे, और उस पर महिला से दुष्कर्म का भी गंभीर आरोप लगा है।",
+        "summary": "महाराष्ट्र के लातूर में भाजपा विधायक का निजी सहायक बनकर एक किसान से 40 हजार ठगने और महिला से दुष्कर्म का मामला दर्ज हुआ है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/maharashtra-news-updates-latur-man-posing-as-mla-pa-cheats-farmer-physical-abused-woman-after-promising-bank-j-2027-01-02",
-        "time": "2027-01-01T20:02:47.499450+00:00",
+        "time": "2027-01-01T21:01:51.977064+00:00",
         "category": "देश"
       },
       {
         "title": "मदुरै जेल में आखिर कैसे बिगड़े हालात?: विजय सरकार पर सहयोगी हमलावर, कार्ति चिदंबरम बोले- कहां था प्रशासन?",
-        "summary": "मदुरै जेल की स्थिति बिगड़ने पर कार्ति चिदंबरम ने प्रशासन की कार्यशैली पर सवाल उठाए हैं, जिससे विजय सरकार पर दबाव बढ़ गया है।",
+        "summary": "मदुरै जेल में बिगड़े हालातों को लेकर कार्ति चिदंबरम ने तमिलनाडु की विजय सरकार और प्रशासन की कार्यशैली पर गंभीर सवाल उठाए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/how-exactly-situation-in-madurai-jail-deteriorate-karti-chidambaram-asks-where-was-administration-2027-01-02",
-        "time": "2027-01-01T20:02:47.499491+00:00",
+        "time": "2027-01-01T21:01:51.977082+00:00",
         "category": "देश"
       },
       {
         "title": "पढ़ें 2 जनवरी के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-        "summary": "2 जनवरी की ताजा खबरों में देश, दुनिया, खेल और मनोरंजन समेत सभी प्रमुख क्षेत्रों के लाइव अपडेट्स यहाँ एक साथ पढ़ें।",
+        "summary": "2 जनवरी के मुख्य समाचारों में देश, दुनिया, खेल और मनोरंजन जगत की सभी ताजा और ब्रेकिंग खबरें लाइव अपडेट के साथ यहाँ पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2027-01-02",
-        "time": "2027-01-01T20:02:47.499516+00:00",
+        "time": "2027-01-01T21:01:51.977099+00:00",
         "category": "देश"
       },
       {
         "title": "'असली गद्दार आप हैं': ममता बनर्जी पर बरसे पूर्व मंत्री अरूप विश्वास, 14 उम्मीदवारों की हार पर क्यों उठे सवाल?",
-        "summary": "पश्चिम बंगाल की राजनीति में हलचल तेज हो गई है, जहां पूर्व मंत्री अरूप विश्वास ने मुख्यमंत्री ममता बनर्जी पर निशाना साधते हुए उन्हें 'असली गद्दार' कहा है। 14 उम्मीदवारों की हार के बाद पार्टी के भीतर आंतरिक कलह और सवाल उठने लगे हैं।",
+        "summary": "You are real traitor ex minister Arup Biswas lashes out Mamata why questions raised defeat of 14 candidates",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/you-are-real-traitor-ex-minister-arup-biswas-lashes-out-mamata-why-questions-raised-defeat-of-14-candidates-2027-01-01",
-        "time": "2027-01-01T20:02:47.499540+00:00",
+        "time": "2027-01-01T21:01:51.977117+00:00",
         "category": "देश"
       },
       {
         "title": "मणिपुर हिंसा मामला: एनआईए की बड़ी कार्रवाई, ओडिशा के अंगुल से मुख्य आरोपी गिरफ्तार",
-        "summary": "मणिपुर जातीय हिंसा मामले में एनआईए ने बड़ी कार्रवाई करते हुए मुख्य आरोपी सिंथुइंगाम कामेई को ओडिशा के अंगुल जिले से गिरफ्तार कर लिया है।",
+        "summary": "एनआईए ने मणिपुर हिंसा मामले में बड़ी कार्रवाई करते हुए मुख्य आरोपी सिंथुइंगाम कामेई को ओडिशा के अंगुल से गिरफ्तार कर लिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/nia-arrests-key-accused-in-manipur-ethnic-violence-from-odisha-angul-2027-01-01",
-        "time": "2027-01-01T20:02:47.499556+00:00",
+        "time": "2027-01-01T21:01:51.977129+00:00",
         "category": "देश"
       },
       {
         "title": "महाराष्ट्र: मुंबई को 'मुस्लिम मुंबई' बनाने की साजिश का आरोप, धमकी मिलने पर बोले किरीट सोमैया- डरने वाला नहीं",
-        "summary": "भाजपा नेता किरीट सोमैया ने मुंबई को 'मुस्लिम मुंबई' में बदलने की साजिश का आरोप लगाया है। धमकियां मिलने के बावजूद उन्होंने दोटूक कहा है कि वे किसी से डरने वाले नहीं हैं।",
+        "summary": "Kirit Somaiya Alleges Conspiracy to Turn Mumbai into 'Muslim Mumbai', Says He Won't Be Intimidated by Threats - महाराष्ट्र: मुंबई को 'मुस्लिम मुंबई' बनाने की साजिश का आरोप, धमकी मिलने पर बोले किरीट सोमैया- डरने वाला नहीं",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/kirit-somaiya-alleges-conspiracy-to-turn-mumbai-into-muslim-mumbai-says-he-won-t-be-intimidated-by-threats-2027-01-01",
-        "time": "2027-01-01T20:02:47.499577+00:00",
+        "time": "2027-01-01T21:01:51.977146+00:00",
         "category": "देश"
       },
       {
         "title": "आंध्र प्रदेश में भीषण सड़क हादसा: ट्रक ने दो कारों और बाइक को मारी टक्कर, सात अयप्पा भक्त जिंदा जले",
-        "summary": "आंध्र प्रदेश में एक भीषण सड़क हादसे में अनियंत्रित ट्रक ने दो कारों और एक बाइक को टक्कर मार दी, जिससे आग लगने के कारण सात अयप्पा भक्तों की जिंदा जलकर मौत हो गई।",
+        "summary": "आंध्र प्रदेश में हुए एक भीषण सड़क हादसे में अनियंत्रित ट्रक ने दो कारों और एक बाइक को टक्कर मार दी, जिससे आग लगने के कारण सात अयप्पा भक्तों की जिंदा जलकर दर्दनाक मौत हो गई।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/massive-road-accident-in-andhra-pradesh-container-truck-hits-two-cars-bike-seven-ayyappa-devotees-burnt-alive-2027-01-01",
-        "time": "2027-01-01T20:02:47.499593+00:00",
+        "time": "2027-01-01T21:01:51.977159+00:00",
         "category": "देश"
       },
       {
@@ -146,41 +162,41 @@
         "summary": "'Is he meeting collaborators of anarchy': BJP slams Rahul Gandhi's 'secret' foreign visit - राजनीति: राहुल गांधी के विदेश दौरे पर भाजपा ने उठाए सवाल, पूछा- गुप्त यात्रा पर कहां और किन लोगों से मिलने गए?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/is-he-meeting-collaborators-of-anarchy-bjp-slams-rahul-gandhi-s-secret-foreign-visit-2027-01-01",
-        "time": "2027-01-01T20:02:47.499614+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "यूपी चुनाव 2027: सपा-कांग्रेस के बीच सीट शेयरिंग पर कब बनेगी सहमति? पार्टी प्रवक्ता ने बता दी तारीख",
-        "summary": "यूपी",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/sp-congress-seat-sharing-agreement-may-be-reached-within-a-day-or-two-2027-01-01",
-        "time": "2027-01-01T20:02:47.499641+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "बंगाल में बढ़ा सियासी तनाव: ममता बनर्जी की भाजपा को चेतावनी, बोलीं- मुझ पर हमला किया तो जवाबी कार्रवाई करूंगी",
-        "summary": "If you hit me, I'll retaliate: Mamata on 'BJP disruptions' to TMC's foundation day events - बंगाल में बढ़ा सियासी तनाव: ममता बनर्जी की भाजपा को चेतावनी, बोलीं- मुझ पर हमला किया तो जवाबी कार्रवाई करूंगी",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/if-you-hit-me-i-ll-retaliate-mamata-on-bjp-disruptions-to-tmc-s-foundation-day-events-news-in-hindi-2027-01-01",
-        "time": "2027-01-01T20:02:47.499666+00:00",
+        "time": "2027-01-01T21:01:51.977176+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
+        "title": "बांग्लादेश में फिर भड़की हिंसा: अवामी लीग कार्यकर्ताओं और सुरक्षा बलों में झड़प, एक की मौत; कितने हुए घायल?",
+        "summary": "बांग्लादेश में अवामी लीग के कार्यकर्ताओं और सुरक्षा बलों के बीच हुई हिंसक झड़प में एक व्यक्ति की मौत हो गई है, जिससे स्थिति फिर तनावपूर्ण हो गई है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/violence-flares-again-in-bangladesh-clashes-between-awami-league-activists-and-security-forces-leave-one-dead-2027-01-02",
+        "time": "2027-01-01T21:01:52.361514+00:00",
+        "category": "दुनिया"
+      },
+      {
+        "title": "दुनिया की खबरें: माइक वॉल्ट्ज बने व्हाइट हाउस के नए प्रेस सचिव, क्यूबा के साथ तनाव से बढ़ी चुनौती",
+        "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के आधिकारिक प्रवक्ता बनने से पहले ही माइक वॉल्ट्ज प्रशासन का बचाव करते हुए सार्वजनिक मंचों पर नजर आने लगे थे। कैमरे चल रहे थे और वह ट्रंप प्रशासन के",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/world-news-updates-mike-waltz-becomes-white-house-press-secretary-donald-trump-escalation-in-cuba-iran-2027-01-02",
+        "time": "2027-01-01T21:01:52.361548+00:00",
+        "category": "दुनिया"
+      },
+      {
         "title": "अमेरिका: न्यूयॉर्क में सड़क किनारे खड़े ट्रक में हुआ जोरदार धमाका, सात लोग घायल; कितनों की हालत गंभीर?",
         "summary": "Powerful explosion box truck parked Newyork street leaves seven people injured how many in critical condition",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/powerful-explosion-box-truck-parked-newyork-street-leaves-seven-people-injured-how-many-in-critical-condition-2027-01-01",
-        "time": "2027-01-01T20:02:47.867349+00:00",
+        "time": "2027-01-01T21:01:52.361569+00:00",
         "category": "दुनिया"
       },
       {
         "title": "खुफिया रिपोर्ट में बड़ा खुलासा: क्यूबा के पास तैयार हो रहे समुद्री और हवाई ड्रोन, अमेरिका के लिए क्या संकेत?",
-        "summary": "Major Intelligence Revelation Cuba Developing Aerial and Maritime Drones; What Does It Mean for US",
+        "summary": "खुफिया रिपोर्ट के अनुसार, क्यूबा के पास समुद्री और हवाई ड्रोन तैयार किए जा रहे हैं, जो अमेरिका की सुरक्षा के लिए एक बड़ा और चिंताजनक संकेत माना जा रहा है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/major-intelligence-revelation-cuba-developing-aerial-and-maritime-drones-what-does-it-mean-for-us-2027-01-01",
-        "time": "2027-01-01T20:02:47.867386+00:00",
+        "time": "2027-01-01T21:01:52.361583+00:00",
         "category": "दुनिया"
       },
       {
@@ -188,15 +204,15 @@
         "summary": "Another Oil Tanker Attacked in Strait of Hormuz Two Indian Sailors Missing, Embassy Steps Up Coordination",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/hormuz-oil-tanker-attacked-indian-sailors-missing-embassy-steps-up-coordination-rescue-operation-underway-2027-01-01",
-        "time": "2027-01-01T20:02:47.867406+00:00",
+        "time": "2027-01-01T21:01:52.361597+00:00",
         "category": "दुनिया"
       },
       {
         "title": "बांग्लादेश: शेख हसीना के परिवार पर बड़ी कार्रवाई, दो चाचा हिरासत में; अवामी लीग के 28 नेता-कार्यकर्ता पकड़े गए",
-        "summary": "Bangladesh Crackdown Sheikh Hasina Family Two Uncles Detained 28 Awami League Leaders Activists Arrested",
+        "summary": "बांग्लादेश में शेख हसीना के खिलाफ कड़ी कार्रवाई जारी है। इसी क्रम में उनके दो चाचाओं समेत अवामी लीग के 28 नेताओं और कार्यकर्ताओं को हिरासत में ले लिया गया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladesh-crackdown-sheikh-hasina-family-two-uncles-detained-28-awami-league-leaders-activists-arrested-2027-01-01",
-        "time": "2027-01-01T20:02:47.867424+00:00",
+        "time": "2027-01-01T21:01:52.361611+00:00",
         "category": "दुनिया"
       },
       {
@@ -204,7 +220,7 @@
         "summary": "India-Bangladesh Ties: 'We Want a New Beginning in Relations', Tarique Rahman Wishes PM Modi on New Year - भारत-बांग्लादेश: 'रिश्तों में नई शुरुआत चाहते हैं', तारिक रहमान ने पीएम मोदी को नववर्ष की दी बधाई, क्या कहा?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/india-bangladesh-ties-we-want-a-new-beginning-in-relations-tarique-rahman-wishes-pm-modi-on-new-year-2027-01-01",
-        "time": "2027-01-01T20:02:47.867446+00:00",
+        "time": "2027-01-01T21:01:52.361630+00:00",
         "category": "दुनिया"
       },
       {
@@ -212,7 +228,7 @@
         "summary": "Israel Launches Major Strikes in Gaza 14 Palestinians Killed Including Children Mayor Son 6 Dead in Yemen",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/israel-launches-major-strikes-in-gaza-14-palestinians-killed-including-children-mayor-son-6-dead-in-yemen-2027-01-01",
-        "time": "2027-01-01T20:02:47.867463+00:00",
+        "time": "2027-01-01T21:01:52.361644+00:00",
         "category": "दुनिया"
       },
       {
@@ -220,7 +236,7 @@
         "summary": "अमेरिका: बिना कर्मचारियों वाली संस्था को क्यों दिए बिल गेट्स ने 10 अरब डॉलर? दुनियाभर की सरकारों पर बढ़ेगा असर Bill Gates Donates 10 Billion Dollars To New Nonprofit Global Influence",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bill-gates-donates-10-billion-dollars-to-new-nonprofit-global-influence-2027-01-01",
-        "time": "2027-01-01T20:02:47.867481+00:00",
+        "time": "2027-01-01T21:01:52.361657+00:00",
         "category": "दुनिया"
       },
       {
@@ -228,23 +244,7 @@
         "summary": "चीन के साथ बढ़ते तनाव के बीच ताइवान के राष्ट्रपति लाई चिंग-ते ने शांति और मौजूदा स्थिति बनाए रखने की अपील की। वहीं, शी जिनपिंग ने ताइवान के एकीकरण की बात दोहराई।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/taiwan-president-lai-calls-for-peace-with-china-as-xi-jinping-pushes-for-reunification-in-2027-2027-01-01",
-        "time": "2027-01-01T20:02:47.867502+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "पाकिस्तान में नौकरी का झांसा: बांग्लादेशी युवकों को बुलाकर निकाली किडनी, कैसे हुआ खुलासा?",
-        "summary": "पाकिस्तान में नौकरी का झांसा: बांग्लादेशी युवकों को बुलाकर निकाली किडनी, कैसे हुआ खुलासा? Bangladeshi Youth Duped With Job Offers In Pakistan Kidneys Removed At Gunpoint Report",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/bangladeshi-youth-duped-with-job-offers-in-pakistan-kidneys-removed-at-gunpoint-report-2027-01-01",
-        "time": "2027-01-01T20:02:47.867517+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "ईरान को ट्रंप की चेतावनी: बोले- तत्काल कोई कार्रवाई नहीं, पर तेहरान का व्यवहार गलत; क्यूबा-कनाडा पर क्या कहा?",
-        "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने ईरान को लेकर कहा कि फिलहाल नए हमले की कोई तत्काल योजना नहीं है, लेकिन तेहरान गलत व्यवहार कर रहा है। क्यूबा और कनाडा पर भी बयान दिया।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/donald-trump-on-iran-cuba-and-canada-us-president-warns-tehran-defends-tariffs-on-canada-2027-01-01",
-        "time": "2027-01-01T20:02:47.867537+00:00",
+        "time": "2027-01-01T21:01:52.361677+00:00",
         "category": "दुनिया"
       }
     ],
@@ -254,7 +254,7 @@
         "summary": "Warmup tournaments, first Grand slam, Australian Open साल का पहला ग्रैंडस्लैम ऑस्ट्रेलियन ओपन कुछ ही दिनों में शुरू होने वाला है। इस टूर्नामेंट से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे। इन टूर्नामेंट में मिश्रित टीम यून",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/tennis/seven-warmup-tournaments-ahead-of-the-year-first-grand-slam-australian-open-know-all-details-2027-01-01",
-        "time": "2027-01-01T20:02:47.949196+00:00",
+        "time": "2027-01-01T21:01:52.785684+00:00",
         "category": "खेल"
       },
       {
@@ -262,15 +262,15 @@
         "summary": "Meghalaya CM Conrad Sangma, Sports Minister Mandaviya Review Preparations for 2027 National Games नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/meghalaya-cm-conrad-sangma-sports-minister-mandaviya-review-preparations-for-2027-national-games-2027-01-01",
-        "time": "2027-01-01T20:02:47.949230+00:00",
+        "time": "2027-01-01T21:01:52.785718+00:00",
         "category": "खेल"
       },
       {
         "title": "बॉक्सिंग-गोल्फ में आपसी खींचतान: खेल मंत्रालय का बड़ा एक्शन, दोनों महासंघों को किया निलंबित; क्या है मामला?",
-        "summary": "खेल मंत्रालय ने बॉक्सिंग और गोल्फ महासंघों में जारी आपसी खींचतान के चलते दोनों को निलंबित कर दिया है। यह कार्रवाई राष्ट्रीय खेल संहिता के उल्लंघन और प्रशासनिक विवादों के कारण की गई है।",
+        "summary": "Boxing Federation of India, BFI Suspended, Indian Golf Union, IGU Suspended, Sports Ministry, Indian Olympic Association, IOA, National Sports Governance Act 2025, Ajay Singh, Pramod Kumar, Indian Sports Administration ख",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/sports-ministry-suspends-bfi-and-igu-over-governance-failures-asks-ioa-to-form-ad-hoc-panels-2027-01-01",
-        "time": "2027-01-01T20:02:47.949251+00:00",
+        "time": "2027-01-01T21:01:52.785734+00:00",
         "category": "खेल"
       },
       {
@@ -278,7 +278,7 @@
         "summary": "National Anti-Doping Amendment Act 2026, Droupadi Murmu, Mansukh Mandaviya, Doping in India, WADA, NADA, Performance Enhancing Drugs, PED Trafficking, Anti Doping Law, Indian Sports भारत में डोपिंग के खिलाफ नया कानून लाग",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/national-anti-doping-amendment-act-2026-10-year-jail-for-supplying-banned-drugs-president-murmu-gives-assent-2027-01-01",
-        "time": "2027-01-01T20:02:47.949273+00:00",
+        "time": "2027-01-01T21:01:52.785752+00:00",
         "category": "खेल"
       },
       {
@@ -286,7 +286,7 @@
         "summary": "Jehue Gordon, India Olympic hosting bid, Neeraj Chopra भारत ओलंपिक मेजबानी के दावेदारों में शामिल है। भारत की दावेदारी का पूर्व विश्व चैंपियन जेहूए गोर्डन ने समर्थन किया है। गोर्डन विश्व गिरमिटिया खेल के लिए कोलकाता आए ह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/jehue-gordon-backs-india-s-olympic-hosting-bid-says-the-country-could-produce-many-more-neeraj-chopra-2026-12-31",
-        "time": "2027-01-01T20:02:47.949300+00:00",
+        "time": "2027-01-01T21:01:52.785768+00:00",
         "category": "खेल"
       },
       {
@@ -294,7 +294,7 @@
         "summary": "Shooting fraternity, Sneha Yadav, road mishap भारत की निशानेबाज स्नेहा यादव की मौत किन्नौर सड़क हादसे में हो गई। स्नेहा ने हाल ही में राष्ट्रीय निशानेबाजी चैंपियनशिप में हिस्सा लिया था। उनके निधन पर निशानेबाजी जगत ने शोक",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/shooting-fraternity-in-shock-after-sneha-yadav-a-recent-nationals-competitor-dies-in-road-mishap-2026-12-31",
-        "time": "2027-01-01T20:02:47.949322+00:00",
+        "time": "2027-01-01T21:01:52.785785+00:00",
         "category": "खेल"
       },
       {
@@ -302,7 +302,7 @@
         "summary": "Bodhana Sivanandan, World Blitz Championship 2026, Zhu Jiner, Magnus Carlsen, FIDE, Chess Controversy, World Blitz Final, Threefold Repetition, Chess Arbiters, Indian Origin Chess Prodigy 11 साल की बोधना शिवानंदन विश्व ब",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/was-indian-origin-bodhana-denied-a-fair-chance-at-world-blitz-title-after-arbiters-mistake-2026-12-31",
-        "time": "2027-01-01T20:02:47.949345+00:00",
+        "time": "2027-01-01T21:01:52.785804+00:00",
         "category": "खेल"
       },
       {
@@ -310,7 +310,7 @@
         "summary": "Magnus Carlsen, World Blitz Championship 2026, Magnus Carlsen 10th World Blitz Title, Arjun Erigaisi, R Praggnanandhaa, Koneru Humpy, R Vaishali, Bodhana Sivanandan, Zhu Jiner, World Chess Championship, Chess News मैग्नस",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/magnus-carlsen-wins-record-10th-world-blitz-title-as-indian-grandmasters-miss-knockouts-2026-12-31",
-        "time": "2027-01-01T20:02:47.949369+00:00",
+        "time": "2027-01-01T21:01:52.785823+00:00",
         "category": "खेल"
       },
       {
@@ -318,7 +318,7 @@
         "summary": "National Rifle Association of India, NRAI, NRAI SOP भारतीय राष्ट्रीय राइफल संघ (एनआरएआई) ने नाबालिगों से जुड़ी शिकायत के लिए नियमों को सख्त किया है। इसके लिए नया एसओपी लागू किया जाएगा। एक जनवरी 2027 से ये एसओपी लागू होगा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/national-rifle-association-of-india-has-introduced-a-safeguarding-protocol-issued-sop-know-all-details-2026-12-30",
-        "time": "2027-01-01T20:02:47.949389+00:00",
+        "time": "2027-01-01T21:01:52.785839+00:00",
         "category": "खेल"
       },
       {
@@ -326,7 +326,7 @@
         "summary": "Santos goalkeeper, Diógenes Vinícius da Silva, boating accident ब्राजील के फुटबॉल क्लब सांतोस के 25 वर्षीय गोलकीपर डिओजेनेस विनीसियस की नाव हादसे में मौत हो गई। रियो डी जेनेरियो के पर्यटन स्थल बुजियोस में हुए इस हादसे मे",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/santos-goalkeeper-di-genes-vin-cius-da-silva-has-died-following-a-tragic-boating-accident-2026-12-30",
-        "time": "2027-01-01T20:02:47.949406+00:00",
+        "time": "2027-01-01T21:01:52.785852+00:00",
         "category": "खेल"
       }
     ],
@@ -336,7 +336,7 @@
         "summary": "सलमान खान ने नए साल 2027 का स्वागत खास अंदाज में किया। बॉलीवुड अभिनेता ने दोपहर में एक महिला के साथ तस्वीर शेयर की थी। अब नए साल की रात अभिनेता ने अपनी एक और तस्वीर पोस्ट की है। जानिए क्या है मामला।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/salman-khan-shares-bruised-eye-photo-on-new-year-2027-after-morning-post-with-mystery-woman-2027-01-01",
-        "time": "2027-01-01T20:02:48.012725+00:00",
+        "time": "2027-01-01T21:01:52.961442+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,7 +344,7 @@
         "summary": "गेमर स्काउट ओपी हाल ही में बिग बॉस 20 में नजर आए थे। शो में स्काउट आखिर तक पहुंचे और सेकंड रनर-अप रहे। अब शो से बाहर निकलने के बाद उन्होंने अपनी पर्सनल लाइफ पर बड़ा खुलासा किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/scout-op-and-kashvi-breakup-bigg-boss-20-runner-up-confirms-split-during-youtube-live-stream-2027-01-01",
-        "time": "2027-01-01T20:02:48.012765+00:00",
+        "time": "2027-01-01T21:01:52.961480+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -352,7 +352,7 @@
         "summary": "बॉलीवुड की दिग्गज अभिनेत्री नीतू कपूर ने अपने परिवार के साथ नए साल 2027 का स्वागत किया। पिछले कुछ दिनों से वह दुबई में पाकिस्तानी कलाकारों के साथ पार्टी करने को लेकर चर्चा में हैं। जानिए विवाद के बीच की गई नीतू कपूर की प",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/neetu-kapoor-celebrates-new-year-2027-with-family-amid-dubai-party-controversy-2027-01-01",
-        "time": "2027-01-01T20:02:48.012798+00:00",
+        "time": "2027-01-01T21:01:52.961503+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +360,7 @@
         "summary": "शाहरुख खान की किंग इन दिनों बॉक्स ऑफिस पर दमदार कमाई कर रही है। फिल्म को रिलीज हुए 9 दिन पूरे हो गए है। अब शुक्रवार के दिन इसकी कमाई में उछाल देखने को मिली है। जानिए कलेक्शन। Read latest hindi news (ताजा हिन्दी समाचार) o",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/box-office-collection-day-king-sees-growth-avengers-doomsday-slows-down-tamil-film-surprises-2027-01-01",
-        "time": "2027-01-01T20:02:48.012825+00:00",
+        "time": "2027-01-01T21:01:52.961524+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,7 +368,7 @@
         "summary": "हाल ही में बॉलीवुड के कुछ कलाकार दुबई पार्टी में शामिल हुई थे। इस पार्टी में वे पाकिस्तानी कलाकारों के साथ इंजॉए करते नजर आ रहे थे। इस घटना के बाद अब बॉलीवुड सेलेब्स को जमकर आलोचना का सामना करना पड़ रहा है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/manoj-muntashir-slams-bollywood-celebrities-for-attending-dubai-bash-with-pakistani-artists-2027-01-01",
-        "time": "2027-01-01T20:02:48.012849+00:00",
+        "time": "2027-01-01T21:01:52.961542+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -376,7 +376,7 @@
         "summary": "बॉलीवुड के सुपरस्टार सलमान खान की निजी जिंदगी हमेशा चर्चा में रहती है। हाल ही में उन्होंने एक महिला के साथ फोटो शेयर की। पोस्ट सामने आने के बाद फैंस सलमान के साथ यूलिया के होने की चर्चा कर रहे हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/who-is-iulia-vantur-know-about-salman-khan-s-rumoured-partner-career-films-and-personal-life-2027-01-01",
-        "time": "2027-01-01T20:02:48.012871+00:00",
+        "time": "2027-01-01T21:01:52.961560+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -384,7 +384,7 @@
         "summary": "पंजाबी सिंगर और अभिनेता दिलजीत दोसांझ ने नए साल लुधियाना में शानदार कॉन्सर्ट किया। 31 दिसंबर को हुए इस शो के साथ उन्होंने अपने 'ऑरा टूर' का समापन भी किया। हालांकि, उनका यह कॉन्सर्ट शुरू होने से पहले ही विवादों में आ गया ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/diljit-dosanjh-slams-petitions-against-ludhiana-concert-announces-rs-2-crore-donation-to-university-2027-01-01",
-        "time": "2027-01-01T20:02:48.012893+00:00",
+        "time": "2027-01-01T21:01:52.961580+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -392,7 +392,7 @@
         "summary": "पंकज त्रिपाठी ने महाकाल के दर्शन के साथ नए साल की शुरुआत की। इस दौरान उन्होंने मंदिर में की गई व्यवस्थाओं की तारीफ भी की। सिर्फ इतना ही नहीं, अभिनेता ने दुनिया में शांति और खुशहाली बने रहने की कामना की।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/pankaj-tripathi-visit-mahakal-temple-in-ujjain-with-his-wife-2027-01-01",
-        "time": "2027-01-01T20:02:48.012914+00:00",
+        "time": "2027-01-01T21:01:52.961597+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -400,7 +400,7 @@
         "summary": "बॉलीवुड के भाईजान सलमान खान ने साल के पहले दिन ही फैंस को सरप्राइज दे दिया है। अभिनेता ने सोशल मीडिया पर एक महिला के साथ खास फोटो शेयर की है। ऐसा क्या है तस्वीर में कि फैंस उनकी शादी को लेकर चर्चा करने लगे हैं? जानिए।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/salman-khan-shared-a-new-year-post-hints-fan-for-getting-married-in-2027-with-iulia-vantur-2027-01-01",
-        "time": "2027-01-01T20:02:48.012937+00:00",
+        "time": "2027-01-01T21:01:52.961616+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -408,7 +408,7 @@
         "summary": "साल 2027 की शुरुआत भक्ति और आस्था के साथ होने जा रही है। नए साल के पहले दिन 'चिरंजीवी हनुमान द इटरनल' का टीजर रिलीज हो गया है। जानिए फिल्म में क्या है खास और यह कब रिलीज होगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/chiranjeevi-hanuman-the-eternal-first-look-revealed-on-new-year-2027-2027-01-01",
-        "time": "2027-01-01T20:02:48.012962+00:00",
+        "time": "2027-01-01T21:01:52.961635+00:00",
         "category": "मनोरंजन"
       }
     ],
@@ -418,7 +418,7 @@
         "summary": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security - रिजर्व बैंक ऑफ इंडिया: साइबर खतरों से निपटने के लिए आरबीआई की तैयारी, इन पदों पर प्रमुखों की भर्ती शुरू की",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security-news-in-hindi-2027-01-01",
-        "time": "2027-01-01T20:02:48.040430+00:00",
+        "time": "2027-01-01T21:01:53.037094+00:00",
         "category": "बिजनेस"
       },
       {
@@ -426,7 +426,7 @@
         "summary": "Centre cuts windfall tax on diesel exports to nil; levy on petrol, ATF exports unchanged - डीजल निर्यात पर विंडफॉल टैक्स खत्म: 17 दिसंबर को ₹8 से 50 पैसे/ली. किया गया था टैक्स, घरेलू कीमतों पर असर नहीं",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/centre-cuts-windfall-tax-on-diesel-exports-to-nil-levy-on-petrol-atf-exports-unchanged-news-in-hindi-2027-01-01",
-        "time": "2027-01-01T20:02:48.040473+00:00",
+        "time": "2027-01-01T21:01:53.037135+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,7 +434,7 @@
         "summary": "चालान से जुड़ेगा बीमा प्रीमियम: सड़क परिवहन एवं राजमार्ग मंत्रालय ने 29 दिसंबर 2026 को मसौदा नियम जारी कर थर्ड पार्टी मोटर बीमा को ट्रैफिक नियमों के उल्लंघन से जोड़ने का प्रस्ताव र",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/repeat-traffic-violators-may-pay-up-to-2-higher-third-party-insurance-premium-2027-01-01",
-        "time": "2027-01-01T20:02:48.040504+00:00",
+        "time": "2027-01-01T21:01:53.037158+00:00",
         "category": "बिजनेस"
       },
       {
@@ -442,7 +442,7 @@
         "summary": "RBI to Issue New ₹10 and ₹20 Notes; ₹100 Notes to Get Special Coating: What Will Change?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rbi-to-issue-new-10-and-20-notes-100rs-notes-to-get-special-coating-what-will-change-2027-01-01",
-        "time": "2027-01-01T20:02:48.040526+00:00",
+        "time": "2027-01-01T21:01:53.037172+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +450,7 @@
         "summary": "सैलरी क्रेडिट के बाद जीरो बैलेंस: शुक्रवार, 1 जनवरी को दक्षिण मुंबई स्थित मंत्रालय में काम करने वाले कई सरकारी कर्मचारियों के बैंक ऑफ महाराष्ट्र खातों में सुबह करीब 10 बजे सैलरी आई, लेकिन एक घंटे बाद ही बैलेंस 'जीरो' दिख",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/panic-at-mumbai-s-mantralaya-as-bank-of-maharashtra-accounts-show-zero-balance-hours-after-salary-credit-2027-01-01",
-        "time": "2027-01-01T20:02:48.040550+00:00",
+        "time": "2027-01-01T21:01:53.037193+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +458,7 @@
         "summary": "92.54 करोड़ की सेंध: बैंक ऑफ महाराष्ट्र के ओटीपी (OTP) सिस्टम में हेरफेर कर 57 बैंकों के जरिए 1,113 ट्रांजैक्शन में 92.54 करोड़ रुपये उड़ाए गए।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/bank-of-maharashtra-92-54-crore-fraud-pune-police-uncover-chinese-link-2027-01-01",
-        "time": "2027-01-01T20:02:48.040569+00:00",
+        "time": "2027-01-01T21:01:53.037209+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +466,7 @@
         "summary": "नई जिम्मेदारी: भारतीय राजस्व सेवा (IRS - इनकम टैक्स) के 1991 बैच के अधिकारी सुनील कुमार सिंह ने नई दिल्ली में वित्त मंत्रालय के राजस्व विभाग के तहत केंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) के चेयरमैन का कार्यभार संभाल लिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/1991-batch-irs-officer-sunil-kumar-singh-takes-charge-as-new-chairman-of-cbdt-2027-01-01",
-        "time": "2027-01-01T20:02:48.040591+00:00",
+        "time": "2027-01-01T21:01:53.037228+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,7 +474,7 @@
         "summary": "साल के पहले दिन सुस्त क्लोजिंग: शुक्रवार, 1 जनवरी 2027 को उतार-चढ़ाव भरे कारोबार के बाद सेंसेक्स 94.64 अंक (0.11%) गिरकर 82,154.55 पर और निफ्टी 34.41 अंक (0.14%) फिसलकर 25,275.50 पर बंद हुआ।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/sensex-closing-bell-share-market-closing-sensex-nifty-share-market-news-and-updates-2027-01-01",
-        "time": "2027-01-01T20:02:48.040612+00:00",
+        "time": "2027-01-01T21:01:53.037247+00:00",
         "category": "बिजनेस"
       },
       {
@@ -482,7 +482,7 @@
         "summary": "दिसंबर में कोल इंडिया का कोयला उत्पादन 8.6% बढ़कर 82.2 एमटी और सप्लाई 16.1% उछलकर 76.6 एमटी पर पहुंच गई।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/coal-india-output-rises-8-6-to-82-2-mt-in-december-offtake-jumps-16-1-amid-rising-power-demand-2027-01-01",
-        "time": "2027-01-01T20:02:48.040629+00:00",
+        "time": "2027-01-01T21:01:53.037260+00:00",
         "category": "बिजनेस"
       },
       {
@@ -490,7 +490,7 @@
         "summary": "क्या 2027 में सेंसेक्स 1 लाख और निफ्टी 30,000 के पार जाएगा? जानें बाजार विशेषज्ञों के लक्ष्य, लार्ज-कैप बनाम स्मॉल-कैप का हाल, सोने में निवेश की सलाह और 2027 के बड़े जोखिम—पूरी रिपोर्ट अभी पढ़ें।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/sensex-at-1-lakh-nifty-at-30-000-in-2027-d-street-eyes-record-highs-amid-staggered-investing-advice-2027-01-01",
-        "time": "2027-01-01T20:02:48.040648+00:00",
+        "time": "2027-01-01T21:01:53.037278+00:00",
         "category": "बिजनेस"
       }
     ],
@@ -520,19 +520,19 @@
         "category": "टेक्नोलॉजी"
       },
       {
+        "title": "7,000mAh बैटरी और 120Hz डिस्प्ले वाला HMD G55 Pro लॉन्च, Nokia G सीरीज की याद दिलाएगा नया फोन, जानें कीमत",
+        "summary": "7,000mAh बैटरी और 120Hz डिस्प्ले वाला HMD G55 Pro लॉन्च, Nokia G सीरीज की याद दिलाएगा नया फोन, जानें कीमत Navbharat Live HMD G55 Pro 7,000mAh बैटरी के साथ हुआ मिस्र में लॉन्च, जानें कीमत और स्पेक्स 91Mobiles 7,000mAh बैट",
+        "source": "Navbharat Live",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTFFGQ0FDd3dZOVcyOEd5ckdKY1VRN2s3dm1QUjVwX3pTbzl0RGxhV2lTaUk0ZkFHVXFWMUg4Q2NJTXlobFBhdnVLVHVDOEVLTlN0ZXlMSENWX19NOTJKVjdmRkRoaHdYTGtjRGpZdE8tTlk2cXJoVVM0NjI0ZTRta2NGemRCdzBJOWJfTlFuWUdibXJ2X0ZtRnlsLVlXT2F5X3Q4M3VBRnVGdnU1WHdNTnoyNlZpZmFTZWpJ0gHIAUFVX3lxTFBxazdoZWNoNGdQYWprcTEzQTU1TWU4WlpnTjQyNEVjeWRKMF84ME5pVlVwOXhvZlRRTTktRWwxS1pJZ1RtUDRjemF4TEp1M3BMMFF2YmhFajQ5amdHVTVGc2xZcWNTMXBUN2hYSjlUOHhINDRPZl9naWQwX0lxNDk1Vnk5aE9FdURLeVNkWVJUSmQ1bjBGbkQwbGE5TS1fdDdnM3JpakVQbzdDY2czdjNUN0dnd0hWU3l4U3ZralU4Rlg3cGozMjVj?oc=5",
+        "time": "2026-12-31T07:17:28+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
         "title": "100W फास्ट चार्जिंग वाले ये 4 स्मार्टफोन, मिनटों में चार्ज होगी बैटरी, देखें पूरी लिस्ट",
         "summary": "100W फास्ट चार्जिंग वाले ये 4 स्मार्टफोन, मिनटों में चार्ज होगी बैटरी, देखें पूरी लिस्ट AajTak",
         "source": "AajTak",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGxMN0FqLWotV1kzWTE0YkF1NTNCbGxjZXg0OUp1dHp1YUptV2RxVkMyeVdpOTNsMjItZlFnTDhPRWZoTEM2enYxR1VvUWlUbmtSVVZqeFNSMU83aDFhNzlZcS1DLTRxVHY1TjRHbzVlbkpxMV9UTl96U2p0YnR2d2w3XzZHMHdsdm14Mk16MVhmWDd4eTNRZnc5Q2VEY0k1ajhkX09kNDAya01u0gGyAUFVX3lxTE5NNkt2Wm1uYzVpcmZYVlVHVk1TTG1nZjMyUXNzQWdKVmtmMnZyZ29sNkdYbC1SLUUycTBUaWtjNU1udDIyUkpLQ1NPWHhmQVRsQjlGeHozYWlHc2oxTTNlR2oxQVg0X3dIdm1QWVhTdWRoSkNOWTQ0WlA1bjV6NUp4dTFHazBJOVc2cWZPNzZrLTAwUDVOdHQ4SGhoVGdDSllTVXMtZFJxQWhwdXhKb0Rmbnc?oc=5",
         "time": "2027-01-01T08:14:59+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
-        "title": "7,000mAh बैटरी और 120Hz डिस्प्ले वाला HMD G55 Pro लॉन्च, Nokia G सीरीज की याद दिलाएगा नया फोन, जानें कीमत",
-        "summary": "HMD ने 7,000mAh बैटरी और 120Hz डिस्प्ले वाला नया HMD G55 Pro स्मार्टफोन लॉन्च कर दिया है, जो नोकिया जी-सीरीज की याद दिलाता है।",
-        "source": "Navbharat Live",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTFFGQ0FDd3dZOVcyOEd5ckdKY1VRN2s3dm1QUjVwX3pTbzl0RGxhV2lTaUk0ZkFHVXFWMUg4Q2NJTXlobFBhdnVLVHVDOEVLTlN0ZXlMSENWX19NOTJKVjdmRkRoaHdYTGtjRGpZdE8tTlk2cXJoVVM0NjI0ZTRta2NGemRCdzBJOWJfTlFuWUdibXJ2X0ZtRnlsLVlXT2F5X3Q4M3VBRnVGdnU1WHdNTnoyNlZpZmFTZWpJ0gHIAUFVX3lxTFBxazdoZWNoNGdQYWprcTEzQTU1TWU4WlpnTjQyNEVjeWRKMF84ME5pVlVwOXhvZlRRTTktRWwxS1pJZ1RtUDRjemF4TEp1M3BMMFF2YmhFajQ5amdHVTVGc2xZcWNTMXBUN2hYSjlUOHhINDRPZl9naWQwX0lxNDk1Vnk5aE9FdURLeVNkWVJUSmQ1bjBGbkQwbGE5TS1fdDdnM3JpakVQbzdDY2czdjNUN0dnd0hWU3l4U3ZralU4Rlg3cGozMjVj?oc=5",
-        "time": "2026-12-31T07:17:28+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
@@ -561,7 +561,7 @@
       },
       {
         "title": "Motorola Razr Flex के फ्लिप-आउट बैक पैनल पर नीचे की ओर लगा हुआ 15W Qi2 वायरलेस चार्जिंग पोर्ट दिखाई देता है।",
-        "summary": "Motorola Razr Flex के फ्लिप-आउट बैक पैनल पर नीचे की ओर लगा हुआ 15W Qi2 वायरलेस चार्जिंग पोर्ट दिखाई देता है। Vietnam.vn Gadgets News 31 December 2026: iPhone 2 Air में मिल सकते हैं दो कैमरा, 17 फरवरी को Samsung Galaxy S2",
+        "summary": "Motorola Razr Flex के फ्लिप-आउट बैक पैनल पर नीचे की ओर लगा हुआ 15W Qi2 वायरलेस चार्जिंग पोर्ट दिखाई देता है। Vietnam.vn Gadgets News 31 December 2026: साल के आखिरी दिन Samsung-Apple से आई 2 बड़ी खबरें Navbharat Times Mot",
         "source": "Vietnam.vn",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTlR4dEZUck9ScVEwcGNLdDdQeGZDbmNTTjJKNk94aW5XZ2t6YkJNQTNzMlNvb2pCRUYtNjgxWC1Zel90Y2pIcnJ5dXk5cHVwV2RKdGZoN044Z095ekJrbjZwdk9NTk1odlZiRUVxSHQ1VFIzYVlNdVRxdnJ1eVRfX05MWEo4ZDFmVlZNRWR3cFYyUDMtdnVOcEdnZy1iZlBXQkxfaE11ZVIwRG0wV3ZJaE04SQ?oc=5",
         "time": "2026-12-31T10:05:06+00:00",
