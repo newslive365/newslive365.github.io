@@ -1,22 +1,62 @@
 {
-  "updated": "2027-01-01T11:16:08.573959+05:30",
-  "note": "आंशिक अपडेट (कुछ फ़ीड विफल रहे)",
+  "updated": "2027-01-01T12:19:19.209738+05:30",
+  "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
-        "title": "बॉक्सिंग-गोल्फ में आपसी खींचतान: क्या खिलाड़ियों पर पड़ा असर? खेल मंत्रालय ने दोनों महासंघों को किया निलंबित",
+        "title": "यूपी: नई सूची में साथी दलों का 138 सीटों पर दावा, भाजपा सिर्फ इतनी सीटें देगी, चलेगी कैंची; कब होगा बंटवारा?",
+        "summary": "उत्तर प्रदेश विधानसभा चुनाव में सीट बंटवारे के सवाल पर महज सपा और कांग्रेस के बीच नहीं नहीं बल्कि भाजपा की सहयोगी दलों से भी रस्साकसी चल रही है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/uttar-pradesh/up-election-2027-nda-allies-claim-138-seats-bjp-plans-to-limit-them-to-60-2027-01-01",
+        "time": "2027-01-01T06:49:10.279367+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "सीएम कमल योजना: 10 हजार स्वीकृत, फिर भी खाते में नहीं आए पैसे? आधार लिंक के बाद भी जरूरी है ये काम",
+        "summary": "सीएम कमल योजना के तहत 10 हजार रुपये की पहली किस्त का इंतजार कर रही महिलाओं के लिए बैंक खाते से आधार लिंक कराना एक महत्वपूर्ण कदम है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-scheme-rs-10-000-installment-stuck-check-aadhaar-seeding-npci-mapping-and-kyc-2027-01-01",
+        "time": "2027-01-01T06:49:10.279409+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "जम्मू हिमस्खलन: छह से 10 फीट बर्फ के नीचे दबीं जिंदगियां, हर आहट पर टिकी अपनों की निगाहें; तबाही की तस्वीरें",
+        "summary": "जम्मू-कश्मीर के गुरेज सेक्टर के गांव जीजी शेख और तुलेल की वादियों में इस वक्त सन्नाटा सिर्फ बर्फ की हवाओं से नहीं, बल्कि अपनों के खोने के डर से पसरा है। Read latest hindi news (ताजा हिन्दी समाचार) on jammu kashmir avalan",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/photo-gallery/jammu/jammu-kashmir-avalanche-6-to-10-feet-of-snow-buries-lives-in-gurez-around-60-people-still-missing-2027-01-01",
+        "time": "2027-01-01T06:49:10.279430+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "अनुपम खेर: 'आपने उनकी उम्र बढ़ा दी', पीएम नरेंद्र मोदी से मिलीं अभिनेता की मां, तस्वीरें शेयर कर जताया आभार",
+        "summary": "अनुपम खेर की मां दुलारी खेर ने पीएम मोदी से मुलाकात की। इस मुलाकात की कुछ तस्वीरें अभिनेता ने सोशल मीडिया पर शेयर की। साथ ही उन्होंने पीएम मोदी का आभार भी जताया।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/anupam-kher-mother-dulari-meets-pm-modi-actor-share-emotional-note-of-gratitude-2027-01-01",
+        "time": "2027-01-01T06:49:10.279448+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "बॉक्सिंग-गोल्फ में आपसी खींचतान: खेल मंत्रालय का बड़ा एक्शन, दोनों महासंघों को किया निलंबित; क्या है मामला?",
         "summary": "Boxing Federation of India, BFI Suspended, Indian Golf Union, IGU Suspended, Sports Ministry, Indian Olympic Association, IOA, National Sports Governance Act 2025, Ajay Singh, Pramod Kumar, Indian Sports Administration ख",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/sports-ministry-suspends-bfi-and-igu-over-governance-failures-asks-ioa-to-form-ad-hoc-panels-2027-01-01",
-        "time": "2027-01-01T05:46:00.697627+00:00",
+        "time": "2027-01-01T06:49:10.279462+00:00",
         "category": "होम"
       },
       {
         "title": "बॉक्स ऑफिस कलेक्शन: 'किंग' को टक्कर दे रही 'इरंडु वानम', डबल डिजिट में की  कमाई, जानें 'एवेंजर्स' का हाल",
-        "summary": "साल के आखिरी दिन बॉक्स ऑफिस पर फिल्म 'किंग' का जलवा कायम है, वहीं साउथ की फिल्म 'इरंडु वानम' ने भी डबल डिजिट में कमाई कर सबको चौंका दिया है।",
+        "summary": "बॉक्स ऑफिस पर 'किंग' का जलवा कायम है, वहीं साउथ की फिल्म 'इरंडू वानम' ने भी डबल डिजिट में शानदार कमाई कर सबको चौंका दिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/king-box-office-collection-day-8-total-earning-of-irandu-vaanam-and-avengers-doomsday-2027-01-01",
-        "time": "2027-01-01T05:46:00.697675+00:00",
+        "time": "2027-01-01T06:49:10.279476+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "वेलकम 2027: नए साल पर पीएम मोदी ने श्लोक से दी बधाई, खरगे समेत कई नेताओं ने भी दी शुभकामनाएं; किसने क्या कहा?",
+        "summary": "नए साल 2027 के मौके पर प्रधानमंत्री नरेंद्र मोदी ने देशवासियों को शुभकामनाएं दीं। उन्होंने सभी के जीवन में सुख-समृद्धि, सफलता और अच्छे स्वास्थ्य की कामना की।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/new-year-2027-wishes-president-pm-modi-and-political-leaders-extend-greetings-pray-for-peace-and-prosperity-2027-01-01",
+        "time": "2027-01-01T06:49:10.279493+00:00",
         "category": "होम"
       },
       {
@@ -24,15 +64,7 @@
         "summary": "New Year 2027 LIVE: डल झील में सुहाने मौसम का आनंद ले रहे पर्यटक, नए साल पर फैन्स से मिले रजनीकांत New Year 2027 LIVE Kiribati New Zealand India Australia and other nation Greetings Nav varsh celebrations news साल 2026 क",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/live/world/new-year-2027-live-kiribati-new-zealand-india-australia-and-other-nation-greetings-nav-varsh-celebrations-news-2026-12-31",
-        "time": "2027-01-01T05:46:00.697702+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "वेलकम 2027: नए साल पर पीएम मोदी ने श्लोक से दी बधाई, खरगे समेत कई नेताओं ने भी दी शुभकामनाएं; किसने क्या कहा?",
-        "summary": "नए साल 2027 के अवसर पर प्रधानमंत्री नरेंद्र मोदी ने श्लोक के साथ देशवासियों को बधाई दी और",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/new-year-2027-wishes-president-pm-modi-and-political-leaders-extend-greetings-pray-for-peace-and-prosperity-2027-01-01",
-        "time": "2027-01-01T05:46:00.697749+00:00",
+        "time": "2027-01-01T06:49:10.279506+00:00",
         "category": "होम"
       },
       {
@@ -40,57 +72,41 @@
         "summary": "Cricket in 2027, MS Dhoni CSK mentor IPL 2027, ODI World Cup 2027 dates and format, Women Champions Trophy 2027 India, Virat Kohli 10000 IPL runs, Rohit Sharma Virat Kohli World Cup 2027, Border Gavaskar Trophy 2027 sche",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/cricket/what-is-special-in-cricket-in-2027-from-ms-dhoni-in-csk-dugout-to-virat-kohli-rohit-sharma-last-odi-world-cup-2026-12-31",
-        "time": "2027-01-01T05:46:00.697781+00:00",
+        "time": "2027-01-01T06:49:10.279522+00:00",
         "category": "होम"
       },
       {
         "title": "पाकिस्तान में नौकरी का झांसा: बांग्लादेशी युवकों को बुलाकर निकाली किडनी, कैसे हुआ खुलासा?",
-        "summary": "पाकिस्तान में नौकरी का झांसा देकर बांग्लादेशी युवकों को बुलाए जाने और बंदूक की नोक पर उनकी किडनी निकाले जाने का सनसनीखेज मामला सामने आया है। इस अवैध कृत्य का खुलासा पुलिस जांच के बाद हुआ है।",
+        "summary": "पाकिस्तान में नौकरी का झांसा: बांग्लादेशी युवकों को बुलाकर निकाली किडनी, कैसे हुआ खुलासा? Bangladeshi Youth Duped With Job Offers In Pakistan Kidneys Removed At Gunpoint Report",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladeshi-youth-duped-with-job-offers-in-pakistan-kidneys-removed-at-gunpoint-report-2027-01-01",
-        "time": "2027-01-01T05:46:00.697800+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "सुर्खियां: गुरेज में बर्फीले तूफान से तबाही, 31 शव बरामद; परिसीमन आयोग पर रार, नए साल से बदले कई नियम",
-        "summary": "जम्मू-कश्मीर के गुरेज में बर्फीले तूफान से भारी तबाही मची है, जहाँ से 31 शव बरामद किए गए हैं। इसके अलावा, परिसीमन आयोग पर राजनीतिक विवाद जारी है और नए साल से कई नए नियम लागू हो गए हैं।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/avalanche-in-gurez-31-bodies-recovered-ucc-in-delhi-video-of-salman-monster-released-know-today-top-mews-2027-01-01",
-        "time": "2027-01-01T05:46:00.697824+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "ईरान को ट्रंप की चेतावनी: बोले- तत्काल कोई कार्रवाई नहीं, पर तेहरान का व्यवहार गलत; क्यूबा-कनाडा पर क्या कहा?",
-        "summary": "ट्रंप ने ईरान के व्यवहार को गलत बताया है, हालांकि उन्होंने स्पष्ट किया कि फिलहाल तेहरान के खिलाफ कोई तत्काल सैन्य कार्रवाई की योजना नहीं है। इसके अलावा उन्होंने क्यूबा और कनाडा पर भी अपनी बात रखी।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/donald-trump-on-iran-cuba-and-canada-us-president-warns-tehran-defends-tariffs-on-canada-2027-01-01",
-        "time": "2027-01-01T05:46:00.697847+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "भारत-अमेरिका व्यापार समझौता: अमेरिकी अधिकारी ने गिनाईं कामयाबियां, बताया साल की बड़ी जीत; क्या होगा फायदा?",
-        "summary": "अमेरिकी व्यापार प्रतिनिधि जेमीसन ग्रीयर ने भारत के साथ अंतरिम व्यापार समझौते की वार्ता पूरी होने को 2026 की बड़ी उपलब्धि बताया। समझौते का लक्ष्य 2030 तक द्विपक्षीय व्यापार को 500 अरब डॉलर तक पहुंचाना है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/business/business-diary/india-us-trade-deal-among-major-achievements-of-2026-says-ustr-jamieson-greer-2027-01-01",
-        "time": "2027-01-01T05:46:00.697867+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "एमपी: 2027 में महाकाल दर्शन का बना रहे हैं प्लान? महाशिवरात्रि से नागपंचमी तक ये तारीखें हैं खास, मिलेगा लाभ",
-        "summary": "यदि आप साल 2027 में उज्जैन के बाबा महाकाल के दर्शन की योजना बना रहे हैं, तो महाशिवरात्रि से नागपंचमी तक की विशेष तिथियां आपके लिए बेहद खास और लाभप्रद रहेंगी।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/madhya-pradesh/ujjain/ujjain-mahakal-darshan-2027-special-dates-shravan-five-mondays-mahashivratri-somvati-amavasya-2027-01-01",
-        "time": "2027-01-01T05:46:00.697887+00:00",
+        "time": "2027-01-01T06:49:10.279534+00:00",
         "category": "होम"
       }
     ],
     "india": [
       {
+        "title": "मुंबई: बैंक ऑफ महाराष्ट्र को बम से उड़ाने की धमकी, अमिताभ बच्चन का बंगला भी निशाने पर; सीएम कार्यालय का जिक्र",
+        "summary": "मुंबई: बैंक ऑफ महाराष्ट्र को बम से उड़ाने की धमकी, अमिताभ बच्चन का बंगला भी निशाने पर; सीएम कार्यालय का जिक्र, Mumbai Bank Of Maharashtra Receives Bomb Threat Amitabh Bachchan Jalsa CM Office Also Mentioned",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/mumbai-bank-of-maharashtra-receives-bomb-threat-amitabh-bachchan-jalsa-cm-office-also-mentioned-2027-01-01",
+        "time": "2027-01-01T06:49:10.726810+00:00",
+        "category": "देश"
+      },
+      {
         "title": "नए साल पर योगी सरकार का एक और तोहफा, सरकार ने वृद्धावस्था, निराश्रित और दिव्यांग पेंशन बढ़ाई",
-        "summary": "नए साल से पहले योगी सरकार ने वृद्धावस्था, निराश्रित और दिव्यांग पेंशन में बढ़ोतरी कर प्रदेश के करोड़ों लोगों को एक बड़ा तोहफा दिया है।",
+        "summary": "नए साल के अवसर पर योगी सरकार ने वृद्धों, निराश्रितों और दिव्यांगों के लिए पेंशन राशि में वृद्धि की है। इस फैसले से प्रदेश के करोड़ों जरूरतमंद लोगों को सीधा लाभ मिलेगा।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/video/india-news/another-new-year-gift-from-the-yogi-government-the-government-has-increased-pensions-for-the-elderly-the-des-2027-01-01",
-        "time": "2027-01-01T05:46:01.070943+00:00",
+        "time": "2027-01-01T06:49:10.726842+00:00",
+        "category": "देश"
+      },
+      {
+        "title": "सियासत: यूपी समेत पांच राज्यों में साल शुरू होते ही चुनाव, 2027 में देश-दुनिया में और कहां लोग चुनेंगे सरकार?",
+        "summary": "Elections in 2027 from UP Punjab to Rajya Sabha and Presidential Election Worldwide France Italy and more New Year 2027 - 2027 में यूपी, पंजाब, गुजरात समेत 7 राज्यों के विधानसभा चुनाव, जुलाई में राष्ट्रपति चुनाव और 4 राज",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/india-news/elections-in-2027-from-up-punjab-to-rajya-sabha-and-presidential-election-worldwide-france-italy-new-year-2027-2027-01-01",
+        "time": "2027-01-01T06:49:10.726862+00:00",
         "category": "देश"
       },
       {
@@ -98,7 +114,7 @@
         "summary": "ट्रंप के करीबी विवेक रामास्वामी पहुंचे केरल: गुरुवायूर मंदिर में की पूजा, दक्षिण भारत से कैसे जुड़ी हैं जड़ें? American politician Vivek Ramaswamy visits Guruvayur temple",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/american-politician-vivek-ramaswamy-visits-guruvayur-temple-2027-01-01",
-        "time": "2027-01-01T05:46:01.070985+00:00",
+        "time": "2027-01-01T06:49:10.726892+00:00",
         "category": "देश"
       },
       {
@@ -106,15 +122,15 @@
         "summary": "नए साल 2027 के मौके पर प्रधानमंत्री नरेंद्र मोदी ने देशवासियों को शुभकामनाएं दीं। उन्होंने सभी के जीवन में सुख-समृद्धि, सफलता और अच्छे स्वास्थ्य की कामना की।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/new-year-2027-wishes-president-pm-modi-and-political-leaders-extend-greetings-pray-for-peace-and-prosperity-2027-01-01",
-        "time": "2027-01-01T05:46:01.071022+00:00",
+        "time": "2027-01-01T06:49:10.726910+00:00",
         "category": "देश"
       },
       {
         "title": "अल नीनो का तिहरा प्रहार: पहले तपेगा भारत, फिर ठिठुरेगा उत्तर भारत, जहरीली होगी सांसों की हवा",
-        "summary": "अल नीनो के तिहरे असर से भारत में पहले भीषण गर्मी पड़ेगी, फिर उत्तर भारत कड़ाके की ठंड झेलेगा और अंत में हवा अत्यधिक जहरीली हो जाएगी।",
+        "summary": "Triple blow of El Nino India will first face scorching heat then North shiver cold air breathe will turn toxic",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/triple-blow-of-el-nino-india-will-first-face-scorching-heat-then-north-shiver-cold-air-breathe-will-turn-toxic-2027-01-01",
-        "time": "2027-01-01T05:46:01.071054+00:00",
+        "time": "2027-01-01T06:49:10.726925+00:00",
         "category": "देश"
       },
       {
@@ -122,7 +138,7 @@
         "summary": "लोकसभा में सरकार ने जानकारी देते हुए बताया कि बीते चार साल में चार करोड़ बच्चों ने मिड डे मील लेना बंद कर दिया है। उत्तर प्रदेश और बिहार जैसे राज्य सर्वाधिक प्रभावित हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/two-crore-children-have-stopped-receiving-mid-day-meals-over-the-last-four-years-says-government-2027-01-01",
-        "time": "2027-01-01T05:46:01.071075+00:00",
+        "time": "2027-01-01T06:49:10.726936+00:00",
         "category": "देश"
       },
       {
@@ -130,7 +146,7 @@
         "summary": "TA-MOONS to unveil secrets of birth of stars and planets It will monitor 150 stars who is developing",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/ta-moons-to-unveil-secrets-of-birth-of-stars-and-planets-it-will-monitor-150-stars-who-is-developing-2027-01-01",
-        "time": "2027-01-01T05:46:01.071107+00:00",
+        "time": "2027-01-01T06:49:10.726952+00:00",
         "category": "देश"
       },
       {
@@ -138,7 +154,7 @@
         "summary": "Earthquake strikes Meghalaya early this morning what its intensity Tremors were also felt in Sikkim yesterday",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/earthquake-strikes-meghalaya-early-this-morning-what-its-intensity-tremors-were-also-felt-in-sikkim-yesterday-2027-01-01",
-        "time": "2027-01-01T05:46:01.071138+00:00",
+        "time": "2027-01-01T06:49:10.726967+00:00",
         "category": "देश"
       },
       {
@@ -146,33 +162,25 @@
         "summary": "अभी तक वित्तीय संस्थाएं ही साइबर अपराधियों के निशाने पर होतीं थी, लेकिन अब अस्पताल में मरीजों की जांच रिपोर्ट पर भी साइबर हमले हो रहे हैं। इसे लेकर इंडियन कंप्यूटर इमरजेंसी रिस्पांस टीम ने चेतावनी जारी की है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/increased-risk-of-cyberattacks-on-patients-medical-reports-warning-issued-regarding-these-software-programs-2027-01-01",
-        "time": "2027-01-01T05:46:01.071159+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "सुर्खियां: गुरेज में बर्फीले तूफान से तबाही, 31 शव बरामद; परिसीमन आयोग पर रार, नए साल से बदले कई नियम",
-        "summary": "Avalanche in Gurez 31 bodies recovered UCC in Delhi video of Salman Monster released know today top mews",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/avalanche-in-gurez-31-bodies-recovered-ucc-in-delhi-video-of-salman-monster-released-know-today-top-mews-2027-01-01",
-        "time": "2027-01-01T05:46:01.071193+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "परिसीमन आयोग पर संग्राम: ज्ञानेश कुमार की नियुक्ति पर भड़का विपक्ष, जस्टिस शर्मा के किन फैसलों पर उठाए सवाल?",
-        "summary": "परिसीमन आयोग में ज्ञानेश कुमार और जस्टिस सतीश चंद्र शर्मा की नियुक्ति पर विपक्ष ने कड़ा विरोध जताया है, जिससे राजनीतिक सरगर्मी बढ़ गई है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/opposition-lashes-out-appointment-of-gyanesh-kuma-and-justice-satish-chandra-sharma-in-delimitation-commission-2027-01-01",
-        "time": "2027-01-01T05:46:01.071223+00:00",
+        "time": "2027-01-01T06:49:10.726979+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
+        "title": "अमेरिका: बिना कर्मचारियों वाली संस्था को क्यों दिए बिल गेट्स ने 10 अरब डॉलर? दुनियाभर की सरकारों पर बढ़ेगा असर",
+        "summary": "अमेरिका: बिना कर्मचारियों वाली संस्था को क्यों दिए बिल गेट्स ने 10 अरब डॉलर? दुनियाभर की सरकारों पर बढ़ेगा असर Bill Gates Donates 10 Billion Dollars To New Nonprofit Global Influence",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/bill-gates-donates-10-billion-dollars-to-new-nonprofit-global-influence-2027-01-01",
+        "time": "2027-01-01T06:49:10.853404+00:00",
+        "category": "दुनिया"
+      },
+      {
         "title": "ताइवान के राष्ट्रपति की शांति की अपील: लाई बोले- अपनी रक्षा मजबूत करेंगे; जिनपिंग ने कहा- एकीकरण होकर रहेगा",
         "summary": "चीन के साथ बढ़ते तनाव के बीच ताइवान के राष्ट्रपति लाई चिंग-ते ने शांति और मौजूदा स्थिति बनाए रखने की अपील की। वहीं, शी जिनपिंग ने ताइवान के एकीकरण की बात दोहराई।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/taiwan-president-lai-calls-for-peace-with-china-as-xi-jinping-pushes-for-reunification-in-2027-2027-01-01",
-        "time": "2027-01-01T05:46:01.455177+00:00",
+        "time": "2027-01-01T06:49:10.853443+00:00",
         "category": "दुनिया"
       },
       {
@@ -180,7 +188,7 @@
         "summary": "पाकिस्तान में नौकरी का झांसा: बांग्लादेशी युवकों को बुलाकर निकाली किडनी, कैसे हुआ खुलासा? Bangladeshi Youth Duped With Job Offers In Pakistan Kidneys Removed At Gunpoint Report",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladeshi-youth-duped-with-job-offers-in-pakistan-kidneys-removed-at-gunpoint-report-2027-01-01",
-        "time": "2027-01-01T05:46:01.455213+00:00",
+        "time": "2027-01-01T06:49:10.853456+00:00",
         "category": "दुनिया"
       },
       {
@@ -188,7 +196,7 @@
         "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने ईरान को लेकर कहा कि फिलहाल नए हमले की कोई तत्काल योजना नहीं है, लेकिन तेहरान गलत व्यवहार कर रहा है। क्यूबा और कनाडा पर भी बयान दिया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/donald-trump-on-iran-cuba-and-canada-us-president-warns-tehran-defends-tariffs-on-canada-2027-01-01",
-        "time": "2027-01-01T05:46:01.455240+00:00",
+        "time": "2027-01-01T06:49:10.853472+00:00",
         "category": "दुनिया"
       },
       {
@@ -196,7 +204,7 @@
         "summary": "अमेरिका: हमले के बाद ट्रंप का नया आदेश, क्यूबा समर्थकों की होगी जांच; 70 साल पुराने कानून की क्यों आई याद? Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law-2027-01-01",
-        "time": "2027-01-01T05:46:01.455258+00:00",
+        "time": "2027-01-01T06:49:10.853484+00:00",
         "category": "दुनिया"
       },
       {
@@ -204,7 +212,7 @@
         "summary": "अमेरिका: ट्रंप ने कनाडा की कारों और पुर्जों पर बढ़ाया टैरिफ, व्यापार समझौते पर बातचीत बेनतीजा; क्या होगा असर? Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move-2027-01-01",
-        "time": "2027-01-01T05:46:01.455275+00:00",
+        "time": "2027-01-01T06:49:10.853495+00:00",
         "category": "दुनिया"
       },
       {
@@ -212,7 +220,7 @@
         "summary": "कस्टमर को गाय की तरह निचोड़ो और महंगे जूते बैग खरीदने वाले पागल होते हैं....गुच्ची की पेरेंट कंपनी केरिंग के सीईओ की लीक वीडियो पर हंगामा हो गया है। लोगों में इतना गुस्सा है कि कंपनी के शेयर गिर गए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/kering-ceo-luca-de-meo-controversy-says-clints-milked-cow-company-share-down-fall-2027-01-01",
-        "time": "2027-01-01T05:46:01.455294+00:00",
+        "time": "2027-01-01T06:49:10.853509+00:00",
         "category": "दुनिया"
       },
       {
@@ -220,7 +228,7 @@
         "summary": "किर्गिस्तान ने विदेशी नागरिकों के लिए सरोगेसी और सहायक प्रजनन तकनीकों पर पूर्ण प्रतिबंध लगा दिया है। संसद से विधेयक पारित होने के बाद राष्ट्रपति सादिर जापारोव ने बृहस्पतिवार को इस कानून पर हस्ताक्षर",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/world-news-updates-donald-trump-west-asia-kyrgyzstan-ban-on-surrogacy-for-foreigners-russia-2027-01-01",
-        "time": "2027-01-01T05:46:01.455311+00:00",
+        "time": "2027-01-01T06:49:10.853522+00:00",
         "category": "दुनिया"
       },
       {
@@ -228,33 +236,25 @@
         "summary": "नए साल का आगाज हो चुका है और लोग नए साल पर कुछ न कुछ संकल्प ले रहे हैं। कई लोग सेहत सुधारने का संकल्प ले रहे हैं। अगर आप भी इन लोगों में शामिल हैं तो हम यहां आपको बता रहे हैं कि बिना फूड सप्लीमेंट्स के, सिर्फ खाने से ही ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/say-no-to-expensive-supplements-in-the-new-year-adopt-a-proper-diet-10-resolutions-for-better-health-2027-01-01",
-        "time": "2027-01-01T05:46:01.455327+00:00",
+        "time": "2027-01-01T06:49:10.853533+00:00",
         "category": "दुनिया"
       },
       {
         "title": "मालदीव: भारत से टकराव मोहम्मद मुइज्जू को पड़ा भारी, अपने ही देश में घिरे राष्ट्रपति, नशीद ने दी चेतावनी",
-        "summary": "Standoff with India proves costly for Mohamed Muizzu Maldives President faces pressure at home",
+        "summary": "भारत से टकराव मोल",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/standoff-with-india-proves-costly-for-mohamed-muizzu-maldives-president-faces-pressure-at-home-2027-01-01",
-        "time": "2027-01-01T05:46:01.455354+00:00",
-        "category": "दुनिया"
-      },
-      {
-        "title": "पश्चिम एशिया में फिर बढ़ेगा तनाव?: ईरान पर फिर बड़े हमले की तैयारी में ट्रंप, इस्राइली सेना भी हाई अलर्ट पर",
-        "summary": "अमेरिका, ईरान पर बड़े हमले की तैयारी कर रहा है। न्यूयॉर्क टाइम्स की एक रिपोर्ट में यह दावा किया गया है। रिपोर्ट में ये भी कहा गया है कि इस्राइली सेना भी हमले को लेकर हाई अलर्ट पर है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/west-asia-tension-report-claim-donald-trump-planning-to-attack-iran-again-israel-on-high-alert-2027-01-01",
-        "time": "2027-01-01T05:46:01.455372+00:00",
+        "time": "2027-01-01T06:49:10.853550+00:00",
         "category": "दुनिया"
       }
     ],
     "sports": [
       {
-        "title": "बॉक्सिंग-गोल्फ में आपसी खींचतान: क्या खिलाड़ियों पर पड़ा असर? खेल मंत्रालय ने दोनों महासंघों को किया निलंबित",
+        "title": "बॉक्सिंग-गोल्फ में आपसी खींचतान: खेल मंत्रालय का बड़ा एक्शन, दोनों महासंघों को किया निलंबित; क्या है मामला?",
         "summary": "Boxing Federation of India, BFI Suspended, Indian Golf Union, IGU Suspended, Sports Ministry, Indian Olympic Association, IOA, National Sports Governance Act 2025, Ajay Singh, Pramod Kumar, Indian Sports Administration ख",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/sports-ministry-suspends-bfi-and-igu-over-governance-failures-asks-ioa-to-form-ad-hoc-panels-2027-01-01",
-        "time": "2027-01-01T05:46:01.492284+00:00",
+        "time": "2027-01-01T06:49:11.375388+00:00",
         "category": "खेल"
       },
       {
@@ -262,7 +262,7 @@
         "summary": "National Anti-Doping Amendment Act 2026, Droupadi Murmu, Mansukh Mandaviya, Doping in India, WADA, NADA, Performance Enhancing Drugs, PED Trafficking, Anti Doping Law, Indian Sports भारत में डोपिंग के खिलाफ नया कानून लाग",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/national-anti-doping-amendment-act-2026-10-year-jail-for-supplying-banned-drugs-president-murmu-gives-assent-2027-01-01",
-        "time": "2027-01-01T05:46:01.492352+00:00",
+        "time": "2027-01-01T06:49:11.375423+00:00",
         "category": "खेल"
       },
       {
@@ -270,7 +270,7 @@
         "summary": "Jehue Gordon, India Olympic hosting bid, Neeraj Chopra भारत ओलंपिक मेजबानी के दावेदारों में शामिल है। भारत की दावेदारी का पूर्व विश्व चैंपियन जेहूए गोर्डन ने समर्थन किया है। गोर्डन विश्व गिरमिटिया खेल के लिए कोलकाता आए ह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/jehue-gordon-backs-india-s-olympic-hosting-bid-says-the-country-could-produce-many-more-neeraj-chopra-2026-12-31",
-        "time": "2027-01-01T05:46:01.492403+00:00",
+        "time": "2027-01-01T06:49:11.375440+00:00",
         "category": "खेल"
       },
       {
@@ -278,7 +278,7 @@
         "summary": "Shooting fraternity, Sneha Yadav, road mishap भारत की निशानेबाज स्नेहा यादव की मौत किन्नौर सड़क हादसे में हो गई। स्नेहा ने हाल ही में राष्ट्रीय निशानेबाजी चैंपियनशिप में हिस्सा लिया था। उनके निधन पर निशानेबाजी जगत ने शोक",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/shooting-fraternity-in-shock-after-sneha-yadav-a-recent-nationals-competitor-dies-in-road-mishap-2026-12-31",
-        "time": "2027-01-01T05:46:01.492450+00:00",
+        "time": "2027-01-01T06:49:11.375456+00:00",
         "category": "खेल"
       },
       {
@@ -286,7 +286,7 @@
         "summary": "Bodhana Sivanandan, World Blitz Championship 2026, Zhu Jiner, Magnus Carlsen, FIDE, Chess Controversy, World Blitz Final, Threefold Repetition, Chess Arbiters, Indian Origin Chess Prodigy 11 साल की बोधना शिवानंदन विश्व ब",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/was-indian-origin-bodhana-denied-a-fair-chance-at-world-blitz-title-after-arbiters-mistake-2026-12-31",
-        "time": "2027-01-01T05:46:01.492495+00:00",
+        "time": "2027-01-01T06:49:11.375473+00:00",
         "category": "खेल"
       },
       {
@@ -294,7 +294,7 @@
         "summary": "Magnus Carlsen, World Blitz Championship 2026, Magnus Carlsen 10th World Blitz Title, Arjun Erigaisi, R Praggnanandhaa, Koneru Humpy, R Vaishali, Bodhana Sivanandan, Zhu Jiner, World Chess Championship, Chess News मैग्नस",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/magnus-carlsen-wins-record-10th-world-blitz-title-as-indian-grandmasters-miss-knockouts-2026-12-31",
-        "time": "2027-01-01T05:46:01.492540+00:00",
+        "time": "2027-01-01T06:49:11.375490+00:00",
         "category": "खेल"
       },
       {
@@ -302,7 +302,7 @@
         "summary": "National Rifle Association of India, NRAI, NRAI SOP भारतीय राष्ट्रीय राइफल संघ (एनआरएआई) ने नाबालिगों से जुड़ी शिकायत के लिए नियमों को सख्त किया है। इसके लिए नया एसओपी लागू किया जाएगा। एक जनवरी 2027 से ये एसओपी लागू होगा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/national-rifle-association-of-india-has-introduced-a-safeguarding-protocol-issued-sop-know-all-details-2026-12-30",
-        "time": "2027-01-01T05:46:01.492581+00:00",
+        "time": "2027-01-01T06:49:11.375504+00:00",
         "category": "खेल"
       },
       {
@@ -310,7 +310,7 @@
         "summary": "Santos goalkeeper, Diógenes Vinícius da Silva, boating accident ब्राजील के फुटबॉल क्लब सांतोस के 25 वर्षीय गोलकीपर डिओजेनेस विनीसियस की नाव हादसे में मौत हो गई। रियो डी जेनेरियो के पर्यटन स्थल बुजियोस में हुए इस हादसे मे",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/santos-goalkeeper-di-genes-vin-cius-da-silva-has-died-following-a-tragic-boating-accident-2026-12-30",
-        "time": "2027-01-01T05:46:01.492617+00:00",
+        "time": "2027-01-01T06:49:11.375517+00:00",
         "category": "खेल"
       },
       {
@@ -318,7 +318,7 @@
         "summary": "Year 2027, Los Angeles Olympics 2028, Olympic Quota साल 2026 खत्म होने जा रहा है। 2027 भारतीय खेलों के लिहाज से अहम है। भले ही लॉस ओलंपिक का आयोजन 2028 में होना है, लेकिन इसका कोटा हासिल करने के लिहाज से भारतीय खिलाड़ियो",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/year-2027-a-major-test-in-preparation-for-the-los-angeles-olympics-with-the-challenge-of-securing-quota-spots-2026-12-30",
-        "time": "2027-01-01T05:46:01.492663+00:00",
+        "time": "2027-01-01T06:49:11.375533+00:00",
         "category": "खेल"
       },
       {
@@ -326,17 +326,33 @@
         "summary": "Magnus Carlsen, Pranav Venkatesh, World Rapid Championship 2026, FIDE, Susan Polgar, Jacob Aagaard, R Praggnanandhaa, Nodirbek Abdusattorov, Chess प्रणव वेंकटेश के विश्व रैपिड चैंपियन बनने के बाद मैग्नस कार्लसन और जैकब आ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/magnus-carlsen-questions-world-rapid-format-after-pranav-venkatesh-s-title-win-susan-polgar-defends-indian-2026-12-30",
-        "time": "2027-01-01T05:46:01.492736+00:00",
+        "time": "2027-01-01T06:49:11.375553+00:00",
         "category": "खेल"
       }
     ],
     "entertainment": [
       {
+        "title": "शिव मेरा घर है: अक्षय कुमार ने फैंस को दिया नए साल का तोहफा, रिलीज किया भक्ति गीत; भगवान पर क्या बोले अभिनेता?",
+        "summary": "अक्षय कुमार ने नए साल के मौके पर अपने फैंस को तोहफा दिया है। उन्होंने 1 जनवरी को भक्ति गीत 'शिव मेरा घर है' को रिलीज किया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/bollywood/akshay-kumar-release-new-song-shiv-mera-ghar-hai-explain-connection-with-lord-shiva-2027-01-01",
+        "time": "2027-01-01T06:49:11.783362+00:00",
+        "category": "मनोरंजन"
+      },
+      {
+        "title": "अनुपम खेर: 'आपने उनकी उम्र बढ़ा दी', पीएम नरेंद्र मोदी से मिलीं अभिनेता की मां, तस्वीरें शेयर कर जताया आभार",
+        "summary": "अनुपम खेर की मां दुलारी खेर ने पीएम मोदी से मुलाकात की। इस मुलाकात की कुछ तस्वीरें अभिनेता ने सोशल मीडिया पर शेयर की। साथ ही उन्होंने पीएम मोदी का आभार भी जताया।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/entertainment/anupam-kher-mother-dulari-meets-pm-modi-actor-share-emotional-note-of-gratitude-2027-01-01",
+        "time": "2027-01-01T06:49:11.783397+00:00",
+        "category": "मनोरंजन"
+      },
+      {
         "title": "अहान पांडे: बचपन की शरारतों से लेकर जिंदगी के खूबसूरत पलों तक, रोनित कनुगा को याद कर भावुक हुए अभिनेता",
         "summary": "अहान पांडे ने कजिन रोनित कनुगा के लिए इमोशनल नोट लिखा। इसमें अभिनेता ने अपनी और रोनित की कई पुरानी तस्वीरें शेयर की। बता दें कि 28 दिसंबर को रोनित के अंतिम संस्कार में इंडस्ट्री के कई सितारे शामिल हुए थे।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/ahaan-panday-remembered-cousin-ronit-kanuga-through-photographs-and-memories-2027-01-01",
-        "time": "2027-01-01T05:46:01.831209+00:00",
+        "time": "2027-01-01T06:49:11.783417+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,7 +360,7 @@
         "summary": "नए साल की शुरुआत हो चुकी है। हर कोई अपने अंदाज में नए साल का जश्न मना रहा है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/happy-new-year-2017-diljit-dosanjh-to-kapil-sharma-and-nushrratt-bharucha-wishes-to-their-fans-2027-01-01",
-        "time": "2027-01-01T05:46:01.831272+00:00",
+        "time": "2027-01-01T06:49:11.783429+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -352,7 +368,7 @@
         "summary": "साल के आखिरी दिन 'किंग' का जलवा बरकरार रहा। साउथ की फिल्म 'इरंडू वानम' ने अपने कलेक्शन से चौंकाया है। Read latest hindi news (ताजा हिन्दी समाचार) on king, king collection, king box office collection - #1 हिन्दी न्यूज़ we",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/king-box-office-collection-day-8-total-earning-of-irandu-vaanam-and-avengers-doomsday-2027-01-01",
-        "time": "2027-01-01T05:46:01.831318+00:00",
+        "time": "2027-01-01T06:49:11.783442+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +376,7 @@
         "summary": "जहां नया साल आने पर सभी खुश हैं, वहीं नुसरत भरूचा थोड़ा निराश हैं। वह पिछले 93 दिनों से अपने घर पर अपने बिस्तर पर हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/nushrratt-bharuccha-sad-on-new-year-share-sad-post-know-about-her-health-update-2027-01-01",
-        "time": "2027-01-01T05:46:01.831364+00:00",
+        "time": "2027-01-01T06:49:11.783455+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,7 +384,7 @@
         "summary": "प्रभास और तृप्ति डिमरी की अदाकारी वाली फिल्म 'स्पिरिट' की पहली झलक सामने आई है। पहली झलक में शानदार सीन हैं, गाना है और म्यूजिक है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/south-cinema/prabhas-and-triptii-dimri-starrer-spirit-teaser-release-sandeep-reddy-vanga-gives-gift-to-fans-on-new-year-2027-01-01",
-        "time": "2027-01-01T05:46:01.831411+00:00",
+        "time": "2027-01-01T06:49:11.783467+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -376,7 +392,7 @@
         "summary": "सलमान खान की आने वाली फिल्म 'मॉन्स्टर' को लेकर फैंस में काफी एक्साइटमेंट है। अब मेकर्स ने फिल्म से जुड़ा एक नया बीटीएस वीडियो शेयर किया है। जानिए इन नए वीडियो में क्या है खास।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bollywood/salman-khan-monster-bts-video-makers-reveal-fiery-action-sequences-fans-gets-excited-2026-12-31",
-        "time": "2027-01-01T05:46:01.831473+00:00",
+        "time": "2027-01-01T06:49:11.783485+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -384,7 +400,7 @@
         "summary": "फिल्ममेकर करण जौहर ने साल के अंत में एक भावुक पोस्ट शेयर की। हालांकि, उनकी इस पोस्ट की सबसे खास बात उनका एक बड़ा एलान रहा। जानिए करण की पोस्ट में क्या रहा खास।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/karan-johar-announces-return-to-direction-in-2027-says-he-feels-like-a-debutant-again-2026-12-31",
-        "time": "2027-01-01T05:46:01.831527+00:00",
+        "time": "2027-01-01T06:49:11.783499+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -392,33 +408,25 @@
         "summary": "कंटेंट क्रिएटर कुशा कपिला इन दिनों काफी चर्चा में हैं। उनके द्वारा दिए गए बयानों के बाद उन्हें काफी ट्रोलिंग का सामना करना पड़ा था। अब कुशा ने एक वीडियो जारी कर माफी मांगी है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/kusha-kapila-apologies-after-her-and-swati-sachdeva-kanjak-statement-viral-video-controversy-2026-12-31",
-        "time": "2027-01-01T05:46:01.831578+00:00",
-        "category": "मनोरंजन"
-      },
-      {
-        "title": "बॉक्स ऑफिस: 'किंग' की गिरी कमाई, 'डूम्सडे' भी पड़ी सुस्त; साउथ की इस फिल्म ने दोनों को पछाड़ा; जानें कलेक्शन",
-        "summary": "शाहरुख खान की फिल्म 'किंग' ने 200 करोड़ का आंकड़ा पार कर लिया है। वहीं हॉलीवुड फिल्म 'एवेंजर्स डूम्सडे' भी सिनेमाघरों में बनी हुई है। जानिए इन फिल्मों ने साल के आखिरी दिन गुरुवार को कितनी कमाई की। Read latest hindi news ",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/box-office-collection-king-and-avengers-doomsday-slow-down-irandu-vaanam-beats-both-on-thursday-2026-12-31",
-        "time": "2027-01-01T05:46:01.831632+00:00",
-        "category": "मनोरंजन"
-      },
-      {
-        "title": "सारा अली खान: परिवार संग मस्ती, दोस्तों के साथ पार्टी और फिल्में; एक्ट्रेस ने शेयर किया 2026 का खूबसूरत एल्बम",
-        "summary": "बॉलीवुड एक्ट्रेस सारा अली खान ने सोशल मीडिया पर सालभर की कुछ खूबसूरत तस्वीरें पोस्ट की हैं। तस्वीरों में सारा की मस्ती, काम और कुछ खास पल देखने को मिल रहे हैं। फोटोज के साथ जानिए सारा की पोस्ट में क्या है खास।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/entertainment/bollywood/sara-ali-khan-shares-2026-year-end-photo-dump-offers-glimpses-of-family-moments-2026-12-31",
-        "time": "2027-01-01T05:46:01.831688+00:00",
+        "time": "2027-01-01T06:49:11.783513+00:00",
         "category": "मनोरंजन"
       }
     ],
     "business": [
       {
+        "title": "जीएसटी के तीन विधेयकों पर राष्ट्रपति की मुहर: टैक्स अधिकारियों की गिरफ्तारी की शक्ति खत्म, कारोबारियों को राहत",
+        "summary": "GST Amendment 2026 को राष्ट्रपति द्रौपदी मुर्मू की मंजूरी मिल गई है। नए नियमों में गिरफ्तारी की शक्ति खत्म करने, अभियोजन सीमा 5 करोड़ रुपये करने और जीएसटी नोटिस की न्यूनतम सीमा 10 हजार रुपये तय करने का प्रावधान है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/business/business-diary/president-murmu-approves-three-gst-bills-arrest-powers-of-tax-officers-scrapped-relief-for-businesses-2027-01-01",
+        "time": "2027-01-01T06:49:12.189937+00:00",
+        "category": "बिजनेस"
+      },
+      {
         "title": "द बोनस मार्केट अपडेट: नए साल के पहले दिन सेंसेक्स गिरकर संभला, निफ्टी 25,300 के करीब; जानें पूरा हाल",
         "summary": "नए साल 2027 के पहले दिन 1 जनवरी को शुरुआती कारोबार में सेंसेक्स 288.37 अंक टूटकर 81,960.82 पर और निफ्टी 25,199.45 पर आ गया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/bazaar/sensex-opening-bell-share-market-opening-new-year-2027-new-year-opening-2027-01-01",
-        "time": "2027-01-01T05:46:02.200661+00:00",
+        "time": "2027-01-01T06:49:12.189972+00:00",
         "category": "बिजनेस"
       },
       {
@@ -426,7 +434,7 @@
         "summary": "नए साल के पहले दिन ATF की कीमतों में 19.68 रुपये प्रति लीटर की कटौती हुई है। घरेलू और कमर्शियल LPG, पेट्रोल-डीजल के दाम में कोई बदलाव नहीं किया गया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/atf-price-cut-by-rs-19-68-per-litre-from-january-1-lpg-and-petrol-diesel-rates-unchanged-2027-01-01",
-        "time": "2027-01-01T05:46:02.200706+00:00",
+        "time": "2027-01-01T06:49:12.189991+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,7 +442,7 @@
         "summary": "अमेरिकी व्यापार प्रतिनिधि जेमीसन ग्रीयर ने भारत के साथ अंतरिम व्यापार समझौते की वार्ता पूरी होने को 2026 की बड़ी उपलब्धि बताया। समझौते का लक्ष्य 2030 तक द्विपक्षीय व्यापार को 500 अरब डॉलर तक पहुंचाना है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/india-us-trade-deal-among-major-achievements-of-2026-says-ustr-jamieson-greer-2027-01-01",
-        "time": "2027-01-01T05:46:02.200772+00:00",
+        "time": "2027-01-01T06:49:12.190006+00:00",
         "category": "बिजनेस"
       },
       {
@@ -442,7 +450,7 @@
         "summary": "Agriculture reeling under impact of drought Crisis persist 2027 El Nino fuels concerns while Rabi lags behind",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/agriculture-reeling-under-impact-of-drought-crisis-persist-2027-el-nino-fuels-concerns-while-rabi-lags-behind-2027-01-01",
-        "time": "2027-01-01T05:46:02.200805+00:00",
+        "time": "2027-01-01T06:49:12.190021+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +458,7 @@
         "summary": "ब्रिटेन और न्यूजीलैंड के साथ हुए व्यापार समझौते के तहत भारत आज से आयात शुल्क में रियायतों का दूसरा चरण लागू कर रहा है। इसके चलते ब्रिटेन और न्यूजीलैंड से आने वाले कई सामानों की कीमतें घट जाएंगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/india-uk-new-zealand-trade-agreement-many-goods-become-cheaper-implements-the-second-phase-of-tariff-cuts-2027-01-01",
-        "time": "2027-01-01T05:46:02.200825+00:00",
+        "time": "2027-01-01T06:49:12.190034+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +466,7 @@
         "summary": "Forced to rely on gold loans to run household 45% of funds being consumed by daily expenses bad loans doubled",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/forced-to-rely-on-gold-loans-to-run-household-45-of-funds-being-consumed-by-daily-expenses-bad-loans-doubled-2027-01-01",
-        "time": "2027-01-01T05:46:02.200850+00:00",
+        "time": "2027-01-01T06:49:12.190050+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +474,7 @@
         "summary": "Record deluge of IPOs expected in 2027 228 companies aiming to raise 4 lakh crore all eyes on Tata Sons",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/record-deluge-of-ipos-expected-in-2027-228-companies-aiming-to-raise-4-lakh-crore-all-eyes-on-tata-sons-2027-01-01",
-        "time": "2027-01-01T05:46:02.200876+00:00",
+        "time": "2027-01-01T06:49:12.190067+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,7 +482,7 @@
         "summary": "Uidai extends free aadhaar email update mobile app till december 2027 आधार धारकों के लिए राहत की खबर है। यूआईडीएआई ने मोबाइल एप से ईमेल पता अपडेट कराने की मुफ्त सुविधा 31 दिसंबर 2027 तक बढ़ा दी है। पहले इसके लिए 75 रुपये",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/uidai-extends-free-aadhaar-email-update-mobile-app-till-december-2027-2026-12-31",
-        "time": "2027-01-01T05:46:02.200898+00:00",
+        "time": "2027-01-01T06:49:12.190080+00:00",
         "category": "बिजनेस"
       },
       {
@@ -482,21 +490,91 @@
         "summary": "Cotton Imports: Customs Duty Exemption Extended by Six Months Till June 30, 2027; Textile and Apparel Industry - कपास आयात: सीमा शुल्क छूट छह महीने बढ़ी, 30 जून 2027 तक मिलेगी राहत, कपड़ा और परिधान उद्योग को ऐसे मिलेगी म",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/cotton-imports-customs-duty-exemption-extended-by-six-months-till-june-30-2027-textile-and-apparel-industry-2026-12-31",
-        "time": "2027-01-01T05:46:02.200923+00:00",
-        "category": "बिजनेस"
-      },
-      {
-        "title": "कृषि विभाग: जंगली जानवरों से फसल नुकसान पर राज्यों को चरणबद्ध तरीके से मिलेगा बीमा कवर, बोले सचिव",
-        "summary": "जंगली जानवरों के हमले से होने वाले फसल नुकसान पर अब प्रधानमंत्री फसल बीमा योजना के तहत मुआवजा मिलेगा। पहले चरण में यह सुविधा उत्तराखंड को दी गई है और बाकी राज्यों को उनकी मांग व तैयारियों के आधार पर जोड़ा जाएगा।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/business/bonus/crop-damage-by-wild-animals-now-covered-under-pmfby-2026-12-31",
-        "time": "2027-01-01T05:46:02.200948+00:00",
+        "time": "2027-01-01T06:49:12.190096+00:00",
         "category": "बिजनेस"
       }
     ],
-    "tech": []
-  },
-  "errors": [
-    "tech: HTTP Error 429: Too Many Requests"
-  ]
+    "tech": [
+      {
+        "title": "Xiaomi ने सोशल मीडिया इंफ्लुएंसर को भेजा जेल! लगा 13.7 लाख रुपये का जुर्माना भी, जानें वजह",
+        "summary": "Xiaomi ने सोशल मीडिया इंफ्लुएंसर को भेजा जेल! लगा 13.7 लाख रुपये का जुर्माना भी, जानें वजह Gadgets 360 Hindi",
+        "source": "Gadgets 360 Hindi",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYkZKWEJKZGY3TjRNcG43amM3QXNvV0Y4cjZ5bVZJd3NtQVJ5dEZsNmprcGRHTEpZSHo4ZmJZcHlXUFNaaGx3YTBoZWtoWjFKOUUxZTJFbHN2Zm1WRWtHMEwtWkhaSWVRM1k1Ykc5Q3hYbld3SDBVaDFWeHhVWVFqNTM2eUlvTjkwdm5BVEpaQTB0QWszandZRlJiRHFrUjhzOFBpNmdQczZtRDRZcXdhREg3YURYUWprdVZtTHEySErSAcgBQVVfeXFMTTE1bEhCRUJjLUw3T1k5VkJPNVNNUFk2THc0ZlBoeW5vNUtPLTBVNFh0Q3lDbW1Pb2gtanJOWlBvR1REQkY0bjRET09qUjBvQUViVkk3WThUWjFodEpxLWtUdU5qRk94S1pfOUhIUWFlS25rYkQzWGJlN2U5SWkxYnkwWS1HZ0tjWXNyNHhVWmZZUGVIcXpqQzhmejNZcVZack1fY29vbV84aEt0U1FlR1RXVXZvYXBuTWFFMFUwLWNQWnJNazV4Ylk?oc=5",
+        "time": "2027-01-01T05:54:41+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "Nubia Watch GT Pro Launch: 30 दिन की बैटरी,AMOLED डिस्प्ले, IP68 रेटिंग",
+        "summary": "Nubia Watch GT Pro Launch: 30 दिन की बैटरी,AMOLED डिस्प्ले, IP68 रेटिंग Prabhat Khabar",
+        "source": "Prabhat Khabar",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUhwRFZ5cEpwaEtBQ0JPQkVsbkxpdVAxTlZWcUtrTUFPaUdpWlJPSG5icThuYzgwNVdQUDJlcDUyS3ZCNkVDV0k0aDRPMU5uNk84OTlMa3Y2UjFaWVVqTVJhSVQ3dHBtd29UUTY3N25OLUtjQ0w1X283SFVJc3BnMWgyT0E4YzFfTFhMZGVjcmVPN3FmQmxRamRRSnhlY3dPOV96VEJfd2dMY2NlR2c?oc=5",
+        "time": "2027-01-01T03:46:07+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "सिलिकॉन-कार्बन बैटरी, प्राइवेसी स्क्रीन और तीन स्मार्टफोन फीचर्स जो 2027 तक आम हो जाने चाहिए।",
+        "summary": "सिलिकॉन-कार्बन बैटरी, प्राइवेसी स्क्रीन और तीन स्मार्टफोन फीचर्स जो 2027 तक आम हो जाने चाहिए। Vietnam.vn बार-बार फोन निकालने की नहीं पड़ेगी जरूरत! 2027 में आ रहे हैं ये 5 नए AI गैजेट्स AajTak Upcoming Gadgets : 2027 में ",
+        "source": "Vietnam.vn",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGg3X1hUWWQ4TFQ1SzNfLXpZdEFvRlVBa1VIMXh0NC1TOXNWV1ItbGdiczNEVzhaTlRYUklVUEc4aEpqOEp0UWJCZksxREkzOGI0N014eTdGVkVrNDYyaEIyQWZ2Q1Rnbl9pMEJqN2FRYVVsckpfSG9KZHM1ODFWOGNMRzJnaWxvazBlQV9sanh1eVJhTHdYZUlNRmZvTVAzalVkb3QzcnZLMzNPYkVkMzFwc25WVVlG?oc=5",
+        "time": "2027-01-01T03:50:34+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "अब सफर में नहीं खोएगा सामान, ये छोटे स्मार्ट ट्रैकर्स दूर करेंगे आपकी टेंशन",
+        "summary": "अब सफर में नहीं खोएगा सामान, ये छोटे स्मार्ट ट्रैकर्स दूर करेंगे आपकी टेंशन ABP News",
+        "source": "ABP News",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWdRTjN4T2dndHlnNl9wM1FsaEpXMnB5NVQzRXhWMFY3MEs4RTFWWHJRbkhZbWVQMDByQ3ozOFlIM254NVlYSDFWd1hOTFNvMFlRWklLaEpwWS1IQVJnSXhmcU9BU2EtR2I3d3NaX2Q3UGtLYnRLbmt3b05mZ3BfbmxQamhXb0tKVHRza1hFUjV3aVg4ZWNXX1phMzlYNHR6aktXNXdybWgxanBvS2s0dzFn0gG3AUFVX3lxTE5HRUNQOUxhYzM0ZTJ5cXVsRUd2b2FhWlRaaHN3MWxjV29GUDExUnI3MktiOFlyT1BnazlnaExiLVR2aU1RUm5uV21JbFlSSGhpLVNxazNEX1NOeDUtd0xmMmc2RTZrb3ZhNGJMenlfU2dpa3NlS2NtcDdvb1pXQ20tZzlyeEFkTFY4SEtLdjBhSHJhZWcxdlpqRDNuTnp1YzVqdTI3WWlYWmFaYXRveTVPSVN3a1JQWQ?oc=5",
+        "time": "2027-01-01T03:51:03+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "ULTRAPROLINK Lavalier Dual Wireless Mics Review: वीडियो और पॉडकास्ट में आएगी क्लियर आवाज, 30 मीटर रेंज और 2,799 कीमत",
+        "summary": "ULTRAPROLINK Lavalier Dual Wireless Mics Review: वीडियो और पॉडकास्ट में आएगी क्लियर आवाज, 30 मीटर रेंज और 2,799 कीमत AajTak",
+        "source": "AajTak",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR21qRTJfZlNVcFpqRVUtd1l1MjRYTmNQcGRyQUJNZXIwRkxKQllISHZCcXk5cjRVUmZCdjdFemVrLW5fcnFvYm9RanV4MVpnMjlLQ0NmamNKWXFZQTU4d2Nod0lQeWxxS1cwX05yNmZweXZpRnZRM1IwbFktOUxidTVkeEVTX3Q5ZndxUjRiQ3JWdjNLUW9QTEVaZkFlOGdWbW5IVDk5YTd1SlJ6cTQ2bUoxSFVNd0liZGtwVXZUVWxTWGV6UHfSAcsBQVVfeXFMT3FERnhaTWxhS2g1SHdOdVZLS2tqVm1BbmpZOXBpVjYxZjJpQmwyNmpsZktIcWpjNmppVU5WRVlPaF9kYS1QQks5WElZSlFfVV9ZS3ZYV0o2WDI4ZnNTR1M1eURIZlJDMkdhSEdLTGNJSHYtTmZIbVRJUFBzcGdPaXAyRlNQYWdlWXU5aHJCU2gtRWQ0Q1VPTFZ4ZDdjSUZQQTNmZFNHTEdyUlZpZzh4UHloLTctN2MzNmJSTFFyQ1E3aDhrT21FNnVXMDQ?oc=5",
+        "time": "2026-12-31T16:14:23+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "Oppo A7c 7,000mAh बैटरी और 120Hz डिस्प्ले के साथ हुआ मिस्र में लॉन्च, जानें कीमत और खूबियां",
+        "summary": "Oppo A7c 7,000mAh बैटरी और 120Hz डिस्प्ले के साथ हुआ मिस्र में लॉन्च, जानें कीमत और खूबियां 91Mobiles 7000mAh बैटरी वाला फोन लॉन्च, OPPO A7c में हैं कई खास फीचर्स, जानिए कीमत AajTak 12,000mAh बैटरी और 50MP कैमरा, OPPO ने",
+        "source": "91Mobiles",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVlUUmkxalJWWnkwNC1xaHYtRHd2QkNXZmt4S0tZLWNHODRjbm1HR0VDM2ZEdUhRQWo0Nmp4ZWRvMkdMV29DRFVLVkQtY2pfMW9OcVN1MzJQS2hTbUxGZy1uaGJsSEdtUU5XaFFkZm5kbkRINTZ6UmlWTExXcXMtOW96cURmRFdLNkpmX3BZdE9vbmY1ZEJkbkJVZ1FYQUXSAaQBQVVfeXFMT01pZVNKMTdyNlpTQk5IekhYTXFYYjRmMndzdFFUOUw5NXY3djZ4UVR3eHpoclNiQ18yUTZULUo5ZUtiY3lRal9PNEVoSi1BR3BobE5Qc2o2MnRyUTd2S2YtNi1lNzExNk9mVm9WTU9YWWJ0azRZcWxKRU5fTWh5TVNFRDh3dkFnMjV1UDM0OWo5M3ZfbmNSd3FYRVFKTXp5WVF0SUk?oc=5",
+        "time": "2027-01-01T04:00:06+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "Upcoming Smartphones: जनवरी 2027 में लॉन्च होंगे ये बेहतरीन 5G स्मार्टफोन्स, नए साल की होगी शानदार शुरुआत",
+        "summary": "Upcoming Smartphones: जनवरी 2027 में लॉन्च होंगे ये बेहतरीन 5G स्मार्टफोन्स, नए साल की होगी शानदार शुरुआत Jagran दो डिस्प्ले, 7000mAh बैटरी, 200MP कैमरा, जनवरी 2027 में लॉन्च होने वाले कमाल के फोन AajTak स्मार्टफोन लॉन्च",
+        "source": "Jagran",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQkZ6dEhZdnNyT1ZZMTMyMlVXM3h1MC1FUUFEOTU3NlNuRzAyMld0cHRiZ1J5RzhBOUVpdlQ2T01JZjVvMWN4VE5Bb0R5SGpwQWhZZmY3aWFjMGt5QVdRWndOdHJJVm1VNDBHeTdWOTY1ZFNzdlR5Vm82OXJsWTNxZVM3Y2JYQnZucTdPMllZNC1hV3k5c1BxZndOMTlQQVh1Yzh3cnZSS2ZGUnMyQUFWWkIydlJjYk1QMXJNZmJHWlUxNHhJMWNITWcxd0xtYk1XZlJ0Rll2UWZXZWlCT05aTWVGdXg0ZXNkdnNES3M3N3MtR0poSG5n?oc=5",
+        "time": "2026-12-31T05:30:00+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "Motorola Razr 27 के जल्द लॉन्च की तैयारी, 5,000mAh हो सकती है बैटरी",
+        "summary": "Motorola Razr 27 के जल्द लॉन्च की तैयारी, 5,000mAh हो सकती है बैटरी Gadgets 360 Hindi Motorola का नया फोल्डेबल 5G फोन: 165Hz डिस्प्ले, स्नैपड्रैगन प्रोसेसर; 7 जनवरी को उठेगा पर्दा Jagran Gadgets News 31 December 2026: iP",
+        "source": "Gadgets 360 Hindi",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDZmUHhWaFFxS1NybVdXY3k2dHdDNVNtOWZ5UklhcWlMbURJOHM1eTRadHJ0SGZBZFpxOGItWERTTGdWQkNqdTYxRm5TMHJTZWlXWDVobUhCdlktZmNFWk9OWnk3Y3NBaDJSWGR1d092SzREczFnYkhlTFNRb0tVcGZiSUZ3LTFTNy0zLTIwZWZWZk1LX1Y5Z3E0azI2aUg5eVkxU0VOc254NVBqR0HSAbYBQVVfeXFMTkxNRUw0UFNRMHNoSDlfMldOZENtQjVJaThKNF9Wdy15UXo2bDAtd200QjdXanJ3aGRMb0ZpUmdtTzd6UDEtTWg3dEdvRXRtZkpmRlpkVk1JNkJUVjZuWGxaM3lOemE5V096RjJ2MVBxUWd6QXlKSXVsWkZ0QS1Gc0xVcDdqRTl5clpTbmd5VHBBTzRPZ2wwRWVsM1EtLVA3aXpEeDRhV0ROTHFkV3hIVW1YUWZkVFE?oc=5",
+        "time": "2026-12-31T18:11:25+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "7,000mAh बैटरी और 120Hz डिस्प्ले वाला HMD G55 Pro लॉन्च, Nokia G सीरीज की याद दिलाएगा नया फोन, जानें कीमत",
+        "summary": "7,000mAh बैटरी और 120Hz डिस्प्ले वाला HMD G55 Pro लॉन्च, Nokia G सीरीज की याद दिलाएगा नया फोन, जानें कीमत Navbharat Live HMD G55 Pro 7,000mAh बैटरी के साथ हुआ मिस्र में लॉन्च, जानें कीमत और स्पेक्स 91Mobiles Nokia फोन बन",
+        "source": "Navbharat Live",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTFFGQ0FDd3dZOVcyOEd5ckdKY1VRN2s3dm1QUjVwX3pTbzl0RGxhV2lTaUk0ZkFHVXFWMUg4Q2NJTXlobFBhdnVLVHVDOEVLTlN0ZXlMSENWX19NOTJKVjdmRkRoaHdYTGtjRGpZdE8tTlk2cXJoVVM0NjI0ZTRta2NGemRCdzBJOWJfTlFuWUdibXJ2X0ZtRnlsLVlXT2F5X3Q4M3VBRnVGdnU1WHdNTnoyNlZpZmFTZWpJ0gHIAUFVX3lxTFBxazdoZWNoNGdQYWprcTEzQTU1TWU4WlpnTjQyNEVjeWRKMF84ME5pVlVwOXhvZlRRTTktRWwxS1pJZ1RtUDRjemF4TEp1M3BMMFF2YmhFajQ5amdHVTVGc2xZcWNTMXBUN2hYSjlUOHhINDRPZl9naWQwX0lxNDk1Vnk5aE9FdURLeVNkWVJUSmQ1bjBGbkQwbGE5TS1fdDdnM3JpakVQbzdDY2czdjNUN0dnd0hWU3l4U3ZralU4Rlg3cGozMjVj?oc=5",
+        "time": "2026-12-31T07:17:28+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "नए साल में खरीदने जा रहे हैं स्मार्टफोन?: इन फीचर्स के बिना न लें नया डिवाइज, नहीं तो हो सकता है पछतावा",
+        "summary": "नए साल में खरीदने जा रहे हैं स्मार्टफोन?: इन फीचर्स के बिना न लें नया डिवाइज, नहीं तो हो सकता है पछतावा Amar Ujala Realme 16 5G vs Poco X8 Pro vs Motorola Edge 70 Fusion: मिड-रेंज सेगमेंट का खिलाड़ी कौन? Gadgets 360 Hind",
+        "source": "Amar Ujala",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNDNhazE4SjdYX2NvVDRSUHhLeXZQbDdwZlBsaGpjZ0ZuT3pncFdrT3dObHpMVXlIX19tUzdJdGpSTkJGMU10dGN3VENCeEEwY0NsOUlmVmZ0RGIwMnZwWTg0NC1pQXlYYWdkdDRJbkY2VzQyekJCcl9HUk42bXI4M2E2RWFGRm5Fd2RJZUNOdFRXbk5lS3lBU0tJckNRcUNIYjR6cmM5XzcteF9vdm9SVEx3OA?oc=5",
+        "time": "2026-12-31T09:26:58+00:00",
+        "category": "टेक्नोलॉजी"
+      }
+    ]
+  }
 }
