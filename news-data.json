@@ -1,96 +1,104 @@
 {
-  "updated": "2027-01-02T21:55:59.559533+05:30",
+  "updated": "2027-01-02T22:30:27.911501+05:30",
   "note": "लाइव डेटा — ऑटो-अपडेट",
   "categories": {
     "home": [
       {
-        "title": "पश्चिम एशिया संकट: एयरलाइंस ने रद्द कीं 202 उड़ानें, हजारों यात्री प्रभावित, चार्टर फ्लाइट चलाने की तैयारी",
-        "summary": "पश्चिम एशिया में जारी संघर्ष के कारण भारतीय एयरलाइंस ने 202 उड़ानें रद्द कर दी हैं और 10 के मार्ग बदले हैं, जिससे हजारों यात्री फंस गए हैं। स्थिति से निपटने के लिए अब चार्टर फ्लाइट चलाने की तैयारी की जा रही है।",
+        "title": "खबरों के खिलाड़ी: क्या साथ आएंगे सपा और कांग्रेस या नहीं बनेगी बात? विश्लेषकों ने बताई अंदर की चर्चा",
+        "summary": "वरिष्ठ पत्रकारों की चर्चा में सपा और कांग्रेस के बीच गठबंधन को लेकर मंथन हुआ। राजनीतिक विश्लेषकों ने दोनों दलों के बीच सीटों के तालमेल और आगामी रणनीतियों पर अंदरखाने चल रही चर्चाओं के विभिन्न पहलुओं पर अपने विचार रखे।",
         "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/west-asia-crisis-cancels-202-flights-affects-31-711-passengers-charter-flights-planned-2027-01-02",
-        "time": "2027-01-02T16:25:37.881620+00:00",
+        "link": "https://www.amarujala.com/india-news/khabaron-ke-khiladi-sp-congress-alliance-up-assembly-election-2027-expert-analysis-news-updates-2027-01-02",
+        "time": "2027-01-02T16:59:56.944672+00:00",
         "category": "होम"
       },
       {
-        "title": "बांग्लादेश हिंसा: पाकिस्तान-आईएसआई की भूमिका का अवामी लीग ने लगाया आरोप, अंतरराष्ट्रीय हस्तक्षेप की मांग की",
-        "summary": "अवामी लीग ने बांग्लादेश की हिंसा में पाकिस्तान और आईएसआई की संलिप्तता का आरोप लगाया है। पार्टी ने इस गंभीर संकट से निपटने के लिए तत्काल अंतरराष्ट्रीय हस्तक्षेप की मांग की है।",
+        "title": "हवाई सफर के लिए देने होंगे ज्यादा पैसे?: पश्चिम एशिया संकट से बढ़ेगा एयरलाइंस का खर्च, महंगे हो सकते हैं टिकट",
+        "summary": "पश्चिम एशिया के मौजूदा संकट के कारण एयरलाइंस का परिचालन खर्च बढ़ने की आशंका है। इसके चलते आने वाले दिनों में यात्रियों के लिए हवाई सफर और भी महंगा हो सकता है।",
         "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/bangladesh-violence-awami-league-alleges-pakistan-isi-role-calls-for-international-intervention-2027-01-02",
-        "time": "2027-01-02T16:25:37.881651+00:00",
+        "link": "https://www.amarujala.com/world/air-travel-may-get-costlier-west-asia-crisis-could-increase-airlines-expenses-push-up-flight-ticket-prices-2027-01-02",
+        "time": "2027-01-02T16:59:56.944727+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "भाजपा नेता का खुला एलान:  सपा का कोई गुंडा बदतमीजी करे तो इतना मारना, जब तक वह माफी न मांग ले; देखें वीडियो",
+        "summary": "संभल में एक कार्यक्रम के दौरान सपा कार्यकर्ताओं द्वारा बदतमीजी किए जाने पर भाजपा के पूर्व विधायक अजीत कुमार सिंह ने विवादित बयान देते हुए समर्थकों से",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/uttar-pradesh/sambhal/sambhal-bjp-ex-mla-raju-yadav-viral-video-sp-mla-reaction-2027-01-02",
+        "time": "2027-01-02T16:59:56.944754+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "यूपी: प्रदेश में फिर से बदलेगा मौसम, छह से आठ जनवरी के बीच इन जिलों में बारिश का अलर्ट; पूर्वानुमान हुए जारी",
+        "summary": "उत्तर प्रदेश में मौसम एक बार फिर करवट लेने जा रहा है। मौसम विभाग ने 6 से 8 जनवरी के बीच राज्य के कई जिलों में बारिश का अलर्ट जारी किया है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/lucknow/up-weather-to-change-again-in-the-state-rain-alert-issued-for-these-districts-between-january-6-and-8-2027-01-02",
+        "time": "2027-01-02T16:59:56.944773+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "मेरठ: सीसीएसयू कैंपस में दो साल आठ महीने की बच्ची की हत्या का मामला, छात्रों में आक्रोश",
+        "summary": "मेरठ के सीसीएसयू कैंपस में ढाई साल की बच्ची की दुष्कर्म के बाद हत्या से छात्रों में भारी आक्रोश व्याप्त है। इस घटना ने सुरक्षा व्यवस्था पर गंभीर सवाल खड़े कर दिए हैं।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/video/uttar-pradesh/meerut/video-meerut-2-year-old-girl-found-dead-at-ccsu-campus-students-protest-2027-01-02",
+        "time": "2027-01-02T16:59:56.944787+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "भारत बनाम जिम्बाब्वे: रोहित के लिए ऐतिहासिक होगा मैच, कैसा रहेगा कोलकाता का मौसम और पिच किसके लिए फायदेमंद?",
+        "summary": "रोहित शर्मा के 300वें वनडे मैच के लिए ईडन गार्डन्स तैयार है। कोलकाता के मौसम और पिच रिपोर्ट के बीच यह ऐतिहासिक मुकाबला रोमांचक होने की उम्मीद है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/photo-gallery/cricket/cricket-news/india-vs-zimbabwe-1st-odi-rohit-sharma-set-for-300th-odi-match-at-eden-gardens-weather-and-pitch-report-2027-01-02",
+        "time": "2027-01-02T16:59:56.944800+00:00",
         "category": "होम"
       },
       {
         "title": "सीएम बोले: चार जनवरी को 50 लाख बहनों के खातों में आएगी सीएम कमल योजना की राशि, लाभार्थियों की पेंशन ट्रांसफर",
-        "summary": "मुख्यमंत्री योगी आदित्यनाथ ने घोषणा की है कि 4 जनवरी को 'सीएम कमल योजना' के तहत 50 लाख महिलाओं के खातों में राशि और पेंशन ट्रांसफर की जाएगी। सरकार का उद्देश्य इस योजना का लाभ अधिक से अधिक महिलाओं तक पहुँचाना है।",
+        "summary": "सीएम योगी ने घोषणा की है कि चार जनवरी को 'सीएम कमल योजना' के तहत 50 लाख महिलाओं के खातों में राशि और पेंशन ट्रांसफर की जाएगी। सरकार का उद्देश्य इस योजना का लाभ अधिक से अधिक महिलाओं तक पहुँचाना है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/lucknow/up-cm-yogi-says-funds-under-the-cm-kamal-yojana-will-be-credited-to-the-accounts-of-5-million-sisters-on-ja-2027-01-02",
-        "time": "2027-01-02T16:25:37.881666+00:00",
+        "time": "2027-01-02T16:59:56.944814+00:00",
         "category": "होम"
       },
       {
         "title": "यूपी: आजम का तंज- पत्नी को 10 हजार मिले तभी मानूंगा सबको मिले; आकाश का पलटवार- सीएम से कर दूंगा सिफारिश",
-        "summary": "सीएम कमल योजना के तहत महिलाओं को 10 हजार रुपये मिलने के दावों पर सपा नेता आजम खां ने तंज कसा। इस पर विधायक आकाश सक्सेना ने पलटवार करते हुए उनकी पत्नी को यह राशि दिलाने के लिए सीएम से सिफारिश करने की बात कही।",
+        "summary": "सीएम कमल योजना पर सपा नेता आजम खान और विधायक आकाश सक्सेना आमने-सामने आ गए हैं। आजम के तंज पर आकाश ने उनकी पत्नी को 10 हजार दिलाने की सिफारिश करने की बात कही है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/uttar-pradesh/moradabad/akash-will-urge-cm-to-ensure-that-azam-khan-wife-receives-10-000-rupees-under-kamal-yojana-2027-01-02",
-        "time": "2027-01-02T16:25:37.881681+00:00",
+        "time": "2027-01-02T16:59:56.944834+00:00",
+        "category": "होम"
+      },
+      {
+        "title": "बांग्लादेश हिंसा: पाकिस्तान-आईएसआई की भूमिका का अवामी लीग ने लगाया आरोप, अंतरराष्ट्रीय हस्तक्षेप की मांग की",
+        "summary": "अवामी लीग ने बांग्लादेश की हिंसा में पाकिस्तान और आईएसआई की संलिप्तता का आरोप लगाया है। पार्टी ने इस गंभीर संकट से निपटने के लिए अंतरराष्ट्रीय समुदाय से तुरंत हस्तक्षेप करने की मांग की है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/bangladesh-violence-awami-league-alleges-pakistan-isi-role-calls-for-international-intervention-2027-01-02",
+        "time": "2027-01-02T16:59:56.944845+00:00",
         "category": "होम"
       },
       {
         "title": "रोहित शर्मा पहुंचे कोलकाता: करियर के ऐतिहासिक मुकाबले के लिए तैयार हिटमैन, एयरपोर्ट पर हुआ भव्य स्वागत; वीडियो",
-        "summary": "भारतीय कप्तान रोहित शर्मा अपने करियर का ऐतिहासिक 300वां वनडे खेलने के लिए कोलकाता पहुंच गए हैं, जहाँ एयरपोर्ट पर उनका भव्य स्वागत किया गया।",
+        "summary": "भारतीय कप्तान रोहित शर्मा अपने करियर का ऐतिहासिक 300वां वनडे मैच खेलने के लिए कोलकाता पहुंच गए हैं। एयरपोर्ट पर फैंस ने उनका जोरदार और भव्य स्वागत किया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/cricket/cricket-news/rohit-sharma-arrives-in-kolkata-ahead-of-historic-300th-odi-against-zimbabwe-receives-grand-welcome-at-airport-2027-01-02",
-        "time": "2027-01-02T16:25:37.881691+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "बॉक्स ऑफिस: 'एवेंजर्स डूम्सडे' का भारत में दबदबा, 'जुमानजी-ओपन वर्ल्ड' ने तीसरे दिन कितने कमाए? जानिए कलेक्शन",
-        "summary": "भारत में 'एवेंजर्स डूम्सडे' का दबदबा कायम है और यह फिल्म 500 करोड़ क्लब में शामिल हो गई है। वहीं, थिएटर्स में मौजूद 'जुमानजी-ओपन वर्ल्ड' भी अच्छी कमाई कर रही है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-vs-jumanji-open-world-box-office-collection-and-latest-earning-on-saturday-2027-01-02",
-        "time": "2027-01-02T16:25:37.881702+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "दिल्ली का कातिल आशिक: 21 साल की प्रेमिका, 42 का था प्रेमी; वंदना का गला रेतकर फंदे पर झूला उत्तराखंड का शिवा",
-        "summary": "दिल्ली के द्वारका इलाके में 42 वर्षीय शिवा ने 21 वर्षीय प्रेमिका वंदना की गला रेतकर हत्या करने के बाद खुद भी फांसी लगाकर आत्महत्या कर ली।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/delhi-ncr/delhi-pochampur-vandana-murder-accused-shiva-found-dead-dabri-2027-01-02",
-        "time": "2027-01-02T16:25:37.881713+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "सर्दियों में बाइक चलाते समय न करें ये 8 गलतियां: सुरक्षित राइडिंग के लिए अपनाएं जरूरी टिप्स",
-        "summary": "सर्दियों में बाइक चलाते समय कुछ जरूरी सावधानियां रखना बेहद जरूरी है। सुरक्षित राइडिंग के लिए इन 8 बातों का ध्यान रखें और ठंड में होने वाली परेशानियों से बचें।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/automobiles/winter-bike-riding-safety-tips-8-essential-precautions-for-fog-night-commutes-every-rider-must-follow-2027-01-02",
-        "time": "2027-01-02T16:25:37.881724+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "यूपी: 'मथुरा में जल्द बनेगा भव्य कृष्ण मंदिर', केशव प्रसाद मौर्य बोले- पहले बिजली आती नहीं थी, अब जाती नहीं",
-        "summary": "मथुरा में जल्द ही भव्य कृष्ण मंदिर का निर्माण होगा। यूपी के डिप्टी सीएम केशव प्रसाद मौर्य ने कहा कि राज्य में अब बिजली की आवाजाही सुधर गई है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/uttar-pradesh/mathura/deputy-cm-keshav-prasad-maurya-said-grand-krishna-temple-will-soon-be-built-in-mathura-2027-01-02",
-        "time": "2027-01-02T16:25:37.881734+00:00",
-        "category": "होम"
-      },
-      {
-        "title": "मेलोनी ने ट्रंप को घेरा: ईरान-क्यूबा पर हमले के बीच बुलाई यूरोपीय नेताओं की आपात बैठक, बाकी देशों का क्या रुख?",
-        "summary": "ईरान और क्यूबा पर अमेरिकी हमलों के बीच इटली की पीएम मेलोनी ने यूरोपीय नेताओं की आपात बैठक बुलाई है। इस कदम से ट्रंप की नीतियों पर यूरोप का रुख स्पष्ट होने की उम्मीद है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/world/meloni-challenges-trump-emergency-eu-leader-meeting-called-amid-us-strikes-on-iran-cuba-will-europe-unite-2027-01-02",
-        "time": "2027-01-02T16:25:37.881742+00:00",
+        "time": "2027-01-02T16:59:56.944858+00:00",
         "category": "होम"
       }
     ],
     "india": [
       {
+        "title": "हवाई सफर के लिए देने होंगे ज्यादा पैसे?: पश्चिम एशिया संकट से बढ़ेगा एयरलाइंस का खर्च, महंगे हो सकते हैं टिकट",
+        "summary": "पश्चिम एशिया के बढ़ते संकट के कारण एयरलाइंस का परिचालन खर्च बढ़ सकता है, जिससे आने वाले समय में विमान यात्रा के टिकट महंगे होने की पूरी संभावना है।",
+        "source": "Amar Ujala",
+        "link": "https://www.amarujala.com/world/air-travel-may-get-costlier-west-asia-crisis-could-increase-airlines-expenses-push-up-flight-ticket-prices-2027-01-02",
+        "time": "2027-01-02T16:59:57.392671+00:00",
+        "category": "देश"
+      },
+      {
         "title": "पश्चिम एशिया संकट: एयरलाइंस ने रद्द कीं 202 उड़ानें, हजारों यात्री प्रभावित, चार्टर फ्लाइट चलाने की तैयारी",
-        "summary": "पश्चिम एशिया संकट के कारण भारतीय एयरलाइंस ने 202 उड़ानें रद्द कर दी हैं और 10 के मार्ग बदले हैं, जिससे हजारों यात्री फंस गए हैं। स्थिति से निपटने के लिए अब चार्टर फ्लाइट चलाने की तैयारी की जा रही है।",
+        "summary": "पश्चिम एशिया में जारी संघर्ष के कारण भारतीय एयरलाइंस ने 202 उड़ानें रद्द कर दी हैं और 10 के मार्ग बदले हैं, जिससे हजारों यात्री फंस गए हैं। स्थिति से निपटने के लिए एयरलाइंस अब चार्टर फ्लाइट चलाने की तैयारी कर रही हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/west-asia-crisis-cancels-202-flights-affects-31-711-passengers-charter-flights-planned-2027-01-02",
-        "time": "2027-01-02T16:25:38.005853+00:00",
+        "time": "2027-01-02T16:59:57.392707+00:00",
         "category": "देश"
       },
       {
@@ -98,39 +106,39 @@
         "summary": "कर्नाटक में भाजपा नेता की हत्या के मामले में दोषी ठहराए गए कांग्रेस विधायक विनय कुलकर्णी की विधानसभा सदस्यता रद्द कर दी गई है। अदालत के फैसले के बाद यह कार्रवाई की गई है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/karnataka-congress-mla-vinay-kulkarni-disqualified-in-bjp-leader-s-murder-case-know-the-full-story-2027-01-02",
-        "time": "2027-01-02T16:25:38.005875+00:00",
+        "time": "2027-01-02T16:59:57.392723+00:00",
         "category": "देश"
       },
       {
         "title": "केरलम: राम मंदिर प्राण प्रतिष्ठा दिवस कैलेंडर में शामिल करने पर विवाद, अधिकारी निलंबित; सरकार पर भड़की वीएचपी",
-        "summary": "केरल में सरकारी कैलेंडर में राम मंदिर प्राण प्रतिष्ठा दिवस को शामिल करने पर तीन अधिकारियों को निलंबित कर दिया गया है। इस कार्रवाई से नाराज वीएचपी ने सरकार की कड़ी निंदा करते हुए निलंबन रद्द करने की मांग की है।",
+        "summary": "केरल में राम मंदिर प्राण प्रतिष्ठा दिवस को आधिकारिक कैलेंडर में शामिल करने वाले तीन अधिकारियों को निलंबित कर दिया गया है। इस कार्रवाई से नाराज वी",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/stop-insulting-lord-ram-national-heroes-vhp-asks-keralam-govt-to-revoke-suspension-of-three-officials-2027-01-02",
-        "time": "2027-01-02T16:25:38.005892+00:00",
+        "time": "2027-01-02T16:59:57.392741+00:00",
         "category": "देश"
       },
       {
         "title": "पूर्व विदेश सचिव विक्रम मिसरी को मिली नई जिम्मेदारी, डोभाल की टीम में हुई एंट्री",
-        "summary": "भारत के पूर्व विदेश",
+        "summary": "भारत की राष्ट्रीय सुरक्षा और विदेश नीति के मोर्चे पर एक बड़ा प्रशासनिक बदलाव हुआ है। पूर्व विदेश सचिव विक्रम मिसरी को अब अतिरिक्त राष्ट्रीय सुरक्षा सलाहकार की जिम्मेदारी सौंपी गई है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/video/india-news/former-foreign-secretary-vikram-misri-gets-a-new-responsibility-joins-doval-s-team-2027-01-02",
-        "time": "2027-01-02T16:25:38.005902+00:00",
+        "time": "2027-01-02T16:59:57.392758+00:00",
         "category": "देश"
       },
       {
         "title": "सियासत: भाजपा ने अल्पसंख्यक मोर्चा की नई टीम घोषित की, सात उपाध्यक्ष और तीन महामंत्री नियुक्त; पूरी सूची देखें",
-        "summary": "BJP Announce New Minority Morcha Team Appoints Seven Vice Presidents Three General Secretaries Check Full List",
+        "summary": "भारतीय जनता पार्टी ने अपने अल्पसंख्यक मोर्चा की नई टीम की घोषणा कर दी है, जिसमें सात उपाध्यक्ष और तीन महामंत्री नियुक्त किए गए हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/bjp-announce-new-minority-morcha-team-appoints-seven-vice-presidents-three-general-secretaries-check-full-list-2027-01-02",
-        "time": "2027-01-02T16:25:38.005911+00:00",
+        "time": "2027-01-02T16:59:57.392771+00:00",
         "category": "देश"
       },
       {
         "title": "टीवी प्रसारण में बड़ा बदलाव: अब सैटेलाइट के बिना भी केबल-डीटीएच तक पहुंचेंगे चैनलों के सिग्नल, किसे होगा लाभ?",
-        "summary": "सरकार ने इंटरनेट आधारित टीवी प्रसारण को विधिक दायरा दे दिया है, जिससे बिना सैटेलाइट के सीधे केबल और डीटीएच तक सिग्नल पहुंच सकेंगे और ब्रॉडकास्टर्स की लागत घटेगी।",
+        "summary": "सरकार ने इंटरनेट-आधारित टीवी प्रसारण को विधिक मंजूरी दे दी है, जिससे अब बिना सैटेलाइट के सीधे केबल और डीटीएच तक सिग्नल पहुंच सकेंगे। इससे ब्रॉडकास्टर्स की लागत घटेगी।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/internet-based-tv-transmission-comes-under-regulatory-framework-broadcasters-see-scope-for-savings-2027-01-02",
-        "time": "2027-01-02T16:25:38.005922+00:00",
+        "time": "2027-01-02T16:59:57.392791+00:00",
         "category": "देश"
       },
       {
@@ -138,41 +146,33 @@
         "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के ईरान पर लगाए गए फेंटानिल से जुड़े आरोपों ने एक नई बहस छेड़ दी है। आखिर एयरोसोलाइज्ड फेंटानिल क्या है? यह शरीर पर कैसे असर करता है और क्या इसे केमिकल हथियार के तौर पर इस्तेमाल किया जा स",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/aerosolized-fentanyl-explained-can-it-be-used-as-a-chemical-weapon-2027-01-02",
-        "time": "2027-01-02T16:25:38.005933+00:00",
+        "time": "2027-01-02T16:59:57.392809+00:00",
         "category": "देश"
       },
       {
         "title": "रोजगार मेला: 71 हजार युवाओं को मिली सरकारी नौकरी, ओबीसी और महिलाओं की कितनी रही भागीदारी? मंत्री ने दी जानकारी",
-        "summary": "रोजगार मेले के तहत 71 हजार से अधिक युवाओं को सरकारी नौकरियां दी गई हैं। केंद्रीय मंत्री जितेंद्र सिंह ने बताया कि इसमें 33% ओबीसी और 30% महिलाएं शामिल रहीं।",
+        "summary": "Rozgar Mela 2027: 71,000+ Get Govt Jobs; 33% OBCs, 30% Women, Says Jitendra Singh",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rozgar-mela-2027-71-000-get-govt-jobs-33-obcs-30-women-says-jitendra-singh-2027-01-02",
-        "time": "2027-01-02T16:25:38.005943+00:00",
+        "time": "2027-01-02T16:59:57.392827+00:00",
         "category": "देश"
       },
       {
         "title": "कौन थे सरदार तेजा सिंह?: जिन्हें अमित शाह ने बताया सिख बलिदानी परंपरा का ध्रुवतारा, पुस्तक का किया विमोचन",
-        "summary": "कौन थे सरदार तेजा सिंह?: जिन्हें अमित शाह ने बताया सिख बलिदानी परंपरा का ध्रुवतारा, पुस्तक का किया विमोचन",
+        "summary": "गृह मंत्री अमित शाह ने सिख बलिदानी परंपरा के प्रतीक सरदार तेजा सिंह के जीवन पर आधारित एक पुस्तक का विमोचन किया। इस दौरान उन्होंने उनके महान योगदान को याद किया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/who-was-sardar-teja-singh-amit-shah-describes-him-as-a-pole-star-of-the-sikh-tradition-of-martyrdom-2027-01-02",
-        "time": "2027-01-02T16:25:38.005954+00:00",
-        "category": "देश"
-      },
-      {
-        "title": "यूपी चुनाव 2027: कांग्रेस के अकेले लड़ने के बयान पर भड़कीं प्रियंका चतुर्वेदी, बोलीं- ये नहीं चाहते गठबंधन",
-        "summary": "यूपी चुनाव 2027 में कांग्रेस के अकेले लड़ने के बयान पर शिवसेना (उद्धव गुट) की नेता प्रियंका चतुर्वेदी भड़क गई हैं। उन्होंने कहा कि कांग्रेस वास्तव में गठबंधन नहीं चाहती है।",
-        "source": "Amar Ujala",
-        "link": "https://www.amarujala.com/india-news/priyanka-chaturvedi-lashes-out-at-congress-statement-contesting-alone-in-up-elections-2027-01-02",
-        "time": "2027-01-02T16:25:38.005962+00:00",
+        "time": "2027-01-02T16:59:57.392845+00:00",
         "category": "देश"
       }
     ],
     "world": [
       {
         "title": "बांग्लादेश हिंसा: पाकिस्तान-आईएसआई की भूमिका का अवामी लीग ने लगाया आरोप, अंतरराष्ट्रीय हस्तक्षेप की मांग की",
-        "summary": "Bangladesh Violence: Awami League Alleges Pakistan-ISI Role, Calls for International Intervention",
+        "summary": "बांग्लादेश की अवामी लीग ने देश में हालिया हिंसा के पीछे पाकिस्तान और ISI की साजिश का आरोप लगाया है। पार्टी ने इस मामले में निष्पक्ष जांच के लिए अंतरराष्ट्रीय हस्तक्षेप की मांग की है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/bangladesh-violence-awami-league-alleges-pakistan-isi-role-calls-for-international-intervention-2027-01-02",
-        "time": "2027-01-02T16:25:38.421055+00:00",
+        "time": "2027-01-02T16:59:57.769766+00:00",
         "category": "दुनिया"
       },
       {
@@ -180,7 +180,7 @@
         "summary": "Iran-US War: IRGC Claims Strikes on Saudi, UAE Oil Refineries; Warns Oil Tankers to Vacate Gulf Ports in Hour - ईरान-अमेरिका जंग में बढ़ा तनाव: आईआरजीसी का सऊदी और यूएई की तेल रिफाइनरियों पर हमले का दावा, किसे दी चेतावनी",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/iran-us-war-irgc-claims-strikes-on-saudi-uae-oil-refineries-warns-oil-tankers-to-vacate-gulf-ports-in-hour-2027-01-02",
-        "time": "2027-01-02T16:25:38.421093+00:00",
+        "time": "2027-01-02T16:59:57.769805+00:00",
         "category": "दुनिया"
       },
       {
@@ -188,7 +188,7 @@
         "summary": "Donald Trump Iran Press Conference Statement on US Iran Military Operation Conflict",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/donald-trump-iran-press-conference-statement-on-us-iran-military-operation-conflict-2027-01-02",
-        "time": "2027-01-02T16:25:38.421105+00:00",
+        "time": "2027-01-02T16:59:57.769821+00:00",
         "category": "दुनिया"
       },
       {
@@ -196,23 +196,23 @@
         "summary": "US-Iran conflict reaches Iraq: Missile strikes during live reporting in Karbala, cameraman killed; see video - इराक तक पहुंची यूएस-ईरान जंग की आंच: कर्बला में लाइव रिपोर्टिंग के दौरान गिरा मिसाइल, कैमरामैन की मौत; वीडियो",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/us-iran-conflict-reaches-iraq-missile-strikes-during-live-reporting-in-karbala-cameraman-killed-see-video-2027-01-02",
-        "time": "2027-01-02T16:25:38.421118+00:00",
+        "time": "2027-01-02T16:59:57.769841+00:00",
         "category": "दुनिया"
       },
       {
         "title": "मेलोनी ने ट्रंप को घेरा: ईरान-क्यूबा पर हमले के बीच बुलाई यूरोपीय नेताओं की आपात बैठक, बाकी देशों का क्या रुख?",
-        "summary": "अमेरिकी हमलों के बीच इतालवी पीएम मेलोनी ने यूरोपीय नेताओं की आपात बैठक बुलाई है। इस बैठक का उद्देश्य ईरान और क्यूबा संकट पर यूरोप का साझा रुख तय करना है।",
+        "summary": "Meloni Challenges Trump Emergency EU Leader Meeting Called Amid US Strikes on Iran Cuba Will Europe Unite?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/meloni-challenges-trump-emergency-eu-leader-meeting-called-amid-us-strikes-on-iran-cuba-will-europe-unite-2027-01-02",
-        "time": "2027-01-02T16:25:38.421127+00:00",
+        "time": "2027-01-02T16:59:57.769855+00:00",
         "category": "दुनिया"
       },
       {
         "title": "अमेरिका-ईरान युद्ध: मोजतबा खामेनेई कैसे बने सर्वोच्च नेता, जंग के बीच किस तरह संभाला ईरानी शासन? पढ़ें",
-        "summary": "अमेरिका-ईरान युद्ध के बीच मोजतबा खामेनेई के ईरान का नया सर्वोच्च नेता बनने और संकट के इस दौर में देश की कमान संभालने की पूरी कहानी सामने आई है।",
+        "summary": "US-Iran War: How Did Mojtaba Khamenei Become Supreme Leader Of Iran? How He Took Charge of Iran Amid War- अमेरिका-ईरान युद्ध: मोजतबा खामेनेई कैसे बने सर्वोच्च नेता, जंग के बीच किस तरह संभाला ईरानी शासन? पढ़ें",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/us-iran-war-how-did-mojtaba-khamenei-become-supreme-leader-of-iran-how-he-took-charge-of-iran-amid-war-2027-01-02",
-        "time": "2027-01-02T16:25:38.421142+00:00",
+        "time": "2027-01-02T16:59:57.769875+00:00",
         "category": "दुनिया"
       },
       {
@@ -220,7 +220,7 @@
         "summary": "America iran war How Many People Killed iranian Government Reports data Injured US-Israel Target Nuclear Sites",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/america-iran-war-how-many-people-killed-iranian-government-reports-data-injured-us-israel-target-nuclear-sites-2027-01-02",
-        "time": "2027-01-02T16:25:38.421151+00:00",
+        "time": "2027-01-02T16:59:57.769889+00:00",
         "category": "दुनिया"
       },
       {
@@ -228,15 +228,15 @@
         "summary": "पाकिस्तान से आतंक की नई साजिश?: अब स्कूली बच्चों को आतंकी नेटवर्क में फंसाने की कोशिश, सुरक्षा एजेंसियां सतर्क Pakistan attempts are being made ensnare schoolchildren into terror networks security agencies are on alert",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/pakistan-attempts-are-being-made-ensnare-schoolchildren-into-terror-networks-security-agencies-are-on-alert-2027-01-02",
-        "time": "2027-01-02T16:25:38.421162+00:00",
+        "time": "2027-01-02T16:59:57.769907+00:00",
         "category": "दुनिया"
       },
       {
         "title": "पाकिस्तान: खैबर पख्तूनख्वा में सैन्य ऑपरेशन, सुरक्षाबलों ने टीटीपी के 30 आतंकी मार गिराए; कब हुई कार्रवाई?",
-        "summary": "Pakistan: Military Operation in northwest state Khyber Pakhtunkhwa, many TTP Terrorists Killed",
+        "summary": "पाकिस्तान के खैबर पख्तूनख्वा में सुरक्षाबलों ने सैन्य कार्रवाई के दौरान प्रतिबंधित टीटीपी के 30 आतंकवादियों को ढेर कर दिया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/pakistan-military-operation-in-northwest-state-khyber-pakhtunkhwa-many-ttp-terrorists-killed-2027-01-02",
-        "time": "2027-01-02T16:25:38.421175+00:00",
+        "time": "2027-01-02T16:59:57.769923+00:00",
         "category": "दुनिया"
       },
       {
@@ -244,17 +244,17 @@
         "summary": "बांग्लादेश में फिर भड़की हिंसा: शेख हसीना के गृह जिले में खूनी झड़पें, गोलीबारी में छह की मौत; 20 घायल Violence flares again Bangladesh Bloody clashes Sheikh Hasina’s home district; many dead and injured firing",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/world/violence-flares-again-bangladesh-bloody-clashes-sheikh-hasina-s-home-district-many-dead-and-injured-firing-2027-01-02",
-        "time": "2027-01-02T16:25:38.421186+00:00",
+        "time": "2027-01-02T16:59:57.769941+00:00",
         "category": "दुनिया"
       }
     ],
     "sports": [
       {
         "title": "पंजाब में होगा पुरुष जूनियर हॉकी विश्व कप: पहली बार राज्य को मिली मेजबानी, जानें कब होगा आयोजन",
-        "summary": "पंजाब को नवंबर 2027 में होने वाले FIH पुरुष जूनियर हॉकी विश्व कप की पहली बार मेजबानी मिली है। सीएम भगवंत मान ने इसकी घोषणा की है।",
+        "summary": "Punjab, FIH men Junior Hockey World Cup, Hockey India पंजाब को नवंबर 2027 में पुरुष जूनियर हॉकी विश्व कप की मेजबानी मिली है। मुख्यमंत्री भगवंत मान ने इसकी घोषणा की। पहली बार पंजाब में आयोजित होने वाले इस टूर्नामेंट में 2",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/hockey/punjab-will-host-the-fih-men-s-junior-hockey-world-cup-in-november-2027-know-all-details-2027-01-02",
-        "time": "2027-01-02T16:25:38.554719+00:00",
+        "time": "2027-01-02T16:59:58.165127+00:00",
         "category": "खेल"
       },
       {
@@ -262,7 +262,7 @@
         "summary": "Boxing Federation of India, BFI president, Ajay Singh, Sports Ministry भारतीय मुक्केबाजी महासंघ (बीएफआई) के अध्यक्ष अजय सिंह ने खेल मंत्रालय द्वारा महासंघ को निलंबित करने के फैसले पर निराशा जताई है। अजय ने साथ ही पिछले स",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/boxing-federation-of-india-president-ajay-singh-expressed-disappointment-after-suspension-by-sports-ministry-2027-01-02",
-        "time": "2027-01-02T16:25:38.554746+00:00",
+        "time": "2027-01-02T16:59:58.165162+00:00",
         "category": "खेल"
       },
       {
@@ -270,15 +270,15 @@
         "summary": "Brazilian soccer player, Arthur Sales ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद निधन हो गया। वह दक्षिण अफ्रीकी क्लब मामेलोडी सनडाउंस के लिए खेलते थे। 19 दि",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/football/brazilian-soccer-player-arthur-sales-has-died-after-sustaining-a-serious-injury-in-training-2027-01-02",
-        "time": "2027-01-02T16:25:38.554761+00:00",
+        "time": "2027-01-02T16:59:58.165180+00:00",
         "category": "खेल"
       },
       {
         "title": "ऑस्ट्रेलियन ओपन: पहले ग्रैंडस्लैम से पूर्व खेले जाएंगे सात अभ्यास टूर्नामेंट, मिश्रित टीम यूनाइटेड कप भी शामिल",
-        "summary": "साल के पहले ग्रैंडस्लैम ऑस्ट्रेलियन ओपन से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे। इनमें रोमांचक मिश्रित टीम यूनाइटेड कप भी शामिल है।",
+        "summary": "साल के पहले ग्रैंडस्लैम ऑस्ट्रेलियन ओपन से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे, जिनमें मिश्रित टीम यूनाइटेड कप भी शामिल है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/tennis/seven-warmup-tournaments-ahead-of-the-year-first-grand-slam-australian-open-know-all-details-2027-01-01",
-        "time": "2027-01-02T16:25:38.554771+00:00",
+        "time": "2027-01-02T16:59:58.165198+00:00",
         "category": "खेल"
       },
       {
@@ -286,7 +286,7 @@
         "summary": "Meghalaya CM Conrad Sangma, Sports Minister Mandaviya Review Preparations for 2027 National Games नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/meghalaya-cm-conrad-sangma-sports-minister-mandaviya-review-preparations-for-2027-national-games-2027-01-01",
-        "time": "2027-01-02T16:25:38.554780+00:00",
+        "time": "2027-01-02T16:59:58.165211+00:00",
         "category": "खेल"
       },
       {
@@ -294,7 +294,7 @@
         "summary": "Boxing Federation of India, BFI Suspended, Indian Golf Union, IGU Suspended, Sports Ministry, Indian Olympic Association, IOA, National Sports Governance Act 2025, Ajay Singh, Pramod Kumar, Indian Sports Administration ख",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/sports-ministry-suspends-bfi-and-igu-over-governance-failures-asks-ioa-to-form-ad-hoc-panels-2027-01-01",
-        "time": "2027-01-02T16:25:38.554789+00:00",
+        "time": "2027-01-02T16:59:58.165226+00:00",
         "category": "खेल"
       },
       {
@@ -302,7 +302,7 @@
         "summary": "National Anti-Doping Amendment Act 2026, Droupadi Murmu, Mansukh Mandaviya, Doping in India, WADA, NADA, Performance Enhancing Drugs, PED Trafficking, Anti Doping Law, Indian Sports भारत में डोपिंग के खिलाफ नया कानून लाग",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/national-anti-doping-amendment-act-2026-10-year-jail-for-supplying-banned-drugs-president-murmu-gives-assent-2027-01-01",
-        "time": "2027-01-02T16:25:38.554798+00:00",
+        "time": "2027-01-02T16:59:58.165241+00:00",
         "category": "खेल"
       },
       {
@@ -310,15 +310,15 @@
         "summary": "Jehue Gordon, India Olympic hosting bid, Neeraj Chopra भारत ओलंपिक मेजबानी के दावेदारों में शामिल है। भारत की दावेदारी का पूर्व विश्व चैंपियन जेहूए गोर्डन ने समर्थन किया है। गोर्डन विश्व गिरमिटिया खेल के लिए कोलकाता आए ह",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/jehue-gordon-backs-india-s-olympic-hosting-bid-says-the-country-could-produce-many-more-neeraj-chopra-2026-12-31",
-        "time": "2027-01-02T16:25:38.554808+00:00",
+        "time": "2027-01-02T16:59:58.165259+00:00",
         "category": "खेल"
       },
       {
         "title": "स्नेहा यादव की मौत से स्तब्ध निशानेबाजी जगत: सड़क हादसे में गंवाई जान, राष्ट्रीय चैंपियनशिप में लिया था हिस्सा",
-        "summary": "Shooting fraternity, Sneha Yadav, road mishap भारत की निशानेबाज स्नेहा यादव की मौत किन्नौर सड़क हादसे में हो गई। स्नेहा ने हाल ही में राष्ट्रीय निशानेबाजी चैंपियनशिप में हिस्सा लिया था। उनके निधन पर निशानेबाजी जगत ने शोक",
+        "summary": "किन्नौर में हुए सड़क हादसे में राष्ट्रीय निशानेबाज स्नेहा यादव की आकस्मिक मौत से पूरा खेल जगत स्तब्ध और शोकाकुल है। हाल ही में उन्होंने राष्ट्रीय चैंपियनशिप में भाग लिया था।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/shooting-fraternity-in-shock-after-sneha-yadav-a-recent-nationals-competitor-dies-in-road-mishap-2026-12-31",
-        "time": "2027-01-02T16:25:38.554818+00:00",
+        "time": "2027-01-02T16:59:58.165275+00:00",
         "category": "खेल"
       },
       {
@@ -326,7 +326,7 @@
         "summary": "Bodhana Sivanandan, World Blitz Championship 2026, Zhu Jiner, Magnus Carlsen, FIDE, Chess Controversy, World Blitz Final, Threefold Repetition, Chess Arbiters, Indian Origin Chess Prodigy 11 साल की बोधना शिवानंदन विश्व ब",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/sports/was-indian-origin-bodhana-denied-a-fair-chance-at-world-blitz-title-after-arbiters-mistake-2026-12-31",
-        "time": "2027-01-02T16:25:38.554828+00:00",
+        "time": "2027-01-02T16:59:58.165293+00:00",
         "category": "खेल"
       }
     ],
@@ -336,7 +336,7 @@
         "summary": "अभिनेता शाहिद कपूर ने 'फर्जी 2' की शूटिंग के बाद अभिनय से दूरी बनाई है। करीब दो दशक से अभिनय की दुनिया में सक्रिय एक्टर खुद को वक्त दे रहे हैं। अपने अगले प्रोजेक्ट पर भी उन्होंने अपडेट साझा किया है। जानिए",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/actor-shahid-kapoor-takes-a-break-from-acting-after-wrapping-farzi-2-says-i-need-some-space-to-breathe-2027-01-02",
-        "time": "2027-01-02T16:25:38.960599+00:00",
+        "time": "2027-01-02T16:59:58.237256+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -344,15 +344,15 @@
         "summary": "फिल्म 'एवेंजर्स डूम्सडे' की रिलीज को 17 दिन पूरे हो चुके हैं। भारत में 'डूम्सडे' 500 करोड़ क्लब में शामिल हो चुकी है। इसके अलावा फिल्म 'जुमानजी-ओपन वर्ल्ड' भी थिएटर्स में सज चुकी है। जानिए कलेक्शन",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-vs-jumanji-open-world-box-office-collection-and-latest-earning-on-saturday-2027-01-02",
-        "time": "2027-01-02T16:25:38.960631+00:00",
+        "time": "2027-01-02T16:59:58.237288+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "बॉक्स ऑफिस: शाहरुख खान की तीसरी सबसे कमाऊ फिल्म बनी 'किंग', 10वें दिन कितना रहा कलेक्शन? जानिए 'मैसा' का हाल",
-        "summary": "King VS Mysaa Box Office: शाहरुख खान की 'किंग' ने 01 जनवरी को शानदार प्रदर्शन किया। इसी दिन रश्मिका मंदाना अभिनीत 'मैसा' ने दस्तक दी और ठीकठाक शुरुआत की। आज शनिवार को इन दोनों फिल्मों की स्थिति कैसी है? कमाई के आंकड़ों स",
+        "summary": "शाहरुख खान की फिल्म 'किंग' बॉक्स ऑफिस पर शानदार प्रदर्शन करते हुए उनकी तीसरी सबसे कमाऊ फिल्म बन गई है। वहीं, इसी दिन रिलीज हुई रश्मिका मंदाना की 'मैसा' ने भी ठीकठाक शुरुआत की है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/king-vs-mysaa-box-office-collection-shah-rukh-khan-and-rashmika-mandanna-movie-latest-earning-2027-01-02",
-        "time": "2027-01-02T16:25:38.960645+00:00",
+        "time": "2027-01-02T16:59:58.237308+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -360,7 +360,7 @@
         "summary": "पंजाबी सिंगर-एक्टर दिलजीत दोसांझ ने सोशल मीडिया पर एक पोस्ट शेयर किया है। इसमें उन्होंने साल 2027 को लेकर अपना सकारात्मक नजरिया पेश किया है। साथ ही बीती गलतियों पर माफी मांगते हुए एक मैसेज लिखा है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/diljit-dosanjh-reflects-on-life-mistakes-seeks-forgiveness-hopes-to-become-better-person-this-year-2027-01-02",
-        "time": "2027-01-02T16:25:38.960656+00:00",
+        "time": "2027-01-02T16:59:58.237326+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -368,7 +368,7 @@
         "summary": "Kanye West Concert: मशहूर रैपर कान्ये वेस्ट का 02 जनवरी को अबू धाबी में कॉन्सर्ट होने जा रहा था। मगर, शो शुरू होने से कुछ देर पहले इसे टाल दिया गया है। आयोजकों ने कॉन्सर्ट को लेकर सोशल मीडिया पर एक पोस्ट साझा किया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/american-rapper-kanye-west-abu-dhabi-concert-cancelled-just-hours-before-the-scheduled-performance-2027-01-02",
-        "time": "2027-01-02T16:25:38.960668+00:00",
+        "time": "2027-01-02T16:59:58.237346+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -376,7 +376,7 @@
         "summary": "अभिनेत्री हुमा कुरैशी जल्द ही फिल्म 'बयान' में नजर आएंगी। आज शनिवार को इसका ट्रेलर रिलीज हुआ है। 'बयान' में हुमा के अलावा एक्टर चंद्रचूड़ सिंह भी अहम रोल में हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/bayaan-trailer-out-huma-qureshi-roohi-kartar-starrer-investigative-thriller-movie-release-date-2027-01-02",
-        "time": "2027-01-02T16:25:38.960677+00:00",
+        "time": "2027-01-02T16:59:58.237362+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -384,7 +384,7 @@
         "summary": "नया साल शुरू होते ही सलमान खान की पर्सनल लाइफ पर पब्लिक खूब चर्चा कर रही है। इसकी शुरुआत भी भाईजान के ही एक पोस्ट के साथ हुई। अब एक्टर के मैनेजर जॉर्डी ने भी उनकी लव लाइफ पर एक क्रिप्टिक पोस्ट शेयर करके इस चर्चा को हवा द",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/salman-khan-manager-jordy-cryptic-post-on-actor-love-life-amid-viral-romantic-photo-with-iulia-vantur-2027-01-02",
-        "time": "2027-01-02T16:25:38.960690+00:00",
+        "time": "2027-01-02T16:59:58.237382+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -392,7 +392,7 @@
         "summary": "'लव एंड वॉर' का नया गाना 'डू यू लव मी लाइक अ डॉग' रिलीज हो गया है। इसमें आलिया भट्ट शानदार डांस मूव्स दिखाती नजर आ रही हैं। बता दें कि भंसाली की फिल्म का यह गाना आते ही ट्रोल हो गया है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/love-and-war-song-do-you-love-me-like-a-dog-users-mocking-lyrics-dance-steps-alia-bhatt-2027-01-02",
-        "time": "2027-01-02T16:25:38.960701+00:00",
+        "time": "2027-01-02T16:59:58.237400+00:00",
         "category": "मनोरंजन"
       },
       {
@@ -400,15 +400,15 @@
         "summary": "दिवंगत अभिनेता असरानी की पत्नी मंजू असरानी नहीं रहीं। पति के निधन के करीब 14 महीने बाद मंजू ने भी दुनिया को अलविदा कह दिया। मंजू ने कई चर्चित फिल्मों में काम किया था। एक्ट्रेस कुनिका सदानंद का डेब्यू भी उन्होंने कराया था",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/late-actor-govardhan-asrani-wife-veteran-actress-manju-asrani-dies-in-mumbai-2027-01-02",
-        "time": "2027-01-02T16:25:38.960712+00:00",
+        "time": "2027-01-02T16:59:58.237419+00:00",
         "category": "मनोरंजन"
       },
       {
         "title": "फराह खान: क्यों निर्देशक के खिलाफ दर्ज हुई थीं 13 एफआईआर? पंजाब में जलाए गए थे पुतले; वर्षों बाद बताया किस्सा",
-        "summary": "फराह खान के खिलाफ 13 एफआईआर दर्ज हो चुकी हैं। इस बात का खुलासा उन्होंने कॉमेडियन तन्मय भट्ट और रोहन जोशी के साथ बात करते हुए किया। साथ ही फराह ने बातचीत में यह भी बताया कि उन्हें यूट्यूब वीडियो बनाना क्यों पसंद है।",
+        "summary": "निर्देशक फराह खान ने खुलासा किया है कि उनके खिलाफ अतीत में 13 एफआईआर दर्ज हुई थीं और पंजाब में उनके पुतले तक जलाए गए थे। उन्होंने यह किस्सा तन्मय भट्ट के साथ बातचीत में साझा किया।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/entertainment/farah-khan-reveals-she-facing-13-fir-burnt-her-effigies-in-punjab-2027-01-02",
-        "time": "2027-01-02T16:25:38.960723+00:00",
+        "time": "2027-01-02T16:59:58.237459+00:00",
         "category": "मनोरंजन"
       }
     ],
@@ -418,7 +418,7 @@
         "summary": "दो बड़े पोर्ट बंद: सरकारी ऊर्जा कंपनी कतरएनर्जी ने क्षेत्रीय बंदरगाहों पर सीधे खतरे को देखते हुए रास लफान और मेसाईद औद्योगिक बंदरगाहों पर अगले आदेश तक सभी संचालन रोक दिए हैं। जहाजों को तुरंत निकलने का निर्देश: कंपनी ने त",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/qatarenergy-suspends-all-port-operations-at-ras-laffan-and-mesaieed-amid-security-threats-2027-01-02",
-        "time": "2027-01-02T16:25:39.065565+00:00",
+        "time": "2027-01-02T16:59:58.311795+00:00",
         "category": "बिजनेस"
       },
       {
@@ -426,7 +426,7 @@
         "summary": "कमाई ज्यादा, पर जेब खाली: 1997 से 2012 के बीच जन्मी जेन-ज़ी (Gen-Z) अपने माता-पिता के मुकाबले ज्यादा कमाने के बावजूद महंगाई, महंगे घरों और दिखावे के खर्च के कारण भारी आर्थिक तनाव में है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/explainer-will-gen-z-never-be-rich-here-is-what-global-reports-and-12-key-questions-reveal-2027-01-02",
-        "time": "2027-01-02T16:25:39.065597+00:00",
+        "time": "2027-01-02T16:59:58.311828+00:00",
         "category": "बिजनेस"
       },
       {
@@ -434,7 +434,7 @@
         "summary": "दिसंबर में 14% की बढ़त: केंद्रीय वित्त मंत्रालय के शुरुआती आंकड़ों के अनुसार, दिसंबर 2026 में पश्चिम बंगाल का जीएसटी (GST) संग्रह सालाना आधार पर 14% बढ़कर 5,447 करोड़ रुपये रहा (पिछले साल इसी महीने यह 4,781 करोड़ रुपये थ",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/west-bengal-gst-revenue-rises-14-pc-on-year-to-rs-5-447-crore-in-dec-business-news-and-updates-2027-01-02",
-        "time": "2027-01-02T16:25:39.065612+00:00",
+        "time": "2027-01-02T16:59:58.311850+00:00",
         "category": "बिजनेस"
       },
       {
@@ -442,7 +442,7 @@
         "summary": "गोल्डमैन सैक्स की रिपोर्ट के मुताबिक, डेटा सेंटर्स और कंप्यूटिंग सिस्टम की बढ़ती मांग के कारण बिजली की उपलब्धता और ग्रिड ढांचे की सीमाएं ग्लोबल AI विस्तार की राह में सबसे बड़ी रुकावट बन रही हैं।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/power-availability-and-grid-limits-threaten-global-ai-expansion-says-goldman-sachs-tech-giants-plans-this-2027-01-02",
-        "time": "2027-01-02T16:25:39.065623+00:00",
+        "time": "2027-01-02T16:59:58.311868+00:00",
         "category": "बिजनेस"
       },
       {
@@ -450,7 +450,7 @@
         "summary": "पश्चिम एशिया में 28 फरवरी को युद्ध शुरू होने के बाद से अब तक होर्मुज जलडमरूमध्य के आसपास करीब 200 जहाजों पर हमले हो चुके हैं और कम से कम 33 नाविकों (लगभग सभी भारत और एशिया के अन्य हिस्सों से) की मौत हुई है।",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/oil-flows-out-of-the-middle-east-despite-ongoing-iranian-attacks-in-strait-of-hormuz-crude-drops-from-120-2027-01-02",
-        "time": "2027-01-02T16:25:39.065635+00:00",
+        "time": "2027-01-02T16:59:58.311887+00:00",
         "category": "बिजनेस"
       },
       {
@@ -458,7 +458,7 @@
         "summary": "Breaking traffic rules become costlier Motor insurance premiums rise repeat traffic violations what proposal",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/breaking-traffic-rules-become-costlier-motor-insurance-premiums-rise-repeat-traffic-violations-what-proposal-2027-01-02",
-        "time": "2027-01-02T16:25:39.065646+00:00",
+        "time": "2027-01-02T16:59:58.311904+00:00",
         "category": "बिजनेस"
       },
       {
@@ -466,7 +466,7 @@
         "summary": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security - रिजर्व बैंक ऑफ इंडिया: साइबर खतरों से निपटने के लिए आरबीआई की तैयारी, इन पदों पर प्रमुखों की भर्ती शुरू की",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security-news-in-hindi-2027-01-01",
-        "time": "2027-01-02T16:25:39.065656+00:00",
+        "time": "2027-01-02T16:59:58.311921+00:00",
         "category": "बिजनेस"
       },
       {
@@ -474,7 +474,7 @@
         "summary": "Centre cuts windfall tax on diesel exports to nil; levy on petrol, ATF exports unchanged - डीजल निर्यात पर विंडफॉल टैक्स खत्म: 17 दिसंबर को ₹8 से 50 पैसे/ली. किया गया था टैक्स, घरेलू कीमतों पर असर नहीं",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/centre-cuts-windfall-tax-on-diesel-exports-to-nil-levy-on-petrol-atf-exports-unchanged-news-in-hindi-2027-01-01",
-        "time": "2027-01-02T16:25:39.065668+00:00",
+        "time": "2027-01-02T16:59:58.311941+00:00",
         "category": "बिजनेस"
       },
       {
@@ -482,7 +482,7 @@
         "summary": "चालान से जुड़ेगा बीमा प्रीमियम: सड़क परिवहन एवं राजमार्ग मंत्रालय ने 29 दिसंबर 2026 को मसौदा नियम जारी कर थर्ड पार्टी मोटर बीमा को ट्रैफिक नियमों के उल्लंघन से जोड़ने का प्रस्ताव र",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/business/business-diary/repeat-traffic-violators-may-pay-up-to-2-higher-third-party-insurance-premium-2027-01-01",
-        "time": "2027-01-02T16:25:39.065678+00:00",
+        "time": "2027-01-02T16:59:58.311958+00:00",
         "category": "बिजनेस"
       },
       {
@@ -490,7 +490,7 @@
         "summary": "RBI to Issue New ₹10 and ₹20 Notes; ₹100 Notes to Get Special Coating: What Will Change?",
         "source": "Amar Ujala",
         "link": "https://www.amarujala.com/india-news/rbi-to-issue-new-10-and-20-notes-100rs-notes-to-get-special-coating-what-will-change-2027-01-01",
-        "time": "2027-01-02T16:25:39.065686+00:00",
+        "time": "2027-01-02T16:59:58.311970+00:00",
         "category": "बिजनेस"
       }
     ],
@@ -504,19 +504,19 @@
         "category": "टेक्नोलॉजी"
       },
       {
-        "title": "इस सप्ताह लॉन्च होने वाले फोन, 4 जनवरी से 10 जनवरी के बीच आएंगे ये नए Redmi, Xiaomi, Wobble, iQOO और OPPO मोबाइल्स",
-        "summary": "इस सप्ताह लॉन्च होने वाले फोन, 4 जनवरी से 10 जनवरी के बीच आएंगे ये नए Redmi, Xiaomi, Wobble, iQOO और OPPO मोबाइल्स 91Mobiles दो डिस्प्ले, 7000mAh बैटरी, 200MP कैमरा, जनवरी 2027 में लॉन्च होने वाले कमाल के फोन AajTak 2027",
-        "source": "91Mobiles",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOalVhNG5Qa2J4SVR6TG96MU9tUlUxTF9VVGUybW5rZ0dCSXdyR0FrQzZmY0dsTWFvbE1EUUN2c2pURGdjMHFjcTZvblBiLVZmNkp2N0xNNmFjZVhwYnBiZmI1aUJiSDJiZlk5YU9leFNrTHdUaVZSclV5ampmUmgxRXNZZ002NmJOWDlKWE9RTy1lUkFua2JncUNCWjlkOWxtSFBVenFnU0NWellfMnQ0eFB2bzZfWFZVUVplSW5BanZBRGJ5eGhoNlFKal9xZHE4ZmtFMDFocWpqRmPSAeABQVVfeXFMTVdJODV4OHBRMHB2Tmd0NXNvNDdsOWVFeThmaENES2NHVGFZXzFmM1cycktEYmhZeEJEMGlEZ3h3NlQ2NXItQlpxTDhrd3NkZm9JNnUtc3dmMko5b19BSGd1RTdmRUVjai1EQUtSWk1JUndmelQ3WlhNS3NrSHhXRVpvdW1mVVJLOEtzOHhnV1ZpZXdKMU5aMUFXd2tpRjJuTE9Pb0dib1hTMmh4SlhqT0dsOThWNHpjUndocVRoMWVUWXRrejFyT01ZZVljRXI4SUwyaWVVX1lsOV83WjJxMkY?oc=5",
-        "time": "2027-01-02T04:34:36+00:00",
-        "category": "टेक्नोलॉजी"
-      },
-      {
         "title": "NSE 9 फरवरी को पेश करेगी Q3FY27 के नतीजे, क्या डिविडेंड का होगा ऐलान?",
         "summary": "NSE 9 फरवरी को पेश करेगी Q3FY27 के नतीजे, क्या डिविडेंड का होगा ऐलान? ETV Bharat",
         "source": "ETV Bharat",
         "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT2hLdS1pVXoyU0VkYUNqTmVGdlRuLWlfaVd6dWtZLV9QUVhwa1FGdjY5blllS1RxTmVBU2tqX2JRUm1RTk5HdHVTZzdrd3hRZkF1WEdoSXlfajhQOVR1bEF4ZUw5V2dnZDV3QjdvZ3ZLSDE4RUk2R2xCblFQZGJUQ0E1c2RUNjVfRENBUm9Tc3hwOWxnODdoOUdHMjIzSldJeUJsTFVrem5MeEVHSlNyRmFZeEdRdWJNYlI0SlhCRmNDcFNvbXJZeDQya2NKd3Z5My1odWV6WXU5bzlNMmpTZm83dDJVMElTMjhBNjRjWdIB9AFBVV95cUxQdXh3UFVNOTZNVzR0c1F5SmFOTE9sRmpUajhncmdpZmRvOWFiblU3UXZqOGU4TWU0aU5ORzBCbk1ta0lhTEUwUEZ2RkNCaHpkNkRrdEpPdUU5NjlCd1FqVDBqUlVob05xYnlhOFJkWlROR3VPcjY3d0l3Ulg3Y2JfeG9MUmNjQnRHSHpDQkVWcFl5bXFzTW55Q0VBci14d2EzcE5xTXN1akJDaDhRYjVoN3RzZ01PdG13d25UTDNvaDdvWWV1aXVDQmdxblNIWDdiVTVlSllBVDBIZ21yaXlFVl8tQ3NPVlRENWRjaktacmt3b1NW?oc=5",
         "time": "2027-01-02T12:01:05+00:00",
+        "category": "टेक्नोलॉजी"
+      },
+      {
+        "title": "इस सप्ताह लॉन्च होने वाले फोन, 4 जनवरी से 10 जनवरी के बीच आएंगे ये नए Redmi, Xiaomi, Wobble, iQOO और OPPO मोबाइल्स",
+        "summary": "इस सप्ताह लॉन्च होने वाले फोन, 4 जनवरी से 10 जनवरी के बीच आएंगे ये नए Redmi, Xiaomi, Wobble, iQOO और OPPO मोबाइल्स 91Mobiles दो डिस्प्ले, 7000mAh बैटरी, 200MP कैमरा, जनवरी 2027 में लॉन्च होने वाले कमाल के फोन AajTak 2027",
+        "source": "91Mobiles",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOalVhNG5Qa2J4SVR6TG96MU9tUlUxTF9VVGUybW5rZ0dCSXdyR0FrQzZmY0dsTWFvbE1EUUN2c2pURGdjMHFjcTZvblBiLVZmNkp2N0xNNmFjZVhwYnBiZmI1aUJiSDJiZlk5YU9leFNrTHdUaVZSclV5ampmUmgxRXNZZ002NmJOWDlKWE9RTy1lUkFua2JncUNCWjlkOWxtSFBVenFnU0NWellfMnQ0eFB2bzZfWFZVUVplSW5BanZBRGJ5eGhoNlFKal9xZHE4ZmtFMDFocWpqRmPSAeABQVVfeXFMTVdJODV4OHBRMHB2Tmd0NXNvNDdsOWVFeThmaENES2NHVGFZXzFmM1cycktEYmhZeEJEMGlEZ3h3NlQ2NXItQlpxTDhrd3NkZm9JNnUtc3dmMko5b19BSGd1RTdmRUVjai1EQUtSWk1JUndmelQ3WlhNS3NrSHhXRVpvdW1mVVJLOEtzOHhnV1ZpZXdKMU5aMUFXd2tpRjJuTE9Pb0dib1hTMmh4SlhqT0dsOThWNHpjUndocVRoMWVUWXRrejFyT01ZZVljRXI4SUwyaWVVX1lsOV83WjJxMkY?oc=5",
+        "time": "2027-01-02T04:34:36+00:00",
         "category": "टेक्नोलॉजी"
       },
       {
